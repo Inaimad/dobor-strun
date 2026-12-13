@@ -83,6 +83,7 @@ export function cleanSpec(x: unknown): StringSpec | null {
     spec.unitWeightKind = o.unitWeightKind;
   }
   if (typeof o.item === 'string') spec.item = o.item.slice(0, 40);
+  if (typeof o.maker === 'string' && /^[a-z0-9-]{1,40}$/.test(o.maker)) spec.maker = o.maker;
   if (typeof o.label === 'string') spec.label = o.label.slice(0, 120);
   return spec;
 }
@@ -199,16 +200,20 @@ function fromBase64Url(s: string): string {
 }
 
 /** Kompaktowy zapis struny w linku: [grubość, budowa, rodzina, masa?, rodzaj masy?, symbol?] */
-type PackedSpec = [number, 0 | 1, string, number?, ('m' | 'c')?, string?];
+type PackedSpec = [number, 0 | 1, string, (number | null)?, ('m' | 'c' | '')?, string?, string?];
 const packSpec = (s: StringSpec): PackedSpec => {
   const p: PackedSpec = [s.gauge, s.construction === 'wound' ? 1 : 0, s.family];
   if (s.unitWeight !== undefined && s.unitWeightKind) p.push(s.unitWeight, s.unitWeightKind === 'custom' ? 'c' : 'm', s.item ?? '');
+  if (s.maker) {
+    while (p.length < 6) p.push(p.length === 3 ? null : '');
+    p.push(s.maker);
+  }
   return p;
 };
 const unpackSpec = (p: unknown): unknown => {
   if (!Array.isArray(p)) return null;
-  const [gauge, w, family, unitWeight, kind, item] = p as PackedSpec;
-  return { gauge, construction: w ? 'wound' : 'plain', family, unitWeight, unitWeightKind: kind === 'c' ? 'custom' : kind === 'm' ? 'manufacturer' : undefined, item: item || undefined, label: kind === 'm' && item ? `dane producenta ${item}` : undefined };
+  const [gauge, w, family, unitWeight, kind, item, maker] = p as PackedSpec;
+  return { gauge, construction: w ? 'wound' : 'plain', family, maker, unitWeight: unitWeight ?? undefined, unitWeightKind: kind === 'c' ? 'custom' : kind === 'm' ? 'manufacturer' : undefined, item: item || undefined, label: kind === 'm' && item ? `dane producenta ${item}` : undefined };
 };
 
 export function encodeState(s: AppState): string {

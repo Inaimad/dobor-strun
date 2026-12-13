@@ -395,7 +395,7 @@ export function StringsEditor({
                     onChange={(e) => {
                       const key = (e.target as HTMLSelectElement).value;
                       const f = familyByKey(key);
-                      if (f) update(i, { family: key, construction: f.construction });
+                      if (f) update(i, { family: key, construction: f.construction, maker: undefined });
                     }}
                   >
                     {(['plain', 'wound'] as Construction[]).map((c) => (

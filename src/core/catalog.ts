@@ -1,10 +1,11 @@
 // Katalog strun i kompletów: wczytuje pliki JSON z /data i odpowiada na pytanie
 // "jaka jest masa jednostkowa tej struny i skąd ją wiemy".
-import daddarioStrings from '../../data/strings/daddario.json';
-import stringjoyStrings from '../../data/strings/stringjoy.json';
-import daddarioSets from '../../data/sets/daddario.json';
-import stringjoySets from '../../data/sets/stringjoy.json';
 import manufacturersFile from '../../data/manufacturers.json';
+
+// Wszystkie pliki z /data/strings i /data/sets są wczytywane automatycznie:
+// nowy producent = wpis w manufacturers.json + plik JSON, bez zmian w kodzie.
+const stringModules = import.meta.glob('../../data/strings/*.json', { eager: true, import: 'default' });
+const setModules = import.meta.glob('../../data/sets/*.json', { eager: true, import: 'default' });
 
 export type Construction = 'plain' | 'wound';
 export type DataKind = 'manufacturer' | 'estimate' | 'custom' | 'missing';
@@ -111,10 +112,11 @@ export const DEFAULT_FAMILY: Record<Construction, string> = {
 export const manufacturers: Manufacturer[] = (manufacturersFile as { manufacturers: Manufacturer[] }).manufacturers;
 
 const BRAND_BY_NAME: Record<string, string> = Object.fromEntries(manufacturers.map((m) => [m.name, m.id]));
-const brandId = (name: string) => BRAND_BY_NAME[name] ?? name.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+export const brandId = (name: string) => BRAND_BY_NAME[name] ?? name.toLowerCase().replace(/[^a-z0-9]+/g, '-');
 
-const stringFiles = [daddarioStrings, stringjoyStrings] as unknown as StringsFile[];
-const setFiles = [daddarioSets, stringjoySets] as unknown as SetsFile[];
+const byPath = (m: Record<string, unknown>) => Object.keys(m).sort().map((k) => m[k]);
+const stringFiles = byPath(stringModules) as StringsFile[];
+const setFiles = byPath(setModules) as SetsFile[];
 
 /** Wszystkie pojedyncze struny, pogrupowane według rodziny i posortowane po grubości. */
 export const familyStrings = new Map<string, CatalogString[]>();
@@ -206,6 +208,8 @@ export interface StringSpec {
   unitWeightKind?: 'manufacturer' | 'custom';
   item?: string;
   label?: string;
+  /** Producent struny (id), gdy rodzina pochodzi od innego producenta – wtedy masa jest szacunkiem. */
+  maker?: string;
 }
 
 /** Ustala masę jednostkową struny i jej pochodzenie. */
@@ -215,6 +219,13 @@ export function resolveString(spec: StringSpec): Resolved {
     return { unitWeight: spec.unitWeight, kind: 'manufacturer', label: spec.label ?? `dane producenta${spec.item ? ' ' + spec.item : ''}`, item: spec.item };
   }
   const fam = familyByKey(spec.family) ?? familyByKey(DEFAULT_FAMILY[spec.construction])!;
+  if (spec.maker && spec.maker !== fam.brand) {
+    // Producent struny nie publikuje masy: szacunek ze struny D'Addario tej samej budowy.
+    const est = estimateFromFamily(fam.key, spec.gauge);
+    if (est.kind === 'missing') return est;
+    const makerName = manufacturers.find((m) => m.id === spec.maker)?.name ?? spec.maker;
+    return { ...est, kind: 'estimate', label: est.label.startsWith('szacunek wg') ? `${est.label} (brak danych ${makerName})` : est.label };
+  }
   const exact = findString(fam.key, spec.gauge);
   if (exact) {
     const brand = manufacturers.find((m) => m.id === fam.brand)?.name ?? fam.brand;
@@ -235,7 +246,16 @@ export function setGaugeToSpec(set: CatalogSet, g: SetGauge): StringSpec {
   if (g.unitWeight !== undefined) {
     return { gauge: g.gauge, construction: g.construction, family, unitWeight: g.unitWeight, unitWeightKind: 'manufacturer', item: g.item, label: `dane producenta: ${set.brandName} ${g.item ?? ''}`.trim() };
   }
-  return { gauge: g.gauge, construction: g.construction, family: familyByKey(family) ? family : DEFAULT_FAMILY[g.construction], item: g.item };
+  if (familyByKey(family)) return { gauge: g.gauge, construction: g.construction, family, item: g.item };
+  // Producent bez własnych danych: rodzina D'Addario o tej samej budowie, oznaczona jako szacunek.
+  const da = familyByKey(`daddario:${g.family}`);
+  const fallback = da && da.construction === g.construction ? da.key : DEFAULT_FAMILY[g.construction];
+  return { gauge: g.gauge, construction: g.construction, family: fallback, item: g.item, maker: set.brand };
+}
+
+/** Klucz rodziny używany do ustalenia masy struny z kompletu (do walidacji danych). */
+export function setGaugeFamily(brand: string, g: SetGauge): Family | undefined {
+  return familyByKey(`${brand}:${g.family}`) ?? familyByKey(`daddario:${g.family}`);
 }
 
 export function setSpecs(set: CatalogSet): StringSpec[] {

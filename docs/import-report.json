@@ -13,7 +13,7 @@
       "url": "https://raw.githubusercontent.com/zmoon/stringcalc/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv",
       "sha256": "3f538b7be5e835703bf616b77ce3fc3d45394e7035cca000fec265ce70bb7bd3"
     },
-    "daddario1999": {
+    "daddario13934": {
       "url": "https://raw.githubusercontent.com/zmoon/stringcalc/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/data/daddario-tension.txt",
       "sha256": "f4891d8e20f8f1a8a85c89332e20ac2e76d4b7727e4c9b634489c81421cbca50"
     }
@@ -52,7 +52,7 @@
     "sets": 25,
     "mismatches": []
   },
-  "old1999": {
+  "old13934": {
     "rows": 55
   }
 }

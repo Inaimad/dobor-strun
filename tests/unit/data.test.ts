@@ -4,7 +4,7 @@ import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
-import { FAMILIES } from '../../src/core/catalog';
+import { FAMILIES, setGaugeFamily } from '../../src/core/catalog';
 import { frequency, midiFromName } from '../../src/core/notes';
 import { tensionLbs } from '../../src/core/units';
 
@@ -96,7 +96,10 @@ describe.each(setFiles)('sets/%s', (file: string) => {
       for (const g of s.gauges) {
         if (g.construction === 'plain') expect(g.gauge, s.id).toBeLessThanOrEqual(0.026);
         else expect(g.gauge, s.id).toBeGreaterThanOrEqual(0.017);
-        expect(FAMILIES.some((f) => f.key === `${brand}:${g.family}`), `${s.id} ${g.family}`).toBe(true);
+        // rodzina producenta albo rodzina D'Addario tej samej budowy (do szacunku)
+        const fam = setGaugeFamily(brand, g);
+        expect(fam, `${s.id} ${g.family}`).toBeTruthy();
+        expect(fam!.construction, `${s.id} ${g.family}`).toBe(g.construction);
       }
   });
   it('każdy komplet ma adres źródła i datę dostępu', () => {
@@ -127,8 +130,8 @@ describe("D'Addario: zgodność z danymi z zadania", () => {
     expect(t36 * 0.45359237).toBeCloseTo(8.62, 1);
     expect(t46 * 0.45359237).toBeCloseTo(7.67, 1);
   });
-  it('stary katalog (1999): transkrypcja jest spójna z wydrukowanymi naciągami', () => {
-    const old = JSON.parse(readFileSync(join(ROOT, 'docs/daddario-1999-chart.json'), 'utf8'));
+  it('starszy katalog (PDF 13934): transkrypcja jest spójna z wydrukowanymi naciągami', () => {
+    const old = JSON.parse(readFileSync(join(ROOT, 'docs/daddario-13934-chart.json'), 'utf8'));
     let checked = 0;
     for (const r of old.rows)
       r.notes.forEach((n: string, i: number) => {

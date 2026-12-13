@@ -26,7 +26,7 @@ const FILES = {
   stpCatalog: { pin: 'toolsandcalcs', path: 'tools/guitar_setup_calculator/tension_catalog.json', sha256: null },
   stringjoySets: { pin: 'toolsandcalcs', path: 'tools/guitar_setup_calculator/string_tension_matcher/stringjoy_sets.json', sha256: null },
   stringjoyCsv: { pin: 'stringcalc', path: 'stringcalc/data/stringjoy.csv', sha256: null },
-  daddario1999: { pin: 'stringcalc', path: 'data/daddario-tension.txt', sha256: null },
+  daddario13934: { pin: 'stringcalc', path: 'data/daddario-tension.txt', sha256: null },
 };
 
 const ORIGINAL = {
@@ -306,7 +306,7 @@ function importStringjoy(catalog, csvText, setsJson) {
   return { strings, sets, mismatches };
 }
 
-// ---------- Stary katalog D'Addario (1999, PDF 13934) — tylko do porównania ----------
+// ---------- Starszy katalog D'Addario (PDF 13934) — tylko do porównania ----------
 
 const HELM = { "g'": 'G4', "f'": 'F4', "e'": 'E4', "d'": 'D4', "c'": 'C4' };
 function helmholtz(tok) {
@@ -318,7 +318,7 @@ function helmholtz(tok) {
   const oct = lower ? 3 : m[3] ? 1 : 2;
   return letter.toUpperCase() + m[2] + oct;
 }
-function importOld1999(text) {
+function importOld13934(text) {
   const rows = [];
   let header = null;
   let section = null;
@@ -347,7 +347,7 @@ const catalog = JSON.parse(files.stpCatalog.text);
 
 const da = importDaddario(catalog);
 const sj = importStringjoy(catalog, files.stringjoyCsv.text, JSON.parse(files.stringjoySets.text));
-const old = importOld1999(files.daddario1999.text);
+const old = importOld13934(files.daddario13934.text);
 
 const header = (manufacturer, notes) => ({
   $schema: '../schema/strings.schema.json',
@@ -407,14 +407,14 @@ await writeFile(
   ) + '\n',
 );
 await mkdir(join(ROOT, 'docs'), { recursive: true });
-await writeFile(join(ROOT, 'docs/daddario-1999-chart.json'), JSON.stringify({ source: { url: 'https://www.daddario.com/globalassets/pdfs/accessories/tension_chart_13934.pdf', via: blobUrl('daddario1999'), accessed: ACCESSED }, rows: old }, null, 1) + '\n');
+await writeFile(join(ROOT, 'docs/daddario-13934-chart.json'), JSON.stringify({ source: { url: 'https://www.daddario.com/globalassets/pdfs/accessories/tension_chart_13934.pdf', via: blobUrl('daddario13934'), accessed: ACCESSED }, rows: old }, null, 1) + '\n');
 
 const report = {
   accessed: ACCESSED,
   inputs: Object.fromEntries(Object.entries(FILES).map(([k, v]) => [k, { url: rawUrl(k), sha256: files[k].sha256 }])),
   daddario: { strings: da.strings.length, sets: da.sets.length, setsWithOfficialTensions: da.sets.filter((s) => s.officialTensions).length, skipped: da.skipped, conflicts: da.resolved },
   stringjoy: { strings: sj.strings.length, sets: sj.sets.length, mismatches: sj.mismatches },
-  old1999: { rows: old.length },
+  old13934: { rows: old.length },
 };
 await writeFile(join(ROOT, 'docs/import-report.json'), JSON.stringify(report, null, 2) + '\n');
 console.log(JSON.stringify(report, null, 2));

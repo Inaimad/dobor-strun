@@ -152,7 +152,7 @@ export function suggestSingles(
     let note: string | undefined;
     if (use === 'plain' && plain && plain.s.gauge > MAX_PLAIN_SUGGESTED && wound) {
       use = 'wound';
-      note = `gładka musiałaby mieć ${plain.s.gauge.toFixed(4).replace(/0$/, '')}″, więc proponuję owijaną`;
+      note = `gładka musiałaby mieć ${fmtG(plain.s.gauge)}, więc proponuję owijaną`;
     } else if (use === 'wound' && wound && plain && wound.err > 0.03 && wound.s === (familyStrings.get(families.wound) ?? [])[0] && plain.err < wound.err) {
       use = 'plain';
       note = 'owijana byłaby cieńsza niż najcieńsza dostępna, więc proponuję gładką';

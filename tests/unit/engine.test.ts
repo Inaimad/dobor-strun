@@ -156,3 +156,17 @@ describe('ostrzeżenia', () => {
     expect(warningsFor(r, r).some((x) => x.title.startsWith('Suma'))).toBe(false);
   });
 });
+
+describe('producent bez danych o masach', () => {
+  it('struny z jego kompletu to szacunki ze strun D\'Addario tej samej budowy, nigdy „dane producenta”', async () => {
+    const { setGaugeToSpec } = await import('../../src/core/catalog');
+    const fake = { id: 'x-1046', sku: null, name: '10–46', strings: 6, brand: 'ernie-ball', brandName: 'Ernie Ball', source: { url: 'https://example.com', accessed: '2026-12-12' }, gauges: [] };
+    const plain = resolveString(setGaugeToSpec(fake, { gauge: 0.01, construction: 'plain', family: 'plain-steel' }));
+    expect(plain.kind).toBe('estimate');
+    expect(plain.unitWeight).toBeCloseTo(2.21639e-5, 9);
+    expect(plain.label).toMatch(/szacunek wg D'Addario PL/);
+    const wound = resolveString(setGaugeToSpec(fake, { gauge: 0.047, construction: 'wound', family: 'nps-round' }));
+    expect(wound.kind).toBe('estimate');
+    expect(wound.label).toMatch(/interpolacja/);
+  });
+});
