@@ -1,0 +1,3053 @@
+{
+ "$schema": "../schema/strings.schema.json",
+ "manufacturer": "D'Addario",
+ "generatedBy": "scripts/import-sources.mjs",
+ "notes": "Masy jednostkowe z danych kalkulatora D'Addario String Tension Pro (https://www.daddario.com/pages/string-tension-pro-string-tension-calculator). Tylko struny z małą kulką, bez powłok XT/XS.",
+ "strings": [
+  {
+   "id": "daddario-NW017",
+   "item": "NW017",
+   "family": "nps-round",
+   "construction": "wound",
+   "material": "Nickel Plated Steel",
+   "gauge": 0.017,
+   "unitWeight": 0.00005460305752,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFNP017"
+   }
+  },
+  {
+   "id": "daddario-NW018",
+   "item": "NW018",
+   "family": "nps-round",
+   "construction": "wound",
+   "material": "Nickel Plated Steel",
+   "gauge": 0.018,
+   "unitWeight": 0.00006192605646,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFNP018"
+   }
+  },
+  {
+   "id": "daddario-NW019",
+   "item": "NW019",
+   "family": "nps-round",
+   "construction": "wound",
+   "material": "Nickel Plated Steel",
+   "gauge": 0.019,
+   "unitWeight": 0.00006973784014,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFNP019"
+   }
+  },
+  {
+   "id": "daddario-NW020",
+   "item": "NW020",
+   "family": "nps-round",
+   "construction": "wound",
+   "material": "Nickel Plated Steel",
+   "gauge": 0.02,
+   "unitWeight": 0.00007400314374,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFNP020"
+   }
+  },
+  {
+   "id": "daddario-NW021",
+   "item": "NW021",
+   "family": "nps-round",
+   "construction": "wound",
+   "material": "Nickel Plated Steel",
+   "gauge": 0.021,
+   "unitWeight": 0.00008245291407,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFNP021"
+   }
+  },
+  {
+   "id": "daddario-NW022",
+   "item": "NW022",
+   "family": "nps-round",
+   "construction": "wound",
+   "material": "Nickel Plated Steel",
+   "gauge": 0.022,
+   "unitWeight": 0.00009139146913,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFNP022"
+   }
+  },
+  {
+   "id": "daddario-NW023",
+   "item": "NW023",
+   "family": "nps-round",
+   "construction": "wound",
+   "material": "Nickel Plated Steel",
+   "gauge": 0.023,
+   "unitWeight": 0.0001008188089,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFNP023"
+   }
+  },
+  {
+   "id": "daddario-NW024",
+   "item": "NW024",
+   "family": "nps-round",
+   "construction": "wound",
+   "material": "Nickel Plated Steel",
+   "gauge": 0.024,
+   "unitWeight": 0.000108268898,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFNP024"
+   }
+  },
+  {
+   "id": "daddario-NW025",
+   "item": "NW025",
+   "family": "nps-round",
+   "construction": "wound",
+   "material": "Nickel Plated Steel",
+   "gauge": 0.025,
+   "unitWeight": 0.0001185040159,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFNP025"
+   }
+  },
+  {
+   "id": "daddario-NW026",
+   "item": "NW026",
+   "family": "nps-round",
+   "construction": "wound",
+   "material": "Nickel Plated Steel",
+   "gauge": 0.026,
+   "unitWeight": 0.000126576142,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFNP026"
+   }
+  },
+  {
+   "id": "daddario-NW028",
+   "item": "NW028",
+   "family": "nps-round",
+   "construction": "wound",
+   "material": "Nickel Plated Steel",
+   "gauge": 0.028,
+   "unitWeight": 0.0001454015331,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFNP028"
+   }
+  },
+  {
+   "id": "daddario-NW030",
+   "item": "NW030",
+   "family": "nps-round",
+   "construction": "wound",
+   "material": "Nickel Plated Steel",
+   "gauge": 0.03,
+   "unitWeight": 0.0001703362693,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFNP030"
+   }
+  },
+  {
+   "id": "daddario-NW032",
+   "item": "NW032",
+   "family": "nps-round",
+   "construction": "wound",
+   "material": "Nickel Plated Steel",
+   "gauge": 0.032,
+   "unitWeight": 0.0001902095534,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFNP032"
+   }
+  },
+  {
+   "id": "daddario-NW034",
+   "item": "NW034",
+   "family": "nps-round",
+   "construction": "wound",
+   "material": "Nickel Plated Steel",
+   "gauge": 0.034,
+   "unitWeight": 0.0002112950122,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFNP034"
+   }
+  },
+  {
+   "id": "daddario-NW036",
+   "item": "NW036",
+   "family": "nps-round",
+   "construction": "wound",
+   "material": "Nickel Plated Steel",
+   "gauge": 0.036,
+   "unitWeight": 0.0002335926456,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFNP036"
+   }
+  },
+  {
+   "id": "daddario-NW037",
+   "item": "NW037",
+   "family": "nps-round",
+   "construction": "wound",
+   "material": "Nickel Plated Steel",
+   "gauge": 0.037,
+   "unitWeight": 0.0002481866622,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFNP037"
+   }
+  },
+  {
+   "id": "daddario-NW038",
+   "item": "NW038",
+   "family": "nps-round",
+   "construction": "wound",
+   "material": "Nickel Plated Steel",
+   "gauge": 0.038,
+   "unitWeight": 0.0002571024537,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFNP038"
+   }
+  },
+  {
+   "id": "daddario-NW039",
+   "item": "NW039",
+   "family": "nps-round",
+   "construction": "wound",
+   "material": "Nickel Plated Steel",
+   "gauge": 0.039,
+   "unitWeight": 0.0002723344569,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFNP039"
+   }
+  },
+  {
+   "id": "daddario-NW040",
+   "item": "NW040",
+   "family": "nps-round",
+   "construction": "wound",
+   "material": "Nickel Plated Steel",
+   "gauge": 0.04,
+   "unitWeight": 0.0002880552449,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFNP040"
+   }
+  },
+  {
+   "id": "daddario-NW042",
+   "item": "NW042",
+   "family": "nps-round",
+   "construction": "wound",
+   "material": "Nickel Plated Steel",
+   "gauge": 0.042,
+   "unitWeight": 0.0003140532008,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFNP042"
+   }
+  },
+  {
+   "id": "daddario-NW044",
+   "item": "NW044",
+   "family": "nps-round",
+   "construction": "wound",
+   "material": "Nickel Plated Steel",
+   "gauge": 0.044,
+   "unitWeight": 0.0003412633314,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFNP044"
+   }
+  },
+  {
+   "id": "daddario-NW046",
+   "item": "NW046",
+   "family": "nps-round",
+   "construction": "wound",
+   "material": "Nickel Plated Steel",
+   "gauge": 0.046,
+   "unitWeight": 0.0003696856367,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFNP046"
+   }
+  },
+  {
+   "id": "daddario-NW048",
+   "item": "NW048",
+   "family": "nps-round",
+   "construction": "wound",
+   "material": "Nickel Plated Steel",
+   "gauge": 0.048,
+   "unitWeight": 0.0003993201166,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFNP048"
+   }
+  },
+  {
+   "id": "daddario-NW049",
+   "item": "NW049",
+   "family": "nps-round",
+   "construction": "wound",
+   "material": "Nickel Plated Steel",
+   "gauge": 0.049,
+   "unitWeight": 0.000414591922,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFNP049"
+   }
+  },
+  {
+   "id": "daddario-NW050",
+   "item": "NW050",
+   "family": "nps-round",
+   "construction": "wound",
+   "material": "Nickel Plated Steel",
+   "gauge": 0.05,
+   "unitWeight": 0.0004301667711,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFNP050"
+   }
+  },
+  {
+   "id": "daddario-NW052",
+   "item": "NW052",
+   "family": "nps-round",
+   "construction": "wound",
+   "material": "Nickel Plated Steel",
+   "gauge": 0.052,
+   "unitWeight": 0.0004622256002,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFNP052"
+   }
+  },
+  {
+   "id": "daddario-NW054",
+   "item": "NW054",
+   "family": "nps-round",
+   "construction": "wound",
+   "material": "Nickel Plated Steel",
+   "gauge": 0.054,
+   "unitWeight": 0.0005161720833,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFNP054"
+   }
+  },
+  {
+   "id": "daddario-NW056",
+   "item": "NW056",
+   "family": "nps-round",
+   "construction": "wound",
+   "material": "Nickel Plated Steel",
+   "gauge": 0.056,
+   "unitWeight": 0.0005512932483,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFNP056"
+   }
+  },
+  {
+   "id": "daddario-NW059",
+   "item": "NW059",
+   "family": "nps-round",
+   "construction": "wound",
+   "material": "Nickel Plated Steel",
+   "gauge": 0.059,
+   "unitWeight": 0.0006181663545,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFNP059"
+   },
+   "note": "W danych źródłowych ta struna ma też inną masę (0.0005512932483); przyjęto wartość używaną w kompletach D'Addario."
+  },
+  {
+   "id": "daddario-NW060",
+   "item": "NW060",
+   "family": "nps-round",
+   "construction": "wound",
+   "material": "Nickel Plated Steel",
+   "gauge": 0.06,
+   "unitWeight": 0.0006414349594,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFNP060"
+   }
+  },
+  {
+   "id": "daddario-NW062",
+   "item": "NW062",
+   "family": "nps-round",
+   "construction": "wound",
+   "material": "Nickel Plated Steel",
+   "gauge": 0.062,
+   "unitWeight": 0.0006803202457,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFNP062"
+   }
+  },
+  {
+   "id": "daddario-NW064",
+   "item": "NW064",
+   "family": "nps-round",
+   "construction": "wound",
+   "material": "Nickel Plated Steel",
+   "gauge": 0.064,
+   "unitWeight": 0.0007204177066,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFNP064"
+   }
+  },
+  {
+   "id": "daddario-NW065",
+   "item": "NW065",
+   "family": "nps-round",
+   "construction": "wound",
+   "material": "Nickel Plated Steel",
+   "gauge": 0.065,
+   "unitWeight": 0.0007490123428,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFNP065"
+   },
+   "note": "W danych źródłowych ta struna ma też inną masę (0.0007393972262); przyjęto wartość używaną w kompletach D'Addario."
+  },
+  {
+   "id": "daddario-NW066",
+   "item": "NW066",
+   "family": "nps-round",
+   "construction": "wound",
+   "material": "Nickel Plated Steel",
+   "gauge": 0.066,
+   "unitWeight": 0.0007709732171,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFNP066"
+   }
+  },
+  {
+   "id": "daddario-NW068",
+   "item": "NW068",
+   "family": "nps-round",
+   "construction": "wound",
+   "material": "Nickel Plated Steel",
+   "gauge": 0.068,
+   "unitWeight": 0.000817238417,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFNP068"
+   }
+  },
+  {
+   "id": "daddario-NW070",
+   "item": "NW070",
+   "family": "nps-round",
+   "construction": "wound",
+   "material": "Nickel Plated Steel",
+   "gauge": 0.07,
+   "unitWeight": 0.0008615146905,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFNP070"
+   }
+  },
+  {
+   "id": "daddario-NW072",
+   "item": "NW072",
+   "family": "nps-round",
+   "construction": "wound",
+   "material": "Nickel Plated Steel",
+   "gauge": 0.072,
+   "unitWeight": 0.0009070031386,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFNP072"
+   }
+  },
+  {
+   "id": "daddario-NW074",
+   "item": "NW074",
+   "family": "nps-round",
+   "construction": "wound",
+   "material": "Nickel Plated Steel",
+   "gauge": 0.074,
+   "unitWeight": 0.000949475723,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFNP074"
+   }
+  },
+  {
+   "id": "daddario-NW080",
+   "item": "NW080",
+   "family": "nps-round",
+   "construction": "wound",
+   "material": "Nickel Plated Steel",
+   "gauge": 0.08,
+   "unitWeight": 0.001105556256,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFNP080"
+   }
+  },
+  {
+   "id": "daddario-NW090",
+   "item": "NW090",
+   "family": "nps-round",
+   "construction": "wound",
+   "material": "Nickel Plated Steel",
+   "gauge": 0.09,
+   "unitWeight": 0.001375584105,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFNP090"
+   }
+  },
+  {
+   "id": "daddario-NYS007",
+   "item": "NYS007",
+   "family": "ny-plain-steel",
+   "construction": "plain",
+   "material": "Tin Coated NY Steel",
+   "gauge": 0.007,
+   "unitWeight": 0.00001086032872,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFPL007"
+   }
+  },
+  {
+   "id": "daddario-NYS008",
+   "item": "NYS008",
+   "family": "ny-plain-steel",
+   "construction": "plain",
+   "material": "Tin Coated NY Steel",
+   "gauge": 0.008,
+   "unitWeight": 0.00001418491915,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFPL008"
+   }
+  },
+  {
+   "id": "daddario-NYS0085",
+   "item": "NYS0085",
+   "family": "ny-plain-steel",
+   "construction": "plain",
+   "material": "Tin Coated NY Steel",
+   "gauge": 0.0085,
+   "unitWeight": 0.00001601344388,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFPL0085"
+   }
+  },
+  {
+   "id": "daddario-NYS009",
+   "item": "NYS009",
+   "family": "ny-plain-steel",
+   "construction": "plain",
+   "material": "Tin Coated NY Steel",
+   "gauge": 0.009,
+   "unitWeight": 0.0000179527883,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFPL009"
+   }
+  },
+  {
+   "id": "daddario-NYS0095",
+   "item": "NYS0095",
+   "family": "ny-plain-steel",
+   "construction": "plain",
+   "material": "Tin Coated NY Steel",
+   "gauge": 0.0095,
+   "unitWeight": 0.00002000295239,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFPL0095"
+   }
+  },
+  {
+   "id": "daddario-NYS010",
+   "item": "NYS010",
+   "family": "ny-plain-steel",
+   "construction": "plain",
+   "material": "Tin Coated NY Steel",
+   "gauge": 0.01,
+   "unitWeight": 0.00002216393617,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFPL010"
+   }
+  },
+  {
+   "id": "daddario-NYS0105",
+   "item": "NYS0105",
+   "family": "ny-plain-steel",
+   "construction": "plain",
+   "material": "Tin Coated NY Steel",
+   "gauge": 0.0105,
+   "unitWeight": 0.00002443573963,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFPL0105"
+   }
+  },
+  {
+   "id": "daddario-NYS011",
+   "item": "NYS011",
+   "family": "ny-plain-steel",
+   "construction": "plain",
+   "material": "Tin Coated NY Steel",
+   "gauge": 0.011,
+   "unitWeight": 0.00002681836277,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFPL011"
+   }
+  },
+  {
+   "id": "daddario-NYS0115",
+   "item": "NYS0115",
+   "family": "ny-plain-steel",
+   "construction": "plain",
+   "material": "Tin Coated NY Steel",
+   "gauge": 0.0115,
+   "unitWeight": 0.00002931180559,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFPL0115"
+   }
+  },
+  {
+   "id": "daddario-NYS012",
+   "item": "NYS012",
+   "family": "ny-plain-steel",
+   "construction": "plain",
+   "material": "Tin Coated NY Steel",
+   "gauge": 0.012,
+   "unitWeight": 0.00003191606809,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFPL012"
+   }
+  },
+  {
+   "id": "daddario-NYS0125",
+   "item": "NYS0125",
+   "family": "ny-plain-steel",
+   "construction": "plain",
+   "material": "Tin Coated NY Steel",
+   "gauge": 0.0125,
+   "unitWeight": 0.00003463115027,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFPL0125"
+   }
+  },
+  {
+   "id": "daddario-NYS013",
+   "item": "NYS013",
+   "family": "ny-plain-steel",
+   "construction": "plain",
+   "material": "Tin Coated NY Steel",
+   "gauge": 0.013,
+   "unitWeight": 0.00003745705213,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFPL013"
+   }
+  },
+  {
+   "id": "daddario-NYS0135",
+   "item": "NYS0135",
+   "family": "ny-plain-steel",
+   "construction": "plain",
+   "material": "Tin Coated NY Steel",
+   "gauge": 0.0135,
+   "unitWeight": 0.00004039377367,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFPL0135"
+   }
+  },
+  {
+   "id": "daddario-NYS014",
+   "item": "NYS014",
+   "family": "ny-plain-steel",
+   "construction": "plain",
+   "material": "Tin Coated NY Steel",
+   "gauge": 0.014,
+   "unitWeight": 0.0000434413149,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFPL014"
+   }
+  },
+  {
+   "id": "daddario-NYS015",
+   "item": "NYS015",
+   "family": "ny-plain-steel",
+   "construction": "plain",
+   "material": "Tin Coated NY Steel",
+   "gauge": 0.015,
+   "unitWeight": 0.00004986885638,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFPL015"
+   }
+  },
+  {
+   "id": "daddario-NYS016",
+   "item": "NYS016",
+   "family": "ny-plain-steel",
+   "construction": "plain",
+   "material": "Tin Coated NY Steel",
+   "gauge": 0.016,
+   "unitWeight": 0.0000567396766,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFPL016"
+   }
+  },
+  {
+   "id": "daddario-NYS017",
+   "item": "NYS017",
+   "family": "ny-plain-steel",
+   "construction": "plain",
+   "material": "Tin Coated NY Steel",
+   "gauge": 0.017,
+   "unitWeight": 0.00006405377553,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFPL017"
+   }
+  },
+  {
+   "id": "daddario-NYS018",
+   "item": "NYS018",
+   "family": "ny-plain-steel",
+   "construction": "plain",
+   "material": "Tin Coated NY Steel",
+   "gauge": 0.018,
+   "unitWeight": 0.00007181115319,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFPL018"
+   }
+  },
+  {
+   "id": "daddario-NYS019",
+   "item": "NYS019",
+   "family": "ny-plain-steel",
+   "construction": "plain",
+   "material": "Tin Coated NY Steel",
+   "gauge": 0.019,
+   "unitWeight": 0.00008001180958,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFPL019"
+   }
+  },
+  {
+   "id": "daddario-NYS020",
+   "item": "NYS020",
+   "family": "ny-plain-steel",
+   "construction": "plain",
+   "material": "Tin Coated NY Steel",
+   "gauge": 0.02,
+   "unitWeight": 0.00008865574468,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFPL020"
+   }
+  },
+  {
+   "id": "daddario-NYS021",
+   "item": "NYS021",
+   "family": "ny-plain-steel",
+   "construction": "plain",
+   "material": "Tin Coated NY Steel",
+   "gauge": 0.021,
+   "unitWeight": 0.00009774295851,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFPL021"
+   }
+  },
+  {
+   "id": "daddario-NYS022",
+   "item": "NYS022",
+   "family": "ny-plain-steel",
+   "construction": "plain",
+   "material": "Tin Coated NY Steel",
+   "gauge": 0.022,
+   "unitWeight": 0.0001072734511,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFPL022"
+   }
+  },
+  {
+   "id": "daddario-NYS024",
+   "item": "NYS024",
+   "family": "ny-plain-steel",
+   "construction": "plain",
+   "material": "Tin Coated NY Steel",
+   "gauge": 0.024,
+   "unitWeight": 0.0001276642723,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFPL024"
+   }
+  },
+  {
+   "id": "daddario-NYS026",
+   "item": "NYS026",
+   "family": "ny-plain-steel",
+   "construction": "plain",
+   "material": "Tin Coated NY Steel",
+   "gauge": 0.026,
+   "unitWeight": 0.0001498282085,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFPL026"
+   }
+  },
+  {
+   "id": "daddario-NYNW017",
+   "item": "NYNW017",
+   "family": "nyxl-round",
+   "construction": "wound",
+   "material": "NYXL",
+   "gauge": 0.017,
+   "unitWeight": 0.00005438437307,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFNP017"
+   }
+  },
+  {
+   "id": "daddario-NYNW018",
+   "item": "NYNW018",
+   "family": "nyxl-round",
+   "construction": "wound",
+   "material": "NYXL",
+   "gauge": 0.018,
+   "unitWeight": 0.00006169053718,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFNP018"
+   }
+  },
+  {
+   "id": "daddario-NYNW019",
+   "item": "NYNW019",
+   "family": "nyxl-round",
+   "construction": "wound",
+   "material": "NYXL",
+   "gauge": 0.019,
+   "unitWeight": 0.00006948548602,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFNP019"
+   }
+  },
+  {
+   "id": "daddario-NYNW020",
+   "item": "NYNW020",
+   "family": "nyxl-round",
+   "construction": "wound",
+   "material": "NYXL",
+   "gauge": 0.02,
+   "unitWeight": 0.00007369174747,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFNP020"
+   }
+  },
+  {
+   "id": "daddario-NYNW021",
+   "item": "NYNW021",
+   "family": "nyxl-round",
+   "construction": "wound",
+   "material": "NYXL",
+   "gauge": 0.021,
+   "unitWeight": 0.00008212067467,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFNP021"
+   }
+  },
+  {
+   "id": "daddario-NYNW022",
+   "item": "NYNW022",
+   "family": "nyxl-round",
+   "construction": "wound",
+   "material": "NYXL",
+   "gauge": 0.022,
+   "unitWeight": 0.00009103838661,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFNP022"
+   }
+  },
+  {
+   "id": "daddario-NYNW023",
+   "item": "NYNW023",
+   "family": "nyxl-round",
+   "construction": "wound",
+   "material": "NYXL",
+   "gauge": 0.023,
+   "unitWeight": 0.0001004448833,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFNP023"
+   }
+  },
+  {
+   "id": "daddario-NYNW024",
+   "item": "NYNW024",
+   "family": "nyxl-round",
+   "construction": "wound",
+   "material": "NYXL",
+   "gauge": 0.024,
+   "unitWeight": 0.0001078481655,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFNP024"
+   }
+  },
+  {
+   "id": "daddario-NYNW025",
+   "item": "NYNW025",
+   "family": "nyxl-round",
+   "construction": "wound",
+   "material": "NYXL",
+   "gauge": 0.025,
+   "unitWeight": 0.0001180604361,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFNP025"
+   }
+  },
+  {
+   "id": "daddario-NYNW026",
+   "item": "NYNW026",
+   "family": "nyxl-round",
+   "construction": "wound",
+   "material": "NYXL",
+   "gauge": 0.026,
+   "unitWeight": 0.0001260818473,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFNP026"
+   }
+  },
+  {
+   "id": "daddario-NYNW028",
+   "item": "NYNW028",
+   "family": "nyxl-round",
+   "construction": "wound",
+   "material": "NYXL",
+   "gauge": 0.028,
+   "unitWeight": 0.0001447889637,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFNP028"
+   }
+  },
+  {
+   "id": "daddario-NYNW029",
+   "item": "NYNW029",
+   "family": "nyxl-round",
+   "construction": "wound",
+   "material": "NYXL",
+   "gauge": 0.029,
+   "unitWeight": 0.0001601890666,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFNP029"
+   }
+  },
+  {
+   "id": "daddario-NYNW030",
+   "item": "NYNW030",
+   "family": "nyxl-round",
+   "construction": "wound",
+   "material": "NYXL",
+   "gauge": 0.03,
+   "unitWeight": 0.0001696115699,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFNP030"
+   }
+  },
+  {
+   "id": "daddario-NYNW031",
+   "item": "NYNW031",
+   "family": "nyxl-round",
+   "construction": "wound",
+   "material": "NYXL",
+   "gauge": 0.031,
+   "unitWeight": 0.0001793352129,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFNP031"
+   }
+  },
+  {
+   "id": "daddario-NYNW032",
+   "item": "NYNW032",
+   "family": "nyxl-round",
+   "construction": "wound",
+   "material": "NYXL",
+   "gauge": 0.032,
+   "unitWeight": 0.0001893599957,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFNP032"
+   }
+  },
+  {
+   "id": "daddario-NYNW033",
+   "item": "NYNW033",
+   "family": "nyxl-round",
+   "construction": "wound",
+   "material": "NYXL",
+   "gauge": 0.033,
+   "unitWeight": 0.0002026419644,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFNP033"
+   }
+  },
+  {
+   "id": "daddario-NYNW034",
+   "item": "NYNW034",
+   "family": "nyxl-round",
+   "construction": "wound",
+   "material": "NYXL",
+   "gauge": 0.034,
+   "unitWeight": 0.0002103129804,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFNP034"
+   }
+  },
+  {
+   "id": "daddario-NYNW035",
+   "item": "NYNW035",
+   "family": "nyxl-round",
+   "construction": "wound",
+   "material": "NYXL",
+   "gauge": 0.035,
+   "unitWeight": 0.0002242289274,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFNP035"
+   }
+  },
+  {
+   "id": "daddario-NYNW036",
+   "item": "NYNW036",
+   "family": "nyxl-round",
+   "construction": "wound",
+   "material": "NYXL",
+   "gauge": 0.036,
+   "unitWeight": 0.000232470524,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFNP036"
+   }
+  },
+  {
+   "id": "daddario-NYNW037",
+   "item": "NYNW037",
+   "family": "nyxl-round",
+   "construction": "wound",
+   "material": "NYXL",
+   "gauge": 0.037,
+   "unitWeight": 0.0002470204493,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFNP037"
+   }
+  },
+  {
+   "id": "daddario-NYNW038",
+   "item": "NYNW038",
+   "family": "nyxl-round",
+   "construction": "wound",
+   "material": "NYXL",
+   "gauge": 0.038,
+   "unitWeight": 0.0002558326264,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFNP038"
+   }
+  },
+  {
+   "id": "daddario-NYNW039",
+   "item": "NYNW039",
+   "family": "nyxl-round",
+   "construction": "wound",
+   "material": "NYXL",
+   "gauge": 0.039,
+   "unitWeight": 0.0002710165301,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFNP039"
+   }
+  },
+  {
+   "id": "daddario-NYNW040",
+   "item": "NYNW040",
+   "family": "nyxl-round",
+   "construction": "wound",
+   "material": "NYXL",
+   "gauge": 0.04,
+   "unitWeight": 0.0002866892186,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFNP040"
+   }
+  },
+  {
+   "id": "daddario-NYNW042",
+   "item": "NYNW042",
+   "family": "nyxl-round",
+   "construction": "wound",
+   "material": "NYXL",
+   "gauge": 0.042,
+   "unitWeight": 0.0003125238366,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFNP042"
+   }
+  },
+  {
+   "id": "daddario-NYNW043",
+   "item": "NYNW043",
+   "family": "nyxl-round",
+   "construction": "wound",
+   "material": "NYXL",
+   "gauge": 0.043,
+   "unitWeight": 0.0003293192882,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFNP043"
+   }
+  },
+  {
+   "id": "daddario-NYNW044",
+   "item": "NYNW044",
+   "family": "nyxl-round",
+   "construction": "wound",
+   "material": "NYXL",
+   "gauge": 0.044,
+   "unitWeight": 0.0003395630135,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFNP044"
+   }
+  },
+  {
+   "id": "daddario-NYNW045",
+   "item": "NYNW045",
+   "family": "nyxl-round",
+   "construction": "wound",
+   "material": "NYXL",
+   "gauge": 0.045,
+   "unitWeight": 0.0003502321258,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFNP045"
+   }
+  },
+  {
+   "id": "daddario-NYNW046",
+   "item": "NYNW046",
+   "family": "nyxl-round",
+   "construction": "wound",
+   "material": "NYXL",
+   "gauge": 0.046,
+   "unitWeight": 0.0003678067493,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFNP046"
+   }
+  },
+  {
+   "id": "daddario-NYNW047",
+   "item": "NYNW047",
+   "family": "nyxl-round",
+   "construction": "wound",
+   "material": "NYXL",
+   "gauge": 0.047,
+   "unitWeight": 0.0003858701576,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFNP047"
+   }
+  },
+  {
+   "id": "daddario-NYNW048",
+   "item": "NYNW048",
+   "family": "nyxl-round",
+   "construction": "wound",
+   "material": "NYXL",
+   "gauge": 0.048,
+   "unitWeight": 0.000397255044,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFNP048"
+   }
+  },
+  {
+   "id": "daddario-NYNW049",
+   "item": "NYNW049",
+   "family": "nyxl-round",
+   "construction": "wound",
+   "material": "NYXL",
+   "gauge": 0.049,
+   "unitWeight": 0.0004124309009,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFNP049"
+   }
+  },
+  {
+   "id": "daddario-NYNW050",
+   "item": "NYNW050",
+   "family": "nyxl-round",
+   "construction": "wound",
+   "material": "NYXL",
+   "gauge": 0.05,
+   "unitWeight": 0.0004279078975,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFNP050"
+   }
+  },
+  {
+   "id": "daddario-NYNW052",
+   "item": "NYNW052",
+   "family": "nyxl-round",
+   "construction": "wound",
+   "material": "NYXL",
+   "gauge": 0.052,
+   "unitWeight": 0.0004597653099,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFNP052"
+   }
+  },
+  {
+   "id": "daddario-NYNW053",
+   "item": "NYNW053",
+   "family": "nyxl-round",
+   "construction": "wound",
+   "material": "NYXL",
+   "gauge": 0.053,
+   "unitWeight": 0.0004797306533,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFNP053"
+   }
+  },
+  {
+   "id": "daddario-NYNW054",
+   "item": "NYNW054",
+   "family": "nyxl-round",
+   "construction": "wound",
+   "material": "NYXL",
+   "gauge": 0.054,
+   "unitWeight": 0.0005134266029,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFNP054"
+   }
+  },
+  {
+   "id": "daddario-NYNW056",
+   "item": "NYNW056",
+   "family": "nyxl-round",
+   "construction": "wound",
+   "material": "NYXL",
+   "gauge": 0.056,
+   "unitWeight": 0.0005483271115,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFNP056"
+   }
+  },
+  {
+   "id": "daddario-NYNW057",
+   "item": "NYNW057",
+   "family": "nyxl-round",
+   "construction": "wound",
+   "material": "NYXL",
+   "gauge": 0.057,
+   "unitWeight": 0.0005700491962,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFNP057"
+   }
+  },
+  {
+   "id": "daddario-NYNW058",
+   "item": "NYNW058",
+   "family": "nyxl-round",
+   "construction": "wound",
+   "material": "NYXL",
+   "gauge": 0.058,
+   "unitWeight": 0.0005922600658,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFNP058"
+   }
+  },
+  {
+   "id": "daddario-NYNW059",
+   "item": "NYNW059",
+   "family": "nyxl-round",
+   "construction": "wound",
+   "material": "NYXL",
+   "gauge": 0.059,
+   "unitWeight": 0.000618030082,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFNP059"
+   }
+  },
+  {
+   "id": "daddario-NYNW060",
+   "item": "NYNW060",
+   "family": "nyxl-round",
+   "construction": "wound",
+   "material": "NYXL",
+   "gauge": 0.06,
+   "unitWeight": 0.000638148159,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFNP060"
+   }
+  },
+  {
+   "id": "daddario-NYNW062",
+   "item": "NYNW062",
+   "family": "nyxl-round",
+   "construction": "wound",
+   "material": "NYXL",
+   "gauge": 0.062,
+   "unitWeight": 0.0006800342425,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFNP062"
+   }
+  },
+  {
+   "id": "daddario-NYNW063",
+   "item": "NYNW063",
+   "family": "nyxl-round",
+   "construction": "wound",
+   "material": "NYXL",
+   "gauge": 0.063,
+   "unitWeight": 0.0006921782839,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFNP063"
+   }
+  },
+  {
+   "id": "daddario-NYNW064",
+   "item": "NYNW064",
+   "family": "nyxl-round",
+   "construction": "wound",
+   "material": "NYXL",
+   "gauge": 0.064,
+   "unitWeight": 0.0007324478241,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFNP064"
+   }
+  },
+  {
+   "id": "daddario-NYNW065",
+   "item": "NYNW065",
+   "family": "nyxl-round",
+   "construction": "wound",
+   "material": "NYXL",
+   "gauge": 0.065,
+   "unitWeight": 0.0007408980373,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFNP065"
+   }
+  },
+  {
+   "id": "daddario-NYNW066",
+   "item": "NYNW066",
+   "family": "nyxl-round",
+   "construction": "wound",
+   "material": "NYXL",
+   "gauge": 0.066,
+   "unitWeight": 0.0007661272778,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFNP066"
+   }
+  },
+  {
+   "id": "daddario-NYNW068",
+   "item": "NYNW068",
+   "family": "nyxl-round",
+   "construction": "wound",
+   "material": "NYXL",
+   "gauge": 0.068,
+   "unitWeight": 0.0008127181146,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFNP068"
+   }
+  },
+  {
+   "id": "daddario-NYNW070",
+   "item": "NYNW070",
+   "family": "nyxl-round",
+   "construction": "wound",
+   "material": "NYXL",
+   "gauge": 0.07,
+   "unitWeight": 0.0008567162125,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFNP070"
+   }
+  },
+  {
+   "id": "daddario-NYNW072",
+   "item": "NYNW072",
+   "family": "nyxl-round",
+   "construction": "wound",
+   "material": "NYXL",
+   "gauge": 0.072,
+   "unitWeight": 0.0009019188693,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFNP072"
+   }
+  },
+  {
+   "id": "daddario-NYNW074",
+   "item": "NYNW074",
+   "family": "nyxl-round",
+   "construction": "wound",
+   "material": "NYXL",
+   "gauge": 0.074,
+   "unitWeight": 0.0009440647278,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFNP074"
+   }
+  },
+  {
+   "id": "daddario-NYNW076",
+   "item": "NYNW076",
+   "family": "nyxl-round",
+   "construction": "wound",
+   "material": "NYXL",
+   "gauge": 0.076,
+   "unitWeight": 0.001000386862,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFNP076"
+   }
+  },
+  {
+   "id": "daddario-NYNW078",
+   "item": "NYNW078",
+   "family": "nyxl-round",
+   "construction": "wound",
+   "material": "NYXL",
+   "gauge": 0.078,
+   "unitWeight": 0.001049234894,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFNP078"
+   }
+  },
+  {
+   "id": "daddario-NYNW080",
+   "item": "NYNW080",
+   "family": "nyxl-round",
+   "construction": "wound",
+   "material": "NYXL",
+   "gauge": 0.08,
+   "unitWeight": 0.001099287486,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U2AGFNP080"
+   }
+  },
+  {
+   "id": "daddario-PL007",
+   "item": "PL007",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Tin Coated Steel",
+   "gauge": 0.007,
+   "unitWeight": 0.00001086032872,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFPL007"
+   }
+  },
+  {
+   "id": "daddario-PL008",
+   "item": "PL008",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Tin Coated Steel",
+   "gauge": 0.008,
+   "unitWeight": 0.00001418491915,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFPL008"
+   }
+  },
+  {
+   "id": "daddario-PL0085",
+   "item": "PL0085",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Tin Coated Steel",
+   "gauge": 0.0085,
+   "unitWeight": 0.00001601344388,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFPL0085"
+   }
+  },
+  {
+   "id": "daddario-PL009",
+   "item": "PL009",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Tin Coated Steel",
+   "gauge": 0.009,
+   "unitWeight": 0.0000179527883,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFPL009"
+   }
+  },
+  {
+   "id": "daddario-PL0095",
+   "item": "PL0095",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Tin Coated Steel",
+   "gauge": 0.0095,
+   "unitWeight": 0.00002000295239,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFPL0095"
+   }
+  },
+  {
+   "id": "daddario-PL010",
+   "item": "PL010",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Tin Coated Steel",
+   "gauge": 0.01,
+   "unitWeight": 0.00002216393617,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFPL010"
+   }
+  },
+  {
+   "id": "daddario-PL0105",
+   "item": "PL0105",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Tin Coated Steel",
+   "gauge": 0.0105,
+   "unitWeight": 0.00002443573963,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFPL0105"
+   }
+  },
+  {
+   "id": "daddario-PL011",
+   "item": "PL011",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Tin Coated Steel",
+   "gauge": 0.011,
+   "unitWeight": 0.00002681836277,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFPL011"
+   }
+  },
+  {
+   "id": "daddario-PL0115",
+   "item": "PL0115",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Tin Coated Steel",
+   "gauge": 0.0115,
+   "unitWeight": 0.00002931180559,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFPL0115"
+   }
+  },
+  {
+   "id": "daddario-PL012",
+   "item": "PL012",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Tin Coated Steel",
+   "gauge": 0.012,
+   "unitWeight": 0.00003191606809,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFPL012"
+   }
+  },
+  {
+   "id": "daddario-PL0125",
+   "item": "PL0125",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Tin Coated Steel",
+   "gauge": 0.0125,
+   "unitWeight": 0.00003463115027,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFPL0125"
+   }
+  },
+  {
+   "id": "daddario-PL013",
+   "item": "PL013",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Tin Coated Steel",
+   "gauge": 0.013,
+   "unitWeight": 0.00003745705213,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFPL013"
+   }
+  },
+  {
+   "id": "daddario-PL0135",
+   "item": "PL0135",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Tin Coated Steel",
+   "gauge": 0.0135,
+   "unitWeight": 0.00004039377367,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFPL0135"
+   }
+  },
+  {
+   "id": "daddario-PL014",
+   "item": "PL014",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Tin Coated Steel",
+   "gauge": 0.014,
+   "unitWeight": 0.0000434413149,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFPL014"
+   }
+  },
+  {
+   "id": "daddario-PL015",
+   "item": "PL015",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Tin Coated Steel",
+   "gauge": 0.015,
+   "unitWeight": 0.00004986885638,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFPL015"
+   }
+  },
+  {
+   "id": "daddario-PL0155",
+   "item": "PL0155",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Tin Coated Steel",
+   "gauge": 0.0155,
+   "unitWeight": 0.00005324885665,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFPL0155"
+   }
+  },
+  {
+   "id": "daddario-PL016",
+   "item": "PL016",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Tin Coated Steel",
+   "gauge": 0.016,
+   "unitWeight": 0.0000567396766,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFPL016"
+   }
+  },
+  {
+   "id": "daddario-PL0165",
+   "item": "PL0165",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Tin Coated Steel",
+   "gauge": 0.0165,
+   "unitWeight": 0.00006034131623,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFPL0165"
+   }
+  },
+  {
+   "id": "daddario-PL017",
+   "item": "PL017",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Tin Coated Steel",
+   "gauge": 0.017,
+   "unitWeight": 0.00006405377553,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFPL017"
+   }
+  },
+  {
+   "id": "daddario-PL018",
+   "item": "PL018",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Tin Coated Steel",
+   "gauge": 0.018,
+   "unitWeight": 0.00007181115319,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFPL018"
+   }
+  },
+  {
+   "id": "daddario-PL019",
+   "item": "PL019",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Tin Coated Steel",
+   "gauge": 0.019,
+   "unitWeight": 0.00008001180958,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFPL019"
+   }
+  },
+  {
+   "id": "daddario-PL020",
+   "item": "PL020",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Tin Coated Steel",
+   "gauge": 0.02,
+   "unitWeight": 0.00008865574468,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFPL020"
+   }
+  },
+  {
+   "id": "daddario-PL021",
+   "item": "PL021",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Tin Coated Steel",
+   "gauge": 0.021,
+   "unitWeight": 0.00009774295851,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFPL021"
+   }
+  },
+  {
+   "id": "daddario-PL022",
+   "item": "PL022",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Tin Coated Steel",
+   "gauge": 0.022,
+   "unitWeight": 0.0001072734511,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFPL022"
+   }
+  },
+  {
+   "id": "daddario-PL024",
+   "item": "PL024",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Tin Coated Steel",
+   "gauge": 0.024,
+   "unitWeight": 0.0001276642723,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFPL024"
+   }
+  },
+  {
+   "id": "daddario-PL026",
+   "item": "PL026",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Tin Coated Steel",
+   "gauge": 0.026,
+   "unitWeight": 0.0001498282085,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFPL026"
+   }
+  },
+  {
+   "id": "daddario-PNG023",
+   "item": "PNG023",
+   "family": "pure-nickel-round",
+   "construction": "wound",
+   "material": "Pure Nickel",
+   "gauge": 0.023,
+   "unitWeight": 0.000115018937,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "X1AGFPN023"
+   }
+  },
+  {
+   "id": "daddario-PNG025",
+   "item": "PNG025",
+   "family": "pure-nickel-round",
+   "construction": "wound",
+   "material": "Pure Nickel",
+   "gauge": 0.025,
+   "unitWeight": 0.0001325233199,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "X1AGFPN025"
+   }
+  },
+  {
+   "id": "daddario-PNG027",
+   "item": "PNG027",
+   "family": "pure-nickel-round",
+   "construction": "wound",
+   "material": "Pure Nickel",
+   "gauge": 0.027,
+   "unitWeight": 0.0001513879616,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "X1AGFPN027"
+   }
+  },
+  {
+   "id": "daddario-PNG031",
+   "item": "PNG031",
+   "family": "pure-nickel-round",
+   "construction": "wound",
+   "material": "Pure Nickel",
+   "gauge": 0.031,
+   "unitWeight": 0.0002067287313,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "X1AGFPN031"
+   }
+  },
+  {
+   "id": "daddario-PNG035",
+   "item": "PNG035",
+   "family": "pure-nickel-round",
+   "construction": "wound",
+   "material": "Pure Nickel",
+   "gauge": 0.035,
+   "unitWeight": 0.0002554116777,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "X1AGFPN035"
+   }
+  },
+  {
+   "id": "daddario-PNG037",
+   "item": "PNG037",
+   "family": "pure-nickel-round",
+   "construction": "wound",
+   "material": "Pure Nickel",
+   "gauge": 0.037,
+   "unitWeight": 0.0002817935391,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "X1AGFPN037"
+   }
+  },
+  {
+   "id": "daddario-PNG041",
+   "item": "PNG041",
+   "family": "pure-nickel-round",
+   "construction": "wound",
+   "material": "Pure Nickel",
+   "gauge": 0.041,
+   "unitWeight": 0.0003437908386,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "X1AGFPN041"
+   }
+  },
+  {
+   "id": "daddario-PNG045",
+   "item": "PNG045",
+   "family": "pure-nickel-round",
+   "construction": "wound",
+   "material": "Pure Nickel",
+   "gauge": 0.045,
+   "unitWeight": 0.0004062195581,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "X1AGFPN045"
+   }
+  },
+  {
+   "id": "daddario-PNG048",
+   "item": "PNG048",
+   "family": "pure-nickel-round",
+   "construction": "wound",
+   "material": "Pure Nickel",
+   "gauge": 0.048,
+   "unitWeight": 0.0004594828498,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "X1AGFPN048"
+   }
+  },
+  {
+   "id": "daddario-CG020",
+   "item": "CG020",
+   "family": "stainless-flat",
+   "construction": "wound",
+   "material": "Stainless Steel",
+   "gauge": 0.02,
+   "unitWeight": 0.00009207115997,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFF1020"
+   }
+  },
+  {
+   "id": "daddario-CG021",
+   "item": "CG021",
+   "family": "stainless-flat",
+   "construction": "wound",
+   "material": "Stainless Steel",
+   "gauge": 0.021,
+   "unitWeight": 0.0001017899663,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFF1021"
+   }
+  },
+  {
+   "id": "daddario-CG022",
+   "item": "CG022",
+   "family": "stainless-flat",
+   "construction": "wound",
+   "material": "Stainless Steel",
+   "gauge": 0.022,
+   "unitWeight": 0.0001109256231,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFF1022"
+   }
+  },
+  {
+   "id": "daddario-CG024",
+   "item": "CG024",
+   "family": "stainless-flat",
+   "construction": "wound",
+   "material": "Stainless Steel",
+   "gauge": 0.024,
+   "unitWeight": 0.0001315351279,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFF1024"
+   }
+  },
+  {
+   "id": "daddario-CG025",
+   "item": "CG025",
+   "family": "stainless-flat",
+   "construction": "wound",
+   "material": "Stainless Steel",
+   "gauge": 0.025,
+   "unitWeight": 0.0001418954959,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFF1025"
+   }
+  },
+  {
+   "id": "daddario-CG026",
+   "item": "CG026",
+   "family": "stainless-flat",
+   "construction": "wound",
+   "material": "Stainless Steel",
+   "gauge": 0.026,
+   "unitWeight": 0.0001538996745,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFF1026"
+   }
+  },
+  {
+   "id": "daddario-CG028",
+   "item": "CG028",
+   "family": "stainless-flat",
+   "construction": "wound",
+   "material": "Stainless Steel",
+   "gauge": 0.028,
+   "unitWeight": 0.0001733212861,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFF1028"
+   }
+  },
+  {
+   "id": "daddario-CG029",
+   "item": "CG029",
+   "family": "stainless-flat",
+   "construction": "wound",
+   "material": "Stainless Steel",
+   "gauge": 0.029,
+   "unitWeight": 0.0001787217502,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFF1029"
+   }
+  },
+  {
+   "id": "daddario-CG030",
+   "item": "CG030",
+   "family": "stainless-flat",
+   "construction": "wound",
+   "material": "Stainless Steel",
+   "gauge": 0.03,
+   "unitWeight": 0.0001841222142,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFF1030"
+   }
+  },
+  {
+   "id": "daddario-CG032",
+   "item": "CG032",
+   "family": "stainless-flat",
+   "construction": "wound",
+   "material": "Stainless Steel",
+   "gauge": 0.032,
+   "unitWeight": 0.0002079292646,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFF1032"
+   }
+  },
+  {
+   "id": "daddario-CG034",
+   "item": "CG034",
+   "family": "stainless-flat",
+   "construction": "wound",
+   "material": "Stainless Steel",
+   "gauge": 0.034,
+   "unitWeight": 0.0002321939034,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFF1034"
+   }
+  },
+  {
+   "id": "daddario-CG035",
+   "item": "CG035",
+   "family": "stainless-flat",
+   "construction": "wound",
+   "material": "Stainless Steel",
+   "gauge": 0.035,
+   "unitWeight": 0.0002468686011,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFF1035"
+   }
+  },
+  {
+   "id": "daddario-CG038",
+   "item": "CG038",
+   "family": "stainless-flat",
+   "construction": "wound",
+   "material": "Stainless Steel",
+   "gauge": 0.038,
+   "unitWeight": 0.00029025107,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFF1038"
+   }
+  },
+  {
+   "id": "daddario-CG039",
+   "item": "CG039",
+   "family": "stainless-flat",
+   "construction": "wound",
+   "material": "Stainless Steel",
+   "gauge": 0.039,
+   "unitWeight": 0.0003066351684,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFF1039"
+   }
+  },
+  {
+   "id": "daddario-CG040",
+   "item": "CG040",
+   "family": "stainless-flat",
+   "construction": "wound",
+   "material": "Stainless Steel",
+   "gauge": 0.04,
+   "unitWeight": 0.0003300962129,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFF1040"
+   }
+  },
+  {
+   "id": "daddario-CG042",
+   "item": "CG042",
+   "family": "stainless-flat",
+   "construction": "wound",
+   "material": "Stainless Steel",
+   "gauge": 0.042,
+   "unitWeight": 0.000349590459,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFF1042"
+   }
+  },
+  {
+   "id": "daddario-CG044",
+   "item": "CG044",
+   "family": "stainless-flat",
+   "construction": "wound",
+   "material": "Stainless Steel",
+   "gauge": 0.044,
+   "unitWeight": 0.0003898442064,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFF1044"
+   }
+  },
+  {
+   "id": "daddario-CG045",
+   "item": "CG045",
+   "family": "stainless-flat",
+   "construction": "wound",
+   "material": "Stainless Steel",
+   "gauge": 0.045,
+   "unitWeight": 0.0004085611767,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFF1045"
+   }
+  },
+  {
+   "id": "daddario-CG048",
+   "item": "CG048",
+   "family": "stainless-flat",
+   "construction": "wound",
+   "material": "Stainless Steel",
+   "gauge": 0.048,
+   "unitWeight": 0.0004682502577,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFF1048"
+   }
+  },
+  {
+   "id": "daddario-CG050",
+   "item": "CG050",
+   "family": "stainless-flat",
+   "construction": "wound",
+   "material": "Stainless Steel",
+   "gauge": 0.05,
+   "unitWeight": 0.0004848963103,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFF1050"
+   }
+  },
+  {
+   "id": "daddario-CG052",
+   "item": "CG052",
+   "family": "stainless-flat",
+   "construction": "wound",
+   "material": "Stainless Steel",
+   "gauge": 0.052,
+   "unitWeight": 0.0005185588569,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFF1052"
+   }
+  },
+  {
+   "id": "daddario-CG054",
+   "item": "CG054",
+   "family": "stainless-flat",
+   "construction": "wound",
+   "material": "Stainless Steel",
+   "gauge": 0.054,
+   "unitWeight": 0.0005673652371,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFF1054"
+   }
+  },
+  {
+   "id": "daddario-CG056",
+   "item": "CG056",
+   "family": "stainless-flat",
+   "construction": "wound",
+   "material": "Stainless Steel",
+   "gauge": 0.056,
+   "unitWeight": 0.0006043132984,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFF1056"
+   }
+  },
+  {
+   "id": "daddario-CG058",
+   "item": "CG058",
+   "family": "stainless-flat",
+   "construction": "wound",
+   "material": "Stainless Steel",
+   "gauge": 0.058,
+   "unitWeight": 0.0006424735344,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFF1058"
+   }
+  },
+  {
+   "id": "daddario-CG060",
+   "item": "CG060",
+   "family": "stainless-flat",
+   "construction": "wound",
+   "material": "Stainless Steel",
+   "gauge": 0.06,
+   "unitWeight": 0.0007201085198,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFF1060"
+   }
+  },
+  {
+   "id": "daddario-CG065",
+   "item": "CG065",
+   "family": "stainless-flat",
+   "construction": "wound",
+   "material": "Stainless Steel",
+   "gauge": 0.065,
+   "unitWeight": 0.0008584281921,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFF1065"
+   }
+  },
+  {
+   "id": "daddario-CG075",
+   "item": "CG075",
+   "family": "stainless-flat",
+   "construction": "wound",
+   "material": "Stainless Steel",
+   "gauge": 0.075,
+   "unitWeight": 0.001113098597,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFF1075"
+   }
+  },
+  {
+   "id": "daddario-CG080",
+   "item": "CG080",
+   "family": "stainless-flat",
+   "construction": "wound",
+   "material": "Stainless Steel",
+   "gauge": 0.08,
+   "unitWeight": 0.001311675235,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_sample.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "U1AGFF1080"
+   }
+  }
+ ]
+}

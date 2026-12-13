@@ -1,0 +1,34 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "strings.schema.json",
+  "title": "Pojedyncze struny producenta z masami jednostkowymi",
+  "type": "object",
+  "required": ["manufacturer", "strings"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "manufacturer": { "type": "string", "minLength": 1 },
+    "generatedBy": { "type": "string" },
+    "notes": { "type": "string" },
+    "strings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "item", "family", "construction", "gauge", "unitWeight", "data", "source"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9-]+-[A-Za-z0-9.-]+$" },
+          "item": { "type": "string", "minLength": 1 },
+          "family": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+          "construction": { "enum": ["plain", "wound"] },
+          "material": { "type": "string" },
+          "gauge": { "type": "number", "exclusiveMinimum": 0.005, "maximum": 0.2, "description": "Średnica w calach." },
+          "unitWeight": { "type": "number", "exclusiveMinimum": 0, "maximum": 0.01, "description": "Masa jednostkowa w lb/cal." },
+          "data": { "const": "manufacturer", "description": "W plikach strings/ trzymamy wyłącznie dane producenta." },
+          "note": { "type": "string" },
+          "source": { "$ref": "source.schema.json" }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

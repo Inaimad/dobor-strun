@@ -1,0 +1,7801 @@
+{
+ "$schema": "../schema/sets.schema.json",
+ "manufacturer": "D'Addario",
+ "generatedBy": "scripts/import-sources.mjs",
+ "notes": "Skład kompletów i masy jednostkowe strun w kompletach z danych kalkulatora String Tension Pro. officialTensions: naciągi podane przez D'Addario w tabeli kompletów, używane w testach.",
+ "sets": [
+  {
+   "id": "daddario-ecg23",
+   "sku": "ECG23",
+   "name": "ECG23 10–48",
+   "strings": 6,
+   "woundMaterial": "Stainless Steel",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "ECG23"
+   },
+   "gauges": [
+    {
+     "gauge": 0.01,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL010",
+     "unitWeight": 0.0000221639,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.014,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL014",
+     "unitWeight": 0.0000434413,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.02,
+     "construction": "wound",
+     "family": "stainless-flat",
+     "item": "CG020",
+     "unitWeight": 0.0000920712,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.028,
+     "construction": "wound",
+     "family": "stainless-flat",
+     "item": "CG028",
+     "unitWeight": 0.0001733213,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.038,
+     "construction": "wound",
+     "family": "stainless-flat",
+     "item": "CG038",
+     "unitWeight": 0.0002902511,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.048,
+     "construction": "wound",
+     "family": "stainless-flat",
+     "item": "CG048",
+     "unitWeight": 0.0004682503,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2"
+    ],
+    "tensionsLbs": [
+     16.224,
+     17.846,
+     23.828,
+     25.174,
+     23.66,
+     21.422
+    ],
+    "tensionsKg": [
+     7.375,
+     8.112,
+     10.831,
+     11.443,
+     10.755,
+     9.737
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-ecg23pl",
+   "sku": "ECG23PL",
+   "name": "ECG23PL 10–48",
+   "strings": 6,
+   "woundMaterial": "Stainless Steel",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "ECG23PL"
+   },
+   "gauges": [
+    {
+     "gauge": 0.01,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL010",
+     "unitWeight": 0.0000221639,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.014,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL014",
+     "unitWeight": 0.0000434413,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.018,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL018",
+     "unitWeight": 0.0000718112,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.028,
+     "construction": "wound",
+     "family": "stainless-flat",
+     "item": "CG028",
+     "unitWeight": 0.0001733213,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.038,
+     "construction": "wound",
+     "family": "stainless-flat",
+     "item": "CG038",
+     "unitWeight": 0.0002902511,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.048,
+     "construction": "wound",
+     "family": "stainless-flat",
+     "item": "CG048",
+     "unitWeight": 0.0004682503,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2"
+    ],
+    "tensionsLbs": [
+     16.224,
+     17.846,
+     18.584,
+     25.174,
+     23.66,
+     21.422
+    ],
+    "tensionsKg": [
+     7.375,
+     8.112,
+     8.447,
+     11.443,
+     10.755,
+     9.737
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-ecg24",
+   "sku": "ECG24",
+   "name": "ECG24 11–50",
+   "strings": 6,
+   "woundMaterial": "Stainless Steel",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "ECG24"
+   },
+   "gauges": [
+    {
+     "gauge": 0.011,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL011",
+     "unitWeight": 0.0000268184,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.015,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL015",
+     "unitWeight": 0.0000498689,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.022,
+     "construction": "wound",
+     "family": "stainless-flat",
+     "item": "CG022",
+     "unitWeight": 0.0001109256,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.03,
+     "construction": "wound",
+     "family": "stainless-flat",
+     "item": "CG030",
+     "unitWeight": 0.0001841222,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.04,
+     "construction": "wound",
+     "family": "stainless-flat",
+     "item": "CG040",
+     "unitWeight": 0.0003300962,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.05,
+     "construction": "wound",
+     "family": "stainless-flat",
+     "item": "CG050",
+     "unitWeight": 0.0004848963,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2"
+    ],
+    "tensionsLbs": [
+     19.631,
+     20.487,
+     28.707,
+     26.743,
+     26.908,
+     22.183
+    ],
+    "tensionsKg": [
+     8.923,
+     9.312,
+     13.049,
+     12.156,
+     12.231,
+     10.083
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-ecg24pl",
+   "sku": "ECG24PL",
+   "name": "ECG24PL 11–50",
+   "strings": 6,
+   "woundMaterial": "Stainless Steel",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "ECG24PL"
+   },
+   "gauges": [
+    {
+     "gauge": 0.011,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL011",
+     "unitWeight": 0.0000268184,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.015,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL015",
+     "unitWeight": 0.0000498689,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.019,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL019",
+     "unitWeight": 0.0000800118,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.03,
+     "construction": "wound",
+     "family": "stainless-flat",
+     "item": "CG030",
+     "unitWeight": 0.0001841222,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.04,
+     "construction": "wound",
+     "family": "stainless-flat",
+     "item": "CG040",
+     "unitWeight": 0.0003300962,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.05,
+     "construction": "wound",
+     "family": "stainless-flat",
+     "item": "CG050",
+     "unitWeight": 0.0004848963,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2"
+    ],
+    "tensionsLbs": [
+     19.631,
+     20.487,
+     20.707,
+     26.743,
+     26.908,
+     22.183
+    ],
+    "tensionsKg": [
+     8.923,
+     9.312,
+     9.412,
+     12.156,
+     12.231,
+     10.083
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-ecg25",
+   "sku": "ECG25",
+   "name": "ECG25 12–52",
+   "strings": 6,
+   "woundMaterial": "Stainless Steel",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "ECG25"
+   },
+   "gauges": [
+    {
+     "gauge": 0.012,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL012",
+     "unitWeight": 0.0000319161,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.016,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL016",
+     "unitWeight": 0.0000567397,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.024,
+     "construction": "wound",
+     "family": "stainless-flat",
+     "item": "CG024",
+     "unitWeight": 0.0001315351,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.032,
+     "construction": "wound",
+     "family": "stainless-flat",
+     "item": "CG032",
+     "unitWeight": 0.0002079293,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.042,
+     "construction": "wound",
+     "family": "stainless-flat",
+     "item": "CG042",
+     "unitWeight": 0.0003495905,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.052,
+     "construction": "wound",
+     "family": "stainless-flat",
+     "item": "CG052",
+     "unitWeight": 0.0005185589,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2"
+    ],
+    "tensionsLbs": [
+     23.362,
+     23.309,
+     34.041,
+     30.2,
+     28.497,
+     23.724
+    ],
+    "tensionsKg": [
+     10.619,
+     10.595,
+     15.473,
+     13.727,
+     12.953,
+     10.784
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-ecg26",
+   "sku": "ECG26",
+   "name": "ECG26 13–56",
+   "strings": 6,
+   "woundMaterial": "Stainless Steel",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "ECG26"
+   },
+   "gauges": [
+    {
+     "gauge": 0.013,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL013",
+     "unitWeight": 0.0000374571,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.017,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL017",
+     "unitWeight": 0.0000640538,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.026,
+     "construction": "wound",
+     "family": "stainless-flat",
+     "item": "CG026",
+     "unitWeight": 0.0001538997,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.035,
+     "construction": "wound",
+     "family": "stainless-flat",
+     "item": "CG035",
+     "unitWeight": 0.0002468686,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.045,
+     "construction": "wound",
+     "family": "stainless-flat",
+     "item": "CG045",
+     "unitWeight": 0.0004085612,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.056,
+     "construction": "wound",
+     "family": "stainless-flat",
+     "item": "CG056",
+     "unitWeight": 0.0006043133,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2"
+    ],
+    "tensionsLbs": [
+     27.418,
+     26.314,
+     39.828,
+     35.856,
+     33.304,
+     27.647
+    ],
+    "tensionsKg": [
+     12.463,
+     11.961,
+     18.104,
+     16.298,
+     15.138,
+     12.567
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-ehr310",
+   "sku": "EHR310",
+   "name": "EHR310 10–46",
+   "strings": 6,
+   "woundMaterial": "Stainless Steel",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "EHR310"
+   },
+   "gauges": [
+    {
+     "gauge": 0.01,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL010",
+     "unitWeight": 0.0000221639,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.013,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL013",
+     "unitWeight": 0.0000374571,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.017,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL017",
+     "unitWeight": 0.0000640538,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.026,
+     "construction": "wound",
+     "family": "stainless-half-round",
+     "item": "MISC",
+     "unitWeight": 0.0001427575,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.036,
+     "construction": "wound",
+     "family": "stainless-half-round",
+     "item": "MISC",
+     "unitWeight": 0.0002368441,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.046,
+     "construction": "wound",
+     "family": "stainless-half-round",
+     "item": "MISC",
+     "unitWeight": 0.0003607444,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2"
+    ],
+    "tensionsLbs": [
+     16.224,
+     15.388,
+     16.577,
+     20.735,
+     19.306,
+     16.504
+    ],
+    "tensionsKg": [
+     7.375,
+     6.995,
+     7.535,
+     9.425,
+     8.775,
+     7.502
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-ehr320",
+   "sku": "EHR320",
+   "name": "EHR320 9–42",
+   "strings": 6,
+   "woundMaterial": "Stainless Steel",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "EHR320"
+   },
+   "gauges": [
+    {
+     "gauge": 0.009,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL009",
+     "unitWeight": 0.0000179528,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.011,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL011",
+     "unitWeight": 0.0000268184,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.016,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL016",
+     "unitWeight": 0.0000567397,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.024,
+     "construction": "wound",
+     "family": "stainless-half-round",
+     "item": "MISC",
+     "unitWeight": 0.0001213064,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.032,
+     "construction": "wound",
+     "family": "stainless-half-round",
+     "item": "MISC",
+     "unitWeight": 0.0001977266,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.042,
+     "construction": "wound",
+     "family": "stainless-half-round",
+     "item": "MISC",
+     "unitWeight": 0.0003030735,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2"
+    ],
+    "tensionsLbs": [
+     13.141,
+     11.017,
+     14.684,
+     17.619,
+     16.118,
+     13.865
+    ],
+    "tensionsKg": [
+     5.973,
+     5.008,
+     6.675,
+     8.009,
+     7.326,
+     6.302
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-ehr350",
+   "sku": "EHR350",
+   "name": "EHR350 12–52",
+   "strings": 6,
+   "woundMaterial": "Stainless Steel",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "EHR350"
+   },
+   "gauges": [
+    {
+     "gauge": 0.012,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL012",
+     "unitWeight": 0.0000319161,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.016,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL016",
+     "unitWeight": 0.0000567397,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.024,
+     "construction": "wound",
+     "family": "stainless-half-round",
+     "item": "MISC",
+     "unitWeight": 0.0001213064,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.032,
+     "construction": "wound",
+     "family": "stainless-half-round",
+     "item": "MISC",
+     "unitWeight": 0.0001977266,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.042,
+     "construction": "wound",
+     "family": "stainless-half-round",
+     "item": "MISC",
+     "unitWeight": 0.0003030735,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.052,
+     "construction": "wound",
+     "family": "stainless-half-round",
+     "item": "MISC",
+     "unitWeight": 0.0004422392,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2"
+    ],
+    "tensionsLbs": [
+     23.362,
+     23.309,
+     31.393,
+     28.719,
+     24.705,
+     20.232
+    ],
+    "tensionsKg": [
+     10.619,
+     10.595,
+     14.27,
+     13.054,
+     11.23,
+     9.196
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-ehr370",
+   "sku": "EHR370",
+   "name": "EHR370 11–49",
+   "strings": 6,
+   "woundMaterial": "Stainless Steel",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "EHR370"
+   },
+   "gauges": [
+    {
+     "gauge": 0.011,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL011",
+     "unitWeight": 0.0000268184,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.014,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL014",
+     "unitWeight": 0.0000434413,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.018,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL018",
+     "unitWeight": 0.0000718112,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.028,
+     "construction": "wound",
+     "family": "stainless-half-round",
+     "item": "MISC",
+     "unitWeight": 0.0001554741,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.038,
+     "construction": "wound",
+     "family": "stainless-half-round",
+     "item": "MISC",
+     "unitWeight": 0.0002579135,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.049,
+     "construction": "wound",
+     "family": "stainless-half-round",
+     "item": "MISC",
+     "unitWeight": 0.0004140672,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2"
+    ],
+    "tensionsLbs": [
+     19.631,
+     17.846,
+     18.584,
+     22.582,
+     21.024,
+     18.943
+    ],
+    "tensionsKg": [
+     8.923,
+     8.112,
+     8.447,
+     10.265,
+     9.556,
+     8.61
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-ej20",
+   "sku": "EJ20",
+   "name": "EJ20 10–49",
+   "strings": 6,
+   "woundMaterial": "Nickel Plated Steel",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "EJ20"
+   },
+   "gauges": [
+    {
+     "gauge": 0.01,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL010",
+     "unitWeight": 0.0000221639,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.014,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL014",
+     "unitWeight": 0.0000434413,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.022,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW022",
+     "unitWeight": 0.0000913915,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.03,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW030",
+     "unitWeight": 0.0001703363,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.038,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW038",
+     "unitWeight": 0.0002571025,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.049,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW049",
+     "unitWeight": 0.0004145919,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2"
+    ],
+    "tensionsLbs": [
+     16.224,
+     17.846,
+     23.652,
+     24.74,
+     20.958,
+     18.967
+    ],
+    "tensionsKg": [
+     7.375,
+     8.112,
+     10.751,
+     11.245,
+     9.526,
+     8.621
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-ej21",
+   "sku": "EJ21",
+   "name": "EJ21 12–52",
+   "strings": 6,
+   "woundMaterial": "Nickel Plated Steel",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "EJ21"
+   },
+   "gauges": [
+    {
+     "gauge": 0.012,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL012",
+     "unitWeight": 0.0000319161,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.016,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL016",
+     "unitWeight": 0.0000567397,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.024,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW024",
+     "unitWeight": 0.0001082689,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.032,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW032",
+     "unitWeight": 0.0001902096,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.042,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW042",
+     "unitWeight": 0.0003140532,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.052,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW052",
+     "unitWeight": 0.0004622256,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2"
+    ],
+    "tensionsLbs": [
+     23.362,
+     23.309,
+     28.019,
+     27.627,
+     25.6,
+     21.146
+    ],
+    "tensionsKg": [
+     10.619,
+     10.595,
+     12.736,
+     12.558,
+     11.636,
+     9.612
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-ej22",
+   "sku": "EJ22",
+   "name": "EJ22 13–56",
+   "strings": 6,
+   "woundMaterial": "Nickel Plated Steel",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "EJ22"
+   },
+   "gauges": [
+    {
+     "gauge": 0.013,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL013",
+     "unitWeight": 0.0000374571,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.017,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL017",
+     "unitWeight": 0.0000640538,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.026,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW026",
+     "unitWeight": 0.0001265761,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.036,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW036",
+     "unitWeight": 0.0002335926,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.046,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW046",
+     "unitWeight": 0.0003696856,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.056,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW056",
+     "unitWeight": 0.0005512932,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2"
+    ],
+    "tensionsLbs": [
+     27.418,
+     26.314,
+     32.757,
+     33.928,
+     30.135,
+     25.221
+    ],
+    "tensionsKg": [
+     12.463,
+     11.961,
+     14.89,
+     15.422,
+     13.698,
+     11.464
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-epn110",
+   "sku": "EPN110",
+   "name": "EPN110 10–45",
+   "strings": 6,
+   "woundMaterial": "Pure Nickel",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "EPN110"
+   },
+   "gauges": [
+    {
+     "gauge": 0.01,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL010",
+     "unitWeight": 0.0000221639,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.013,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL013",
+     "unitWeight": 0.0000374571,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.017,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL017",
+     "unitWeight": 0.0000640538,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.025,
+     "construction": "wound",
+     "family": "pure-nickel-round",
+     "item": "PNG025",
+     "unitWeight": 0.0001325233,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.035,
+     "construction": "wound",
+     "family": "pure-nickel-round",
+     "item": "PNG035",
+     "unitWeight": 0.0002554117,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.045,
+     "construction": "wound",
+     "family": "pure-nickel-round",
+     "item": "PNG045",
+     "unitWeight": 0.0004062196,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2"
+    ],
+    "tensionsLbs": [
+     16.224,
+     15.388,
+     16.577,
+     19.248,
+     20.82,
+     18.584
+    ],
+    "tensionsKg": [
+     7.375,
+     6.995,
+     7.535,
+     8.749,
+     9.464,
+     8.447
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-epn115",
+   "sku": "EPN115",
+   "name": "EPN115 11–48",
+   "strings": 6,
+   "woundMaterial": "Pure Nickel",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "EPN115"
+   },
+   "gauges": [
+    {
+     "gauge": 0.011,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL011",
+     "unitWeight": 0.0000268184,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.014,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL014",
+     "unitWeight": 0.0000434413,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.018,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL018",
+     "unitWeight": 0.0000718112,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.027,
+     "construction": "wound",
+     "family": "pure-nickel-round",
+     "item": "PNG027",
+     "unitWeight": 0.000151388,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.037,
+     "construction": "wound",
+     "family": "pure-nickel-round",
+     "item": "PNG037",
+     "unitWeight": 0.0002817935,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.048,
+     "construction": "wound",
+     "family": "pure-nickel-round",
+     "item": "PNG048",
+     "unitWeight": 0.0004594828,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2"
+    ],
+    "tensionsLbs": [
+     19.631,
+     17.846,
+     18.584,
+     21.988,
+     22.971,
+     21.021
+    ],
+    "tensionsKg": [
+     8.923,
+     8.112,
+     8.447,
+     9.995,
+     10.441,
+     9.555
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-epn120",
+   "sku": "EPN120",
+   "name": "EPN120 9–41",
+   "strings": 6,
+   "woundMaterial": "Pure Nickel",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "EPN120"
+   },
+   "gauges": [
+    {
+     "gauge": 0.009,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL009",
+     "unitWeight": 0.0000179528,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.011,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL011",
+     "unitWeight": 0.0000268184,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.016,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL016",
+     "unitWeight": 0.0000567397,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.023,
+     "construction": "wound",
+     "family": "pure-nickel-round",
+     "item": "PNG023",
+     "unitWeight": 0.0001150189,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.031,
+     "construction": "wound",
+     "family": "pure-nickel-round",
+     "item": "PNG031",
+     "unitWeight": 0.0002067287,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.041,
+     "construction": "wound",
+     "family": "pure-nickel-round",
+     "item": "PNG041",
+     "unitWeight": 0.0003437908,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2"
+    ],
+    "tensionsLbs": [
+     13.141,
+     11.017,
+     14.684,
+     16.706,
+     16.852,
+     15.728
+    ],
+    "tensionsKg": [
+     5.973,
+     5.008,
+     6.675,
+     7.594,
+     7.66,
+     7.149
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-epn21",
+   "sku": "EPN21",
+   "name": "EPN21 12–51",
+   "strings": 6,
+   "woundMaterial": "Pure Nickel",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "EPN21"
+   },
+   "gauges": [
+    {
+     "gauge": 0.012,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL012",
+     "unitWeight": 0.0000319161,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.016,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL016",
+     "unitWeight": 0.0000567397,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.023,
+     "construction": "wound",
+     "family": "pure-nickel-round",
+     "item": "PNG023",
+     "unitWeight": 0.0001150189,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.031,
+     "construction": "wound",
+     "family": "pure-nickel-round",
+     "item": "PNG031",
+     "unitWeight": 0.0002067287,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.041,
+     "construction": "wound",
+     "family": "pure-nickel-round",
+     "item": "PNG041",
+     "unitWeight": 0.0003437908,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.051,
+     "construction": "wound",
+     "family": "pure-nickel-round",
+     "item": "MISC",
+     "unitWeight": 0.000531505,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2"
+    ],
+    "tensionsLbs": [
+     23.362,
+     23.309,
+     29.766,
+     30.026,
+     28.024,
+     24.316
+    ],
+    "tensionsKg": [
+     10.619,
+     10.595,
+     13.53,
+     13.648,
+     12.738,
+     11.053
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-epn22",
+   "sku": "EPN22",
+   "name": "EPN22 13–56",
+   "strings": 6,
+   "woundMaterial": "Pure Nickel",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "EPN22"
+   },
+   "gauges": [
+    {
+     "gauge": 0.013,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL013",
+     "unitWeight": 0.0000374571,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.017,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL017",
+     "unitWeight": 0.0000640538,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.026,
+     "construction": "wound",
+     "family": "pure-nickel-round",
+     "item": "MISC",
+     "unitWeight": 0.0001439063,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.036,
+     "construction": "wound",
+     "family": "pure-nickel-round",
+     "item": "MISC",
+     "unitWeight": 0.000270863,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.046,
+     "construction": "wound",
+     "family": "pure-nickel-round",
+     "item": "MISC",
+     "unitWeight": 0.0004255122,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.056,
+     "construction": "wound",
+     "family": "pure-nickel-round",
+     "item": "MISC",
+     "unitWeight": 0.0006153354,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2"
+    ],
+    "tensionsLbs": [
+     27.418,
+     26.314,
+     37.242,
+     39.341,
+     34.686,
+     28.151
+    ],
+    "tensionsKg": [
+     12.463,
+     11.961,
+     16.928,
+     17.882,
+     15.766,
+     12.796
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-esxl110",
+   "sku": "ESXL110",
+   "name": "ESXL110 10–46",
+   "strings": 6,
+   "woundMaterial": "Nickel Plated Steel",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "ESXL110"
+   },
+   "gauges": [
+    {
+     "gauge": 0.01,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "MISC",
+     "unitWeight": 0.0000221639,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.013,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "MISC",
+     "unitWeight": 0.0000374571,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.017,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "MISC",
+     "unitWeight": 0.0000640538,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.026,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "MISC",
+     "unitWeight": 0.0001265761,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.036,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "MISC",
+     "unitWeight": 0.0002335926,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.046,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "MISC",
+     "unitWeight": 0.0003696856,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2"
+    ],
+    "tensionsLbs": [
+     16.224,
+     15.388,
+     16.577,
+     18.384,
+     19.041,
+     16.913
+    ],
+    "tensionsKg": [
+     7.375,
+     6.995,
+     7.535,
+     8.356,
+     8.655,
+     7.688
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-esxl120",
+   "sku": "ESXL120",
+   "name": "ESXL120 9–42",
+   "strings": 6,
+   "woundMaterial": "Nickel Plated Steel",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "ESXL120"
+   },
+   "gauges": [
+    {
+     "gauge": 0.009,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "MISC",
+     "unitWeight": 0.0000179528,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.011,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "MISC",
+     "unitWeight": 0.0000268184,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.016,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "MISC",
+     "unitWeight": 0.0000567397,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.024,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "MISC",
+     "unitWeight": 0.0001082689,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.032,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "MISC",
+     "unitWeight": 0.0001902096,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.042,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "MISC",
+     "unitWeight": 0.0003140532,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2"
+    ],
+    "tensionsLbs": [
+     13.141,
+     11.017,
+     14.684,
+     15.725,
+     15.505,
+     14.368
+    ],
+    "tensionsKg": [
+     5.973,
+     5.008,
+     6.675,
+     7.148,
+     7.048,
+     6.531
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-exl110",
+   "sku": "EXL110",
+   "name": "EXL110 10–46",
+   "strings": 6,
+   "woundMaterial": "Nickel Plated Steel",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "EXL110"
+   },
+   "gauges": [
+    {
+     "gauge": 0.01,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL010",
+     "unitWeight": 0.0000221639,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.013,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL013",
+     "unitWeight": 0.0000374571,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.017,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL017",
+     "unitWeight": 0.0000640538,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.026,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW026",
+     "unitWeight": 0.0001265761,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.036,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW036",
+     "unitWeight": 0.0002335926,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.046,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW046",
+     "unitWeight": 0.0003696856,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2"
+    ],
+    "tensionsLbs": [
+     16.224,
+     15.388,
+     16.577,
+     18.384,
+     19.041,
+     16.913
+    ],
+    "tensionsKg": [
+     7.375,
+     6.995,
+     7.535,
+     8.356,
+     8.655,
+     7.688
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-exl110-",
+   "sku": "EXL110+",
+   "name": "EXL110+ 10.5–48",
+   "strings": 6,
+   "woundMaterial": "Nickel Plated Steel",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "EXL110+"
+   },
+   "gauges": [
+    {
+     "gauge": 0.0105,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL0105",
+     "unitWeight": 0.0000244357,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.0135,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL0135",
+     "unitWeight": 0.0000403938,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.018,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL018",
+     "unitWeight": 0.0000718112,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.028,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW028",
+     "unitWeight": 0.0001454015,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.038,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW038",
+     "unitWeight": 0.0002571025,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.048,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW048",
+     "unitWeight": 0.0003993201,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2"
+    ],
+    "tensionsLbs": [
+     17.887,
+     16.594,
+     18.584,
+     21.119,
+     20.958,
+     18.268
+    ],
+    "tensionsKg": [
+     8.13,
+     7.543,
+     8.447,
+     9.6,
+     9.526,
+     8.304
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-exl110bt",
+   "sku": "EXL110BT",
+   "name": "EXL110BT 10–46",
+   "strings": 6,
+   "woundMaterial": "Nickel Plated Steel",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "EXL110BT"
+   },
+   "gauges": [
+    {
+     "gauge": 0.01,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL010",
+     "unitWeight": 0.0000221639,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.0135,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL0135",
+     "unitWeight": 0.0000403938,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.017,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL017",
+     "unitWeight": 0.0000640538,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.025,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW025",
+     "unitWeight": 0.000118504,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.034,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW034",
+     "unitWeight": 0.000211295,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.046,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW046",
+     "unitWeight": 0.0003696856,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2"
+    ],
+    "tensionsLbs": [
+     16.224,
+     16.594,
+     16.577,
+     17.212,
+     17.224,
+     16.913
+    ],
+    "tensionsKg": [
+     7.375,
+     7.543,
+     7.535,
+     7.824,
+     7.829,
+     7.688
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-exl110w",
+   "sku": "EXL110W",
+   "name": "EXL110W 10–46",
+   "strings": 6,
+   "woundMaterial": "Nickel Plated Steel",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "EXL110W"
+   },
+   "gauges": [
+    {
+     "gauge": 0.01,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL010",
+     "unitWeight": 0.0000221639,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.013,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL013",
+     "unitWeight": 0.0000374571,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.018,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW018",
+     "unitWeight": 0.0000619261,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.026,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW026",
+     "unitWeight": 0.0001265761,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.036,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW036",
+     "unitWeight": 0.0002335926,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.046,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW046",
+     "unitWeight": 0.0003696856,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2"
+    ],
+    "tensionsLbs": [
+     16.224,
+     15.388,
+     16.026,
+     18.384,
+     19.041,
+     16.913
+    ],
+    "tensionsKg": [
+     7.375,
+     6.995,
+     7.285,
+     8.356,
+     8.655,
+     7.688
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-exl115",
+   "sku": "EXL115",
+   "name": "EXL115 11–49",
+   "strings": 6,
+   "woundMaterial": "Nickel Plated Steel",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "EXL115"
+   },
+   "gauges": [
+    {
+     "gauge": 0.011,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL011",
+     "unitWeight": 0.0000268184,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.014,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL014",
+     "unitWeight": 0.0000434413,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.018,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL018",
+     "unitWeight": 0.0000718112,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.028,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW028",
+     "unitWeight": 0.0001454015,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.038,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW038",
+     "unitWeight": 0.0002571025,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.049,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW049",
+     "unitWeight": 0.0004145919,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2"
+    ],
+    "tensionsLbs": [
+     19.631,
+     17.846,
+     18.584,
+     21.119,
+     20.958,
+     18.967
+    ],
+    "tensionsKg": [
+     8.923,
+     8.112,
+     8.447,
+     9.6,
+     9.526,
+     8.621
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-exl115bt",
+   "sku": "EXL115BT",
+   "name": "EXL115BT 11–50",
+   "strings": 6,
+   "woundMaterial": "Nickel Plated Steel",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "EXL115BT"
+   },
+   "gauges": [
+    {
+     "gauge": 0.011,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL011",
+     "unitWeight": 0.0000268184,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.015,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL015",
+     "unitWeight": 0.0000498689,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.019,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL019",
+     "unitWeight": 0.0000800118,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.028,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW028",
+     "unitWeight": 0.0001454015,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.037,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW037",
+     "unitWeight": 0.0002481867,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.05,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW050",
+     "unitWeight": 0.0004301668,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2"
+    ],
+    "tensionsLbs": [
+     19.631,
+     20.487,
+     20.707,
+     21.119,
+     20.231,
+     19.68
+    ],
+    "tensionsKg": [
+     8.923,
+     9.312,
+     9.412,
+     9.6,
+     9.196,
+     8.945
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-exl115w",
+   "sku": "EXL115W",
+   "name": "EXL115W 11–49",
+   "strings": 6,
+   "woundMaterial": "Nickel Plated Steel",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "EXL115W"
+   },
+   "gauges": [
+    {
+     "gauge": 0.011,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL011",
+     "unitWeight": 0.0000268184,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.014,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL014",
+     "unitWeight": 0.0000434413,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.021,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW021",
+     "unitWeight": 0.0000824529,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.028,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW028",
+     "unitWeight": 0.0001454015,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.038,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW038",
+     "unitWeight": 0.0002571025,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.049,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW049",
+     "unitWeight": 0.0004145919,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2"
+    ],
+    "tensionsLbs": [
+     19.631,
+     17.846,
+     21.338,
+     21.119,
+     20.958,
+     18.967
+    ],
+    "tensionsKg": [
+     8.923,
+     8.112,
+     9.699,
+     9.6,
+     9.526,
+     8.621
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-exl116",
+   "sku": "EXL116",
+   "name": "EXL116 11–52",
+   "strings": 6,
+   "woundMaterial": "Nickel Plated Steel",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "EXL116"
+   },
+   "gauges": [
+    {
+     "gauge": 0.011,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL011",
+     "unitWeight": 0.0000268184,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.014,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL014",
+     "unitWeight": 0.0000434413,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.018,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL018",
+     "unitWeight": 0.0000718112,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.03,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW030",
+     "unitWeight": 0.0001703363,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.042,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW042",
+     "unitWeight": 0.0003140532,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.052,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW052",
+     "unitWeight": 0.0004622256,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2"
+    ],
+    "tensionsLbs": [
+     19.631,
+     17.846,
+     18.584,
+     24.74,
+     25.6,
+     21.146
+    ],
+    "tensionsKg": [
+     8.923,
+     8.112,
+     8.447,
+     11.245,
+     11.636,
+     9.612
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-exl117",
+   "sku": "EXL117",
+   "name": "EXL117 11–56",
+   "strings": 6,
+   "woundMaterial": "Nickel Plated Steel",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "EXL117"
+   },
+   "gauges": [
+    {
+     "gauge": 0.011,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL011",
+     "unitWeight": 0.0000268184,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.014,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL014",
+     "unitWeight": 0.0000434413,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.019,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL019",
+     "unitWeight": 0.0000800118,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.032,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW032",
+     "unitWeight": 0.0001902096,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.044,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW044",
+     "unitWeight": 0.0003412633,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.056,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW056",
+     "unitWeight": 0.0005512932,
+     "data": "manufacturer"
+    }
+   ]
+  },
+  {
+   "id": "daddario-exl120",
+   "sku": "EXL120",
+   "name": "EXL120 9–42",
+   "strings": 6,
+   "woundMaterial": "Nickel Plated Steel",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "EXL120"
+   },
+   "gauges": [
+    {
+     "gauge": 0.009,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL009",
+     "unitWeight": 0.0000179528,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.011,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL011",
+     "unitWeight": 0.0000268184,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.016,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL016",
+     "unitWeight": 0.0000567397,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.024,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW024",
+     "unitWeight": 0.0001082689,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.032,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW032",
+     "unitWeight": 0.0001902096,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.042,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW042",
+     "unitWeight": 0.0003140532,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2"
+    ],
+    "tensionsLbs": [
+     13.141,
+     11.017,
+     14.684,
+     15.725,
+     15.505,
+     14.368
+    ],
+    "tensionsKg": [
+     5.973,
+     5.008,
+     6.675,
+     7.148,
+     7.048,
+     6.531
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-exl120-",
+   "sku": "EXL120+",
+   "name": "EXL120+ 9.5–44",
+   "strings": 6,
+   "woundMaterial": "Nickel Plated Steel",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "EXL120+"
+   },
+   "gauges": [
+    {
+     "gauge": 0.0095,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL0095",
+     "unitWeight": 0.000020003,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.0115,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL0115",
+     "unitWeight": 0.0000293118,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.016,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL016",
+     "unitWeight": 0.0000567397,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.024,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW024",
+     "unitWeight": 0.0001082689,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.034,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW034",
+     "unitWeight": 0.000211295,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.044,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW044",
+     "unitWeight": 0.0003412633,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2"
+    ],
+    "tensionsLbs": [
+     14.642,
+     12.042,
+     14.684,
+     15.725,
+     17.224,
+     15.612
+    ],
+    "tensionsKg": [
+     6.655,
+     5.474,
+     6.675,
+     7.148,
+     7.829,
+     7.096
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-exl120bt",
+   "sku": "EXL120BT",
+   "name": "EXL120BT 9–40",
+   "strings": 6,
+   "woundMaterial": "Nickel Plated Steel",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "EXL120BT"
+   },
+   "gauges": [
+    {
+     "gauge": 0.009,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL009",
+     "unitWeight": 0.0000179528,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.012,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL012",
+     "unitWeight": 0.0000319161,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.015,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL015",
+     "unitWeight": 0.0000498689,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.022,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW022",
+     "unitWeight": 0.0000913915,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.03,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW030",
+     "unitWeight": 0.0001703363,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.04,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW040",
+     "unitWeight": 0.0002880552,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2"
+    ],
+    "tensionsLbs": [
+     13.141,
+     13.111,
+     12.906,
+     13.274,
+     13.885,
+     13.178
+    ],
+    "tensionsKg": [
+     5.973,
+     5.96,
+     5.866,
+     6.034,
+     6.311,
+     5.99
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-exl125",
+   "sku": "EXL125",
+   "name": "EXL125 9–46",
+   "strings": 6,
+   "woundMaterial": "Nickel Plated Steel",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "EXL125"
+   },
+   "gauges": [
+    {
+     "gauge": 0.009,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL009",
+     "unitWeight": 0.0000179528,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.011,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL011",
+     "unitWeight": 0.0000268184,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.016,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL016",
+     "unitWeight": 0.0000567397,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.026,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW026",
+     "unitWeight": 0.0001265761,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.036,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW036",
+     "unitWeight": 0.0002335926,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.046,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW046",
+     "unitWeight": 0.0003696856,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2"
+    ],
+    "tensionsLbs": [
+     13.141,
+     11.017,
+     14.684,
+     18.384,
+     19.041,
+     16.913
+    ],
+    "tensionsKg": [
+     5.973,
+     5.008,
+     6.675,
+     8.356,
+     8.655,
+     7.688
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-exl130",
+   "sku": "EXL130",
+   "name": "EXL130 8–38",
+   "strings": 6,
+   "woundMaterial": "Nickel Plated Steel",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "EXL130"
+   },
+   "gauges": [
+    {
+     "gauge": 0.008,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL008",
+     "unitWeight": 0.0000141849,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.01,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL010",
+     "unitWeight": 0.0000221639,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.015,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL015",
+     "unitWeight": 0.0000498689,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.021,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW021",
+     "unitWeight": 0.0000824529,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.03,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW030",
+     "unitWeight": 0.0001703363,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.038,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW038",
+     "unitWeight": 0.0002571025,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2"
+    ],
+    "tensionsLbs": [
+     10.383,
+     9.105,
+     12.906,
+     11.976,
+     13.885,
+     11.762
+    ],
+    "tensionsKg": [
+     4.72,
+     4.139,
+     5.866,
+     5.444,
+     6.311,
+     5.346
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-exl130-",
+   "sku": "EXL130+",
+   "name": "EXL130+ 8.5–39",
+   "strings": 6,
+   "woundMaterial": "Nickel Plated Steel",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "EXL130+"
+   },
+   "gauges": [
+    {
+     "gauge": 0.0085,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL0085",
+     "unitWeight": 0.0000160134,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.0105,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL0105",
+     "unitWeight": 0.0000244357,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.015,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL015",
+     "unitWeight": 0.0000498689,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.022,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW022",
+     "unitWeight": 0.0000913915,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.032,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW032",
+     "unitWeight": 0.0001902096,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.039,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW039",
+     "unitWeight": 0.0002723345,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2"
+    ],
+    "tensionsLbs": [
+     11.722,
+     10.038,
+     12.906,
+     13.274,
+     15.505,
+     12.459
+    ],
+    "tensionsKg": [
+     5.328,
+     4.563,
+     5.866,
+     6.034,
+     7.048,
+     5.663
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-exl140",
+   "sku": "EXL140",
+   "name": "EXL140 10–52",
+   "strings": 6,
+   "woundMaterial": "Nickel Plated Steel",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "EXL140"
+   },
+   "gauges": [
+    {
+     "gauge": 0.01,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL010",
+     "unitWeight": 0.0000221639,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.013,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL013",
+     "unitWeight": 0.0000374571,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.017,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL017",
+     "unitWeight": 0.0000640538,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.03,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW030",
+     "unitWeight": 0.0001703363,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.042,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW042",
+     "unitWeight": 0.0003140532,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.052,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW052",
+     "unitWeight": 0.0004622256,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2"
+    ],
+    "tensionsLbs": [
+     16.224,
+     15.388,
+     16.577,
+     24.74,
+     25.6,
+     21.146
+    ],
+    "tensionsKg": [
+     7.375,
+     6.995,
+     7.535,
+     11.245,
+     11.636,
+     9.612
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-exl145",
+   "sku": "EXL145",
+   "name": "EXL145 12–54",
+   "strings": 6,
+   "woundMaterial": "Nickel Plated Steel",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "EXL145"
+   },
+   "gauges": [
+    {
+     "gauge": 0.012,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL012",
+     "unitWeight": 0.0000319161,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.016,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL016",
+     "unitWeight": 0.0000567397,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.02,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL020",
+     "unitWeight": 0.0000886557,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.032,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW032",
+     "unitWeight": 0.0001902096,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.042,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW042",
+     "unitWeight": 0.0003140532,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.054,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW054",
+     "unitWeight": 0.0005161721,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2"
+    ],
+    "tensionsLbs": [
+     23.362,
+     23.309,
+     22.944,
+     27.627,
+     25.6,
+     23.614
+    ],
+    "tensionsKg": [
+     10.619,
+     10.595,
+     10.429,
+     12.558,
+     11.636,
+     10.734
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-exl148",
+   "sku": "EXL148",
+   "name": "EXL148 12–60",
+   "strings": 6,
+   "woundMaterial": "Nickel Plated Steel",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "EXL148"
+   },
+   "gauges": [
+    {
+     "gauge": 0.012,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL012",
+     "unitWeight": 0.0000319161,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.016,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL016",
+     "unitWeight": 0.0000567397,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.02,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL020",
+     "unitWeight": 0.0000886557,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.034,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW034",
+     "unitWeight": 0.000211295,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.046,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW046",
+     "unitWeight": 0.0003696856,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.06,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW060",
+     "unitWeight": 0.000641435,
+     "data": "manufacturer"
+    }
+   ]
+  },
+  {
+   "id": "daddario-exl157",
+   "sku": "EXL157",
+   "name": "EXL157 14–68",
+   "strings": 6,
+   "woundMaterial": "Nickel Plated Steel",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "EXL157"
+   },
+   "gauges": [
+    {
+     "gauge": 0.014,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL014",
+     "unitWeight": 0.0000434413,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.018,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL018",
+     "unitWeight": 0.0000718112,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.026,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW026",
+     "unitWeight": 0.0001265761,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.044,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW044",
+     "unitWeight": 0.0003412633,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.056,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW056",
+     "unitWeight": 0.0005512932,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.068,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW068",
+     "unitWeight": 0.0008172384,
+     "data": "manufacturer"
+    }
+   ]
+  },
+  {
+   "id": "daddario-exl158",
+   "sku": "EXL158",
+   "name": "EXL158 13–62",
+   "strings": 6,
+   "woundMaterial": "Nickel Plated Steel",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "EXL158"
+   },
+   "gauges": [
+    {
+     "gauge": 0.013,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL013",
+     "unitWeight": 0.0000374571,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.017,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL017",
+     "unitWeight": 0.0000640538,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.026,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW026",
+     "unitWeight": 0.0001265761,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.036,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW036",
+     "unitWeight": 0.0002335926,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.046,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW046",
+     "unitWeight": 0.0003696856,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.062,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW062",
+     "unitWeight": 0.0006803202,
+     "data": "manufacturer"
+    }
+   ]
+  },
+  {
+   "id": "daddario-nyxl0940bt",
+   "sku": "NYXL0940BT",
+   "name": "NYXL0940BT 9–40",
+   "strings": 6,
+   "woundMaterial": "NYXL",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "NYXL0940BT"
+   },
+   "gauges": [
+    {
+     "gauge": 0.009,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "NYS009",
+     "unitWeight": 0.0000179528,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.012,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "NYS012",
+     "unitWeight": 0.0000319161,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.015,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "NYS015",
+     "unitWeight": 0.0000498689,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.022,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW022",
+     "unitWeight": 0.0000910384,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.03,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW030",
+     "unitWeight": 0.0001696116,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.04,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW040",
+     "unitWeight": 0.0002866892,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2"
+    ],
+    "tensionsLbs": [
+     13.141,
+     13.111,
+     12.906,
+     13.223,
+     13.826,
+     13.116
+    ],
+    "tensionsKg": [
+     5.973,
+     5.96,
+     5.866,
+     6.01,
+     6.285,
+     5.962
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-nyxl0942",
+   "sku": "NYXL0942",
+   "name": "NYXL0942 9–42",
+   "strings": 6,
+   "woundMaterial": "NYXL",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "NYXL0942"
+   },
+   "gauges": [
+    {
+     "gauge": 0.009,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "NYS009",
+     "unitWeight": 0.0000179528,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.011,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "NYS011",
+     "unitWeight": 0.0000268184,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.016,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "NYS016",
+     "unitWeight": 0.0000567397,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.024,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW024",
+     "unitWeight": 0.0001078482,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.032,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW032",
+     "unitWeight": 0.00018936,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.042,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW042",
+     "unitWeight": 0.0003125238,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2"
+    ],
+    "tensionsLbs": [
+     13.141,
+     11.017,
+     14.684,
+     15.664,
+     15.436,
+     14.298
+    ],
+    "tensionsKg": [
+     5.973,
+     5.008,
+     6.675,
+     7.12,
+     7.016,
+     6.499
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-nyxl0946",
+   "sku": "NYXL0946",
+   "name": "NYXL0946 9–46",
+   "strings": 6,
+   "woundMaterial": "NYXL",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "NYXL0946"
+   },
+   "gauges": [
+    {
+     "gauge": 0.009,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "NYS009",
+     "unitWeight": 0.0000179528,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.011,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "NYS011",
+     "unitWeight": 0.0000268184,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.016,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "NYS016",
+     "unitWeight": 0.0000567397,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.026,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW026",
+     "unitWeight": 0.0001260818,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.036,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW036",
+     "unitWeight": 0.0002324705,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.046,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW046",
+     "unitWeight": 0.0003678067,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2"
+    ],
+    "tensionsLbs": [
+     13.141,
+     11.017,
+     14.684,
+     18.313,
+     18.95,
+     16.827
+    ],
+    "tensionsKg": [
+     5.973,
+     5.008,
+     6.675,
+     8.324,
+     8.614,
+     7.649
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-nyxl09544",
+   "sku": "NYXL09544",
+   "name": "NYXL09544 9.5–44",
+   "strings": 6,
+   "woundMaterial": "NYXL",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "NYXL09544"
+   },
+   "gauges": [
+    {
+     "gauge": 0.0095,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "NYS0095",
+     "unitWeight": 0.000020003,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.0115,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "NYS0115",
+     "unitWeight": 0.0000293118,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.016,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "NYS016",
+     "unitWeight": 0.0000567397,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.024,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW024",
+     "unitWeight": 0.0001078482,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.034,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW034",
+     "unitWeight": 0.000210313,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.044,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW044",
+     "unitWeight": 0.000339563,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2"
+    ],
+    "tensionsLbs": [
+     14.642,
+     12.042,
+     14.684,
+     15.664,
+     17.144,
+     15.535
+    ],
+    "tensionsKg": [
+     6.655,
+     5.474,
+     6.675,
+     7.12,
+     7.793,
+     7.061
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-nyxl1046",
+   "sku": "NYXL1046",
+   "name": "NYXL1046 10–46",
+   "strings": 6,
+   "woundMaterial": "NYXL",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "NYXL1046"
+   },
+   "gauges": [
+    {
+     "gauge": 0.01,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "NYS010",
+     "unitWeight": 0.0000221639,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.013,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "NYS013",
+     "unitWeight": 0.0000374571,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.017,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "NYS017",
+     "unitWeight": 0.0000640538,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.026,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW026",
+     "unitWeight": 0.0001260818,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.036,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW036",
+     "unitWeight": 0.0002324705,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.046,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW046",
+     "unitWeight": 0.0003678067,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2"
+    ],
+    "tensionsLbs": [
+     16.224,
+     15.388,
+     16.577,
+     18.313,
+     18.95,
+     16.827
+    ],
+    "tensionsKg": [
+     7.375,
+     6.995,
+     7.535,
+     8.324,
+     8.614,
+     7.649
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-nyxl1046bt",
+   "sku": "NYXL1046BT",
+   "name": "NYXL1046BT 10–46",
+   "strings": 6,
+   "woundMaterial": "NYXL",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "NYXL1046BT"
+   },
+   "gauges": [
+    {
+     "gauge": 0.01,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "NYS010",
+     "unitWeight": 0.0000221639,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.0135,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "NYS0135",
+     "unitWeight": 0.0000403938,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.017,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "NYS017",
+     "unitWeight": 0.0000640538,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.025,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW025",
+     "unitWeight": 0.0001180604,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.034,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW034",
+     "unitWeight": 0.000210313,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.046,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW046",
+     "unitWeight": 0.0003678067,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2"
+    ],
+    "tensionsLbs": [
+     16.224,
+     16.594,
+     16.577,
+     17.148,
+     17.144,
+     16.827
+    ],
+    "tensionsKg": [
+     7.375,
+     7.543,
+     7.535,
+     7.795,
+     7.793,
+     7.649
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-nyxl1052",
+   "sku": "NYXL1052",
+   "name": "NYXL1052 10–52",
+   "strings": 6,
+   "woundMaterial": "NYXL",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "NYXL1052"
+   },
+   "gauges": [
+    {
+     "gauge": 0.01,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "NYS010",
+     "unitWeight": 0.0000221639,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.013,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "NYS013",
+     "unitWeight": 0.0000374571,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.017,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "NYS017",
+     "unitWeight": 0.0000640538,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.03,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW030",
+     "unitWeight": 0.0001696116,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.042,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW042",
+     "unitWeight": 0.0003125238,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.052,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW052",
+     "unitWeight": 0.0004597653,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2"
+    ],
+    "tensionsLbs": [
+     16.224,
+     15.388,
+     16.577,
+     24.635,
+     25.475,
+     21.034
+    ],
+    "tensionsKg": [
+     7.375,
+     6.995,
+     7.535,
+     11.198,
+     11.58,
+     9.561
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-nyxl1149",
+   "sku": "NYXL1149",
+   "name": "NYXL1149 11–49",
+   "strings": 6,
+   "woundMaterial": "NYXL",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "NYXL1149"
+   },
+   "gauges": [
+    {
+     "gauge": 0.011,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "NYS011",
+     "unitWeight": 0.0000268184,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.014,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "NYS014",
+     "unitWeight": 0.0000434413,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.018,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "NYS018",
+     "unitWeight": 0.0000718112,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.028,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW028",
+     "unitWeight": 0.000144789,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.038,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW038",
+     "unitWeight": 0.0002558326,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.049,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW049",
+     "unitWeight": 0.0004124309,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2"
+    ],
+    "tensionsLbs": [
+     19.631,
+     17.846,
+     18.584,
+     21.03,
+     20.854,
+     18.868
+    ],
+    "tensionsKg": [
+     8.923,
+     8.112,
+     8.447,
+     9.559,
+     9.479,
+     8.576
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-nyxl1150bt",
+   "sku": "NYXL1150BT",
+   "name": "NYXL1150BT 11–50",
+   "strings": 6,
+   "woundMaterial": "NYXL",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "NYXL1150BT"
+   },
+   "gauges": [
+    {
+     "gauge": 0.011,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "NYS011",
+     "unitWeight": 0.0000268184,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.015,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "NYS015",
+     "unitWeight": 0.0000498689,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.019,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "NYS019",
+     "unitWeight": 0.0000800118,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.028,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW028",
+     "unitWeight": 0.000144789,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.037,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW037",
+     "unitWeight": 0.0002470204,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.05,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW050",
+     "unitWeight": 0.0004279079,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2"
+    ],
+    "tensionsLbs": [
+     19.631,
+     20.487,
+     20.707,
+     21.03,
+     20.136,
+     19.576
+    ],
+    "tensionsKg": [
+     8.923,
+     9.312,
+     9.412,
+     9.559,
+     9.153,
+     8.898
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-nyxl1152",
+   "sku": "NYXL1152",
+   "name": "NYXL1152 11–52",
+   "strings": 6,
+   "woundMaterial": "NYXL",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "NYXL1152"
+   },
+   "gauges": [
+    {
+     "gauge": 0.011,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "NYS011",
+     "unitWeight": 0.0000268184,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.014,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "NYS014",
+     "unitWeight": 0.0000434413,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.018,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "NYS018",
+     "unitWeight": 0.0000718112,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.03,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW030",
+     "unitWeight": 0.0001696116,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.042,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW042",
+     "unitWeight": 0.0003125238,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.052,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW052",
+     "unitWeight": 0.0004597653,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2"
+    ],
+    "tensionsLbs": [
+     19.631,
+     17.846,
+     18.584,
+     24.635,
+     25.475,
+     21.034
+    ],
+    "tensionsKg": [
+     8.923,
+     8.112,
+     8.447,
+     11.198,
+     11.58,
+     9.561
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-nyxl1156",
+   "sku": "NYXL1156",
+   "name": "NYXL1156 11–56",
+   "strings": 6,
+   "woundMaterial": "NYXL",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "NYXL1156"
+   },
+   "gauges": [
+    {
+     "gauge": 0.011,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "NYS011",
+     "unitWeight": 0.0000268184,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.014,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "NYS014",
+     "unitWeight": 0.0000434413,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.019,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "NYS019",
+     "unitWeight": 0.0000800118,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.032,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW032",
+     "unitWeight": 0.00018936,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.044,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW044",
+     "unitWeight": 0.000339563,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.056,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW056",
+     "unitWeight": 0.0005483271,
+     "data": "manufacturer"
+    }
+   ]
+  },
+  {
+   "id": "daddario-nyxl1252w",
+   "sku": "NYXL1252W",
+   "name": "NYXL1252W 12–52",
+   "strings": 6,
+   "woundMaterial": "NYXL",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "NYXL1252W"
+   },
+   "gauges": [
+    {
+     "gauge": 0.012,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "NYS012",
+     "unitWeight": 0.0000319161,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.016,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "NYS016",
+     "unitWeight": 0.0000567397,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.024,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW024",
+     "unitWeight": 0.0001078482,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.032,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW032",
+     "unitWeight": 0.00018936,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.042,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW042",
+     "unitWeight": 0.0003125238,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.052,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW052",
+     "unitWeight": 0.0004597653,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2"
+    ],
+    "tensionsLbs": [
+     23.362,
+     23.309,
+     27.911,
+     27.503,
+     25.475,
+     21.034
+    ],
+    "tensionsKg": [
+     10.619,
+     10.595,
+     12.687,
+     12.501,
+     11.58,
+     9.561
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-nyxl1254",
+   "sku": "NYXL1254",
+   "name": "NYXL1254 12–54",
+   "strings": 6,
+   "woundMaterial": "NYXL",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "NYXL1254"
+   },
+   "gauges": [
+    {
+     "gauge": 0.012,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "NYS012",
+     "unitWeight": 0.0000319161,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.016,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "NYS016",
+     "unitWeight": 0.0000567397,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.02,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "NYS020",
+     "unitWeight": 0.0000886557,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.032,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW032",
+     "unitWeight": 0.00018936,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.042,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW042",
+     "unitWeight": 0.0003125238,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.054,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW054",
+     "unitWeight": 0.0005134266,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2"
+    ],
+    "tensionsLbs": [
+     23.362,
+     23.309,
+     22.944,
+     27.503,
+     25.475,
+     23.489
+    ],
+    "tensionsKg": [
+     10.619,
+     10.595,
+     10.429,
+     12.501,
+     11.58,
+     10.677
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-nyxl1260",
+   "sku": "NYXL1260",
+   "name": "NYXL1260 12–60",
+   "strings": 6,
+   "woundMaterial": "NYXL",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "NYXL1260"
+   },
+   "gauges": [
+    {
+     "gauge": 0.012,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "NYS012",
+     "unitWeight": 0.0000319161,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.016,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "NYS016",
+     "unitWeight": 0.0000567397,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.02,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "NYS020",
+     "unitWeight": 0.0000886557,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.034,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW034",
+     "unitWeight": 0.000210313,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.046,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW046",
+     "unitWeight": 0.0003678067,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.06,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW060",
+     "unitWeight": 0.0006381482,
+     "data": "manufacturer"
+    }
+   ]
+  },
+  {
+   "id": "daddario-nyxl1356w",
+   "sku": "NYXL1356W",
+   "name": "NYXL1356W 13–56",
+   "strings": 6,
+   "woundMaterial": "NYXL",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "NYXL1356W"
+   },
+   "gauges": [
+    {
+     "gauge": 0.013,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "NYS013",
+     "unitWeight": 0.0000374571,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.017,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "NYS017",
+     "unitWeight": 0.0000640538,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.026,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW026",
+     "unitWeight": 0.0001260818,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.036,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW036",
+     "unitWeight": 0.0002324705,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.046,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW046",
+     "unitWeight": 0.0003678067,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.056,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW056",
+     "unitWeight": 0.0005483271,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2"
+    ],
+    "tensionsLbs": [
+     27.418,
+     26.314,
+     32.629,
+     33.765,
+     29.982,
+     25.085
+    ],
+    "tensionsKg": [
+     12.463,
+     11.961,
+     14.831,
+     15.348,
+     13.628,
+     11.402
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-nyxls0942",
+   "sku": "NYXLS0942",
+   "name": "NYXLS0942 9–42",
+   "strings": 6,
+   "woundMaterial": "NYXL",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "NYXLS0942"
+   },
+   "gauges": [
+    {
+     "gauge": 0.009,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "MISC",
+     "unitWeight": 0.0000179528,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.011,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "MISC",
+     "unitWeight": 0.0000268184,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.016,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "MISC",
+     "unitWeight": 0.0000567397,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.024,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "MISC",
+     "unitWeight": 0.0001078482,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.032,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "MISC",
+     "unitWeight": 0.00018936,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.042,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "MISC",
+     "unitWeight": 0.0003125238,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2"
+    ],
+    "tensionsLbs": [
+     13.141,
+     11.017,
+     14.684,
+     15.664,
+     15.436,
+     14.298
+    ],
+    "tensionsKg": [
+     5.973,
+     5.008,
+     6.675,
+     7.12,
+     7.016,
+     6.499
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-nyxls1046",
+   "sku": "NYXLS1046",
+   "name": "NYXLS1046 10–46",
+   "strings": 6,
+   "woundMaterial": "NYXL",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "NYXLS1046"
+   },
+   "gauges": [
+    {
+     "gauge": 0.01,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "MISC",
+     "unitWeight": 0.0000221639,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.013,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "MISC",
+     "unitWeight": 0.0000374571,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.017,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "MISC",
+     "unitWeight": 0.0000640538,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.026,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "MISC",
+     "unitWeight": 0.0001260818,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.036,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "MISC",
+     "unitWeight": 0.0002324705,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.046,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "MISC",
+     "unitWeight": 0.0003678067,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2"
+    ],
+    "tensionsLbs": [
+     16.224,
+     15.388,
+     16.577,
+     18.313,
+     18.95,
+     16.827
+    ],
+    "tensionsKg": [
+     7.375,
+     6.995,
+     7.535,
+     8.324,
+     8.614,
+     7.649
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-xse0942",
+   "sku": "XSE0942",
+   "name": "XSE0942 9–42",
+   "strings": 6,
+   "woundMaterial": "NYXL",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "XSE0942"
+   },
+   "gauges": [
+    {
+     "gauge": 0.009,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "XSPL009",
+     "unitWeight": 0.0000179528,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.011,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "XSPL011",
+     "unitWeight": 0.0000268184,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.016,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "XSPL016",
+     "unitWeight": 0.0000567397,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.024,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "XSNW024",
+     "unitWeight": 0.0001078482,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.032,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "XSNW032",
+     "unitWeight": 0.00018936,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.042,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "XSNW042",
+     "unitWeight": 0.0003125238,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2"
+    ],
+    "tensionsLbs": [
+     13.141,
+     11.017,
+     14.684,
+     15.664,
+     15.436,
+     14.298
+    ],
+    "tensionsKg": [
+     5.973,
+     5.008,
+     6.675,
+     7.12,
+     7.016,
+     6.499
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-xse0946",
+   "sku": "XSE0946",
+   "name": "XSE0946 9–46",
+   "strings": 6,
+   "woundMaterial": "NYXL",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "XSE0946"
+   },
+   "gauges": [
+    {
+     "gauge": 0.009,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "XSPL009",
+     "unitWeight": 0.0000179528,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.011,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "XSPL011",
+     "unitWeight": 0.0000268184,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.016,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "XSPL016",
+     "unitWeight": 0.0000567397,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.026,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "XSNW026",
+     "unitWeight": 0.0001260818,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.036,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "XSNW036",
+     "unitWeight": 0.0002324705,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.046,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "XSNW046",
+     "unitWeight": 0.0003678067,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2"
+    ],
+    "tensionsLbs": [
+     13.141,
+     11.017,
+     14.684,
+     18.313,
+     18.95,
+     16.827
+    ],
+    "tensionsKg": [
+     5.973,
+     5.008,
+     6.675,
+     8.324,
+     8.614,
+     7.649
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-xse09544",
+   "sku": "XSE09544",
+   "name": "XSE09544 9.5–44",
+   "strings": 6,
+   "woundMaterial": "NYXL",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "XSE09544"
+   },
+   "gauges": [
+    {
+     "gauge": 0.0095,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "XSPL0095",
+     "unitWeight": 0.000020003,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.0115,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "XSPL0115",
+     "unitWeight": 0.0000293118,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.016,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "XSPL016",
+     "unitWeight": 0.0000567397,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.024,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "XSNW024",
+     "unitWeight": 0.0001078482,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.034,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "MISC",
+     "unitWeight": 0.000210313,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.044,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "MISC",
+     "unitWeight": 0.000339563,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2"
+    ],
+    "tensionsLbs": [
+     14.642,
+     12.042,
+     14.684,
+     15.664,
+     17.144,
+     15.535
+    ],
+    "tensionsKg": [
+     6.655,
+     5.474,
+     6.675,
+     7.12,
+     7.793,
+     7.061
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-xse1046",
+   "sku": "XSE1046",
+   "name": "XSE1046 10–46",
+   "strings": 6,
+   "woundMaterial": "NYXL",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "XSE1046"
+   },
+   "gauges": [
+    {
+     "gauge": 0.01,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "XSPL010",
+     "unitWeight": 0.0000221639,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.013,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "XSPL013",
+     "unitWeight": 0.0000374571,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.017,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "XSPL017",
+     "unitWeight": 0.0000640538,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.026,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "XSNW026",
+     "unitWeight": 0.0001260818,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.036,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "XSNW036",
+     "unitWeight": 0.0002324705,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.046,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "XSNW046",
+     "unitWeight": 0.0003678067,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2"
+    ],
+    "tensionsLbs": [
+     16.224,
+     15.388,
+     16.577,
+     18.313,
+     18.95,
+     16.827
+    ],
+    "tensionsKg": [
+     7.375,
+     6.995,
+     7.535,
+     8.324,
+     8.614,
+     7.649
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-xse1052",
+   "sku": "XSE1052",
+   "name": "XSE1052 10–52",
+   "strings": 6,
+   "woundMaterial": "NYXL",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "XSE1052"
+   },
+   "gauges": [
+    {
+     "gauge": 0.01,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "XSPL010",
+     "unitWeight": 0.0000221639,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.013,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "XSPL013",
+     "unitWeight": 0.0000374571,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.017,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "XSPL017",
+     "unitWeight": 0.0000640538,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.03,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "XSNW030",
+     "unitWeight": 0.0001696116,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.042,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "XSNW042",
+     "unitWeight": 0.0003125238,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.052,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "XSNW052",
+     "unitWeight": 0.0004597653,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2"
+    ],
+    "tensionsLbs": [
+     16.224,
+     15.388,
+     16.577,
+     24.635,
+     25.475,
+     21.034
+    ],
+    "tensionsKg": [
+     7.375,
+     6.995,
+     7.535,
+     11.198,
+     11.58,
+     9.561
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-xse1149",
+   "sku": "XSE1149",
+   "name": "XSE1149 11–49",
+   "strings": 6,
+   "woundMaterial": "NYXL",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "XSE1149"
+   },
+   "gauges": [
+    {
+     "gauge": 0.011,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "XSPL011",
+     "unitWeight": 0.0000268184,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.014,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "XSPL014",
+     "unitWeight": 0.0000434413,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.018,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "XSPL018",
+     "unitWeight": 0.0000718112,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.028,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "XSNW028",
+     "unitWeight": 0.000144789,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.038,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "XSNW038",
+     "unitWeight": 0.0002558326,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.049,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "XSNW049",
+     "unitWeight": 0.0004124309,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2"
+    ],
+    "tensionsLbs": [
+     19.631,
+     17.846,
+     18.584,
+     21.03,
+     20.854,
+     18.868
+    ],
+    "tensionsKg": [
+     8.923,
+     8.112,
+     8.447,
+     9.559,
+     9.479,
+     8.576
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-xse1156",
+   "sku": "XSE1156",
+   "name": "XSE1156 11–56",
+   "strings": 6,
+   "woundMaterial": "NYXL",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "XSE1156"
+   },
+   "gauges": [
+    {
+     "gauge": 0.011,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "XSPL011",
+     "unitWeight": 0.0000268184,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.014,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "XSPL014",
+     "unitWeight": 0.0000434413,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.019,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "XSPL019",
+     "unitWeight": 0.0000800118,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.032,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "XSNW032",
+     "unitWeight": 0.00018936,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.044,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "MISC",
+     "unitWeight": 0.000339563,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.056,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "MISC",
+     "unitWeight": 0.0005483271,
+     "data": "manufacturer"
+    }
+   ]
+  },
+  {
+   "id": "daddario-xse1252w",
+   "sku": "XSE1252W",
+   "name": "XSE1252W 12–52",
+   "strings": 6,
+   "woundMaterial": "NYXL",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "XSE1252W"
+   },
+   "gauges": [
+    {
+     "gauge": 0.012,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "XSPL012",
+     "unitWeight": 0.0000319161,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.016,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "XSPL016",
+     "unitWeight": 0.0000567397,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.024,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "XSNW024",
+     "unitWeight": 0.0001078482,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.032,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "XSNW032",
+     "unitWeight": 0.00018936,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.042,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "XSNW042",
+     "unitWeight": 0.0003125238,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.052,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "XSNW052",
+     "unitWeight": 0.0004597653,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2"
+    ],
+    "tensionsLbs": [
+     23.362,
+     23.309,
+     27.911,
+     27.503,
+     25.475,
+     21.034
+    ],
+    "tensionsKg": [
+     10.619,
+     10.595,
+     12.687,
+     12.501,
+     11.58,
+     9.561
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-xte0942",
+   "sku": "XTE0942",
+   "name": "XTE0942 9–42",
+   "strings": 6,
+   "woundMaterial": "Nickel Plated Steel",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "XTE0942"
+   },
+   "gauges": [
+    {
+     "gauge": 0.009,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "XTPL009",
+     "unitWeight": 0.0000179528,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.011,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "XTPL011",
+     "unitWeight": 0.0000268184,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.016,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "XTPL016",
+     "unitWeight": 0.0000567397,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.024,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "XTNW024",
+     "unitWeight": 0.0001082689,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.032,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "XTNW032",
+     "unitWeight": 0.0001902096,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.042,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "XTNW042",
+     "unitWeight": 0.0003140532,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2"
+    ],
+    "tensionsLbs": [
+     13.141,
+     11.017,
+     14.684,
+     15.725,
+     15.505,
+     14.368
+    ],
+    "tensionsKg": [
+     5.973,
+     5.008,
+     6.675,
+     7.148,
+     7.048,
+     6.531
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-xte0946",
+   "sku": "XTE0946",
+   "name": "XTE0946 9–46",
+   "strings": 6,
+   "woundMaterial": "Nickel Plated Steel",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "XTE0946"
+   },
+   "gauges": [
+    {
+     "gauge": 0.009,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "XTPL009",
+     "unitWeight": 0.0000179528,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.011,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "XTPL011",
+     "unitWeight": 0.0000268184,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.016,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "XTPL016",
+     "unitWeight": 0.0000567397,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.026,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "XTNW026",
+     "unitWeight": 0.0001265761,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.036,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "XTNW036",
+     "unitWeight": 0.0002335926,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.046,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "XTNW046",
+     "unitWeight": 0.0003696856,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2"
+    ],
+    "tensionsLbs": [
+     13.141,
+     11.017,
+     14.684,
+     18.384,
+     19.041,
+     16.913
+    ],
+    "tensionsKg": [
+     5.973,
+     5.008,
+     6.675,
+     8.356,
+     8.655,
+     7.688
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-xte1046",
+   "sku": "XTE1046",
+   "name": "XTE1046 10–46",
+   "strings": 6,
+   "woundMaterial": "Nickel Plated Steel",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "XTE1046"
+   },
+   "gauges": [
+    {
+     "gauge": 0.01,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "XTPL010",
+     "unitWeight": 0.0000221639,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.013,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "XTPL013",
+     "unitWeight": 0.0000374571,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.017,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "XTPL017",
+     "unitWeight": 0.0000640538,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.026,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "XTNW026",
+     "unitWeight": 0.0001265761,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.036,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "XTNW036",
+     "unitWeight": 0.0002335926,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.046,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "XTNW046",
+     "unitWeight": 0.0003696856,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2"
+    ],
+    "tensionsLbs": [
+     16.224,
+     15.388,
+     16.577,
+     18.384,
+     19.041,
+     16.913
+    ],
+    "tensionsKg": [
+     7.375,
+     6.995,
+     7.535,
+     8.356,
+     8.655,
+     7.688
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-xte1052",
+   "sku": "XTE1052",
+   "name": "XTE1052 10–52",
+   "strings": 6,
+   "woundMaterial": "Nickel Plated Steel",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "XTE1052"
+   },
+   "gauges": [
+    {
+     "gauge": 0.01,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "XTPL010",
+     "unitWeight": 0.0000221639,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.013,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "XTPL013",
+     "unitWeight": 0.0000374571,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.017,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "XTPL017",
+     "unitWeight": 0.0000640538,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.03,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "XTNW030",
+     "unitWeight": 0.0001703363,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.042,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "XTNW042",
+     "unitWeight": 0.0003140532,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.052,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "XTNW052",
+     "unitWeight": 0.0004622256,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2"
+    ],
+    "tensionsLbs": [
+     16.224,
+     15.388,
+     16.577,
+     24.74,
+     25.6,
+     21.146
+    ],
+    "tensionsKg": [
+     7.375,
+     6.995,
+     7.535,
+     11.245,
+     11.636,
+     9.612
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-xte1149",
+   "sku": "XTE1149",
+   "name": "XTE1149 11–49",
+   "strings": 6,
+   "woundMaterial": "Nickel Plated Steel",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "XTE1149"
+   },
+   "gauges": [
+    {
+     "gauge": 0.011,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "XTPL011",
+     "unitWeight": 0.0000268184,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.014,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "XTPL014",
+     "unitWeight": 0.0000434413,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.018,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "XTPL018",
+     "unitWeight": 0.0000718112,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.028,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "XTNW028",
+     "unitWeight": 0.0001454015,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.038,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "XTNW038",
+     "unitWeight": 0.0002571025,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.049,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "XTNW049",
+     "unitWeight": 0.0004145919,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2"
+    ],
+    "tensionsLbs": [
+     19.631,
+     17.846,
+     18.584,
+     21.119,
+     20.958,
+     18.967
+    ],
+    "tensionsKg": [
+     8.923,
+     8.112,
+     8.447,
+     9.6,
+     9.526,
+     8.621
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-ecg24-7",
+   "sku": "ECG24-7",
+   "name": "ECG24-7 11–65",
+   "strings": 7,
+   "woundMaterial": "Stainless Steel",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "ECG24-7"
+   },
+   "gauges": [
+    {
+     "gauge": 0.011,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL011",
+     "unitWeight": 0.0000268184,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.015,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL015",
+     "unitWeight": 0.0000498689,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.022,
+     "construction": "wound",
+     "family": "stainless-flat",
+     "item": "CG022",
+     "unitWeight": 0.0001109256,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.03,
+     "construction": "wound",
+     "family": "stainless-flat",
+     "item": "CG030",
+     "unitWeight": 0.0001841222,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.04,
+     "construction": "wound",
+     "family": "stainless-flat",
+     "item": "CG040",
+     "unitWeight": 0.0003300962,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.05,
+     "construction": "wound",
+     "family": "stainless-flat",
+     "item": "CG050",
+     "unitWeight": 0.0004848963,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.065,
+     "construction": "wound",
+     "family": "stainless-flat",
+     "item": "CG065",
+     "unitWeight": 0.0008584282,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2",
+     "B1"
+    ],
+    "tensionsLbs": [
+     19.631,
+     20.487,
+     28.707,
+     26.743,
+     26.908,
+     22.183,
+     22.041
+    ],
+    "tensionsKg": [
+     8.923,
+     9.312,
+     13.049,
+     12.156,
+     12.231,
+     10.083,
+     10.019
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-exl110-7",
+   "sku": "EXL110-7",
+   "name": "EXL110-7 10–59",
+   "strings": 7,
+   "woundMaterial": "Nickel Plated Steel",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "EXL110-7"
+   },
+   "gauges": [
+    {
+     "gauge": 0.01,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL010",
+     "unitWeight": 0.0000221639,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.013,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL013",
+     "unitWeight": 0.0000374571,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.017,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL017",
+     "unitWeight": 0.0000640538,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.026,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW026",
+     "unitWeight": 0.0001265761,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.036,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW036",
+     "unitWeight": 0.0002335926,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.046,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW046",
+     "unitWeight": 0.0003696856,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.059,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW059",
+     "unitWeight": 0.0006181664,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2",
+     "B1"
+    ],
+    "tensionsLbs": [
+     16.224,
+     15.388,
+     16.577,
+     18.384,
+     19.041,
+     16.913,
+     15.872
+    ],
+    "tensionsKg": [
+     7.375,
+     6.995,
+     7.535,
+     8.356,
+     8.655,
+     7.688,
+     7.215
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-exl120-7",
+   "sku": "EXL120-7",
+   "name": "EXL120-7 9–54",
+   "strings": 7,
+   "woundMaterial": "Nickel Plated Steel",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "EXL120-7"
+   },
+   "gauges": [
+    {
+     "gauge": 0.009,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL009",
+     "unitWeight": 0.0000179528,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.011,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL011",
+     "unitWeight": 0.0000268184,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.016,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL016",
+     "unitWeight": 0.0000567397,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.024,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW024",
+     "unitWeight": 0.0001082689,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.032,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW032",
+     "unitWeight": 0.0001902096,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.042,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW042",
+     "unitWeight": 0.0003140532,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.054,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW054",
+     "unitWeight": 0.0005161721,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2",
+     "B1"
+    ],
+    "tensionsLbs": [
+     13.141,
+     11.017,
+     14.684,
+     15.725,
+     15.505,
+     14.368,
+     13.253
+    ],
+    "tensionsKg": [
+     5.973,
+     5.008,
+     6.675,
+     7.148,
+     7.048,
+     6.531,
+     6.024
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-nyxl09564sb",
+   "sku": "NYXL09564SB",
+   "name": "NYXL09564SB 9.5–64",
+   "strings": 7,
+   "woundMaterial": "NYXL",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "NYXL09564SB"
+   },
+   "gauges": [
+    {
+     "gauge": 0.0095,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "NYS0095",
+     "unitWeight": 0.000020003,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.013,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "NYS013",
+     "unitWeight": 0.0000374571,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.016,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "NYS016",
+     "unitWeight": 0.0000567397,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.024,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW024",
+     "unitWeight": 0.0001078482,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.034,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW034",
+     "unitWeight": 0.000210313,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.046,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW046",
+     "unitWeight": 0.0003678067,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.064,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW064",
+     "unitWeight": 0.0007324478,
+     "data": "manufacturer"
+    }
+   ]
+  },
+  {
+   "id": "daddario-nyxl1059",
+   "sku": "NYXL1059",
+   "name": "NYXL1059 10–59",
+   "strings": 7,
+   "woundMaterial": "NYXL",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "NYXL1059"
+   },
+   "gauges": [
+    {
+     "gauge": 0.01,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "NYS010",
+     "unitWeight": 0.0000221639,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.013,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "NYS013",
+     "unitWeight": 0.0000374571,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.017,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "NYS017",
+     "unitWeight": 0.0000640538,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.026,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW026",
+     "unitWeight": 0.0001260818,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.036,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW036",
+     "unitWeight": 0.0002324705,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.046,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW046",
+     "unitWeight": 0.0003678067,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.059,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW059",
+     "unitWeight": 0.0006180301,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2",
+     "B1"
+    ],
+    "tensionsLbs": [
+     16.224,
+     15.388,
+     16.577,
+     18.313,
+     18.95,
+     16.827,
+     15.868
+    ],
+    "tensionsKg": [
+     7.375,
+     6.995,
+     7.535,
+     8.324,
+     8.614,
+     7.649,
+     7.213
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-nyxl1164",
+   "sku": "NYXL1164",
+   "name": "NYXL1164 11–64",
+   "strings": 7,
+   "woundMaterial": "NYXL",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "NYXL1164"
+   },
+   "gauges": [
+    {
+     "gauge": 0.011,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "NYS011",
+     "unitWeight": 0.0000268184,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.014,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "NYS014",
+     "unitWeight": 0.0000434413,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.018,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "NYS018",
+     "unitWeight": 0.0000718112,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.028,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW028",
+     "unitWeight": 0.000144789,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.038,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW038",
+     "unitWeight": 0.0002558326,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.049,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW049",
+     "unitWeight": 0.0004124309,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.064,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW064",
+     "unitWeight": 0.0007324478,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 25.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2",
+     "B1"
+    ],
+    "tensionsLbs": [
+     19.631,
+     17.846,
+     18.584,
+     21.03,
+     20.854,
+     18.868,
+     18.806
+    ],
+    "tensionsKg": [
+     8.923,
+     8.112,
+     8.447,
+     9.559,
+     9.479,
+     8.576,
+     8.548
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-xse1056",
+   "sku": "XSE1056",
+   "name": "XSE1056 10–56",
+   "strings": 7,
+   "woundMaterial": "NYXL",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "XSE1056"
+   },
+   "gauges": [
+    {
+     "gauge": 0.01,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "XSPL010",
+     "unitWeight": 0.0000221639,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.013,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "XSPL013",
+     "unitWeight": 0.0000374571,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.017,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "XSPL017",
+     "unitWeight": 0.0000640538,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.026,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "XSNW026",
+     "unitWeight": 0.0001260818,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.036,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "XSNW036",
+     "unitWeight": 0.0002324705,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.046,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "XSNW046",
+     "unitWeight": 0.0003678067,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.056,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "MISC",
+     "unitWeight": 0.0005483271,
+     "data": "manufacturer"
+    }
+   ]
+  },
+  {
+   "id": "daddario-xte1059",
+   "sku": "XTE1059",
+   "name": "XTE1059 10–59",
+   "strings": 7,
+   "woundMaterial": "Nickel Plated Steel",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "XTE1059"
+   },
+   "gauges": [
+    {
+     "gauge": 0.01,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "XTPL010",
+     "unitWeight": 0.0000221639,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.013,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "XTPL013",
+     "unitWeight": 0.0000374571,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.017,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "XTPL017",
+     "unitWeight": 0.0000640538,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.026,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "XTNW026",
+     "unitWeight": 0.0001265761,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.036,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "XTNW036",
+     "unitWeight": 0.0002335926,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.046,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "XTNW046",
+     "unitWeight": 0.0003696856,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.059,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "XTNW059",
+     "unitWeight": 0.0006181664,
+     "data": "manufacturer"
+    }
+   ]
+  },
+  {
+   "id": "daddario-exl120-8",
+   "sku": "EXL120-8",
+   "name": "EXL120-8 9–65",
+   "strings": 8,
+   "woundMaterial": "Nickel Plated Steel",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "EXL120-8"
+   },
+   "gauges": [
+    {
+     "gauge": 0.009,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL009",
+     "unitWeight": 0.0000179528,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.011,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL011",
+     "unitWeight": 0.0000268184,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.016,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL016",
+     "unitWeight": 0.0000567397,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.024,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW024",
+     "unitWeight": 0.0001082689,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.032,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW032",
+     "unitWeight": 0.0001902096,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.042,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW042",
+     "unitWeight": 0.0003140532,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.054,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW054",
+     "unitWeight": 0.0005161721,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.065,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW065",
+     "unitWeight": 0.0007490123,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 26.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2",
+     "B1",
+     "F#1"
+    ],
+    "tensionsLbs": [
+     14.192,
+     11.898,
+     15.858,
+     16.983,
+     16.745,
+     15.517,
+     14.313,
+     11.656
+    ],
+    "tensionsKg": [
+     6.451,
+     5.408,
+     7.208,
+     7.72,
+     7.611,
+     7.053,
+     6.506,
+     5.298
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-exl140-8",
+   "sku": "EXL140-8",
+   "name": "EXL140-8 10–74",
+   "strings": 8,
+   "woundMaterial": "Nickel Plated Steel",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "EXL140-8"
+   },
+   "gauges": [
+    {
+     "gauge": 0.01,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL010",
+     "unitWeight": 0.0000221639,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.013,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL013",
+     "unitWeight": 0.0000374571,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.017,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "PL017",
+     "unitWeight": 0.0000640538,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.03,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW030",
+     "unitWeight": 0.0001703363,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.042,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW042",
+     "unitWeight": 0.0003140532,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.054,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW054",
+     "unitWeight": 0.0005161721,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.064,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW064",
+     "unitWeight": 0.0007204177,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.074,
+     "construction": "wound",
+     "family": "nps-round",
+     "item": "NW074",
+     "unitWeight": 0.0009494757,
+     "data": "manufacturer"
+    }
+   ],
+   "officialTensions": {
+    "scale": 26.5,
+    "notes": [
+     "E4",
+     "B3",
+     "G3",
+     "D3",
+     "A2",
+     "E2",
+     "B1",
+     "F#1"
+    ],
+    "tensionsLbs": [
+     17.521,
+     16.618,
+     17.902,
+     26.719,
+     27.647,
+     25.503,
+     19.976,
+     14.776
+    ],
+    "tensionsKg": [
+     7.964,
+     7.554,
+     8.137,
+     12.145,
+     12.567,
+     11.592,
+     9.08,
+     6.716
+    ],
+    "source": {
+     "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/sets_tensionchart.json",
+     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+     "snapshot": "2026-08-08",
+     "accessed": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "daddario-nyxl0980",
+   "sku": "NYXL0980",
+   "name": "NYXL0980 9–80",
+   "strings": 8,
+   "woundMaterial": "NYXL",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "NYXL0980"
+   },
+   "gauges": [
+    {
+     "gauge": 0.009,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "NYS009",
+     "unitWeight": 0.0000179528,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.012,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "NYS012",
+     "unitWeight": 0.0000319161,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.016,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "NYS016",
+     "unitWeight": 0.0000567397,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.024,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW024",
+     "unitWeight": 0.0001078482,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.032,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW032",
+     "unitWeight": 0.00018936,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.044,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW044",
+     "unitWeight": 0.000339563,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.06,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW060",
+     "unitWeight": 0.0006381482,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.08,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW080",
+     "unitWeight": 0.0010992875,
+     "data": "manufacturer"
+    }
+   ]
+  },
+  {
+   "id": "daddario-nyxl0984sb",
+   "sku": "NYXL0984SB",
+   "name": "NYXL0984SB 9–84",
+   "strings": 8,
+   "woundMaterial": "NYXL",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "NYXL0984SB"
+   },
+   "gauges": [
+    {
+     "gauge": 0.009,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "NYS009",
+     "unitWeight": 0.0000179528,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.012,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "NYS012",
+     "unitWeight": 0.0000319161,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.015,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "NYS015",
+     "unitWeight": 0.0000498689,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.022,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW022",
+     "unitWeight": 0.0000910384,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.03,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW030",
+     "unitWeight": 0.0001696116,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.042,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW042",
+     "unitWeight": 0.0003125238,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.056,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW056",
+     "unitWeight": 0.0005483271,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.084,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW084T",
+     "unitWeight": 0.0012030063,
+     "data": "manufacturer"
+    }
+   ]
+  },
+  {
+   "id": "daddario-nyxl1074",
+   "sku": "NYXL1074",
+   "name": "NYXL1074 10–74",
+   "strings": 8,
+   "woundMaterial": "NYXL",
+   "source": {
+    "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "NYXL1074"
+   },
+   "gauges": [
+    {
+     "gauge": 0.01,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "NYS010",
+     "unitWeight": 0.0000221639,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.013,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "NYS013",
+     "unitWeight": 0.0000374571,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.017,
+     "construction": "plain",
+     "family": "ny-plain-steel",
+     "item": "NYS017",
+     "unitWeight": 0.0000640538,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.03,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW030",
+     "unitWeight": 0.0001696116,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.042,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW042",
+     "unitWeight": 0.0003125238,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.054,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW054",
+     "unitWeight": 0.0005134266,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.064,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW064",
+     "unitWeight": 0.0007324478,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.074,
+     "construction": "wound",
+     "family": "nyxl-round",
+     "item": "NYNW074",
+     "unitWeight": 0.0009440647,
+     "data": "manufacturer"
+    }
+   ]
+  }
+ ]
+}

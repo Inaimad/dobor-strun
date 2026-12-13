@@ -1,0 +1,62 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "sets.schema.json",
+  "title": "Gotowe komplety strun producenta",
+  "type": "object",
+  "required": ["manufacturer", "sets"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "manufacturer": { "type": "string", "minLength": 1 },
+    "generatedBy": { "type": "string" },
+    "notes": { "type": "string" },
+    "sets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "strings", "gauges", "source"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+          "sku": { "type": ["string", "null"] },
+          "name": { "type": "string", "minLength": 1 },
+          "strings": { "enum": [6, 7, 8] },
+          "woundMaterial": { "type": ["string", "null"] },
+          "source": { "$ref": "source.schema.json" },
+          "gauges": {
+            "type": "array",
+            "minItems": 6,
+            "maxItems": 8,
+            "description": "Od struny 1 (najcieńszej) do najgrubszej.",
+            "items": {
+              "type": "object",
+              "required": ["gauge", "construction", "family"],
+              "properties": {
+                "gauge": { "type": "number", "exclusiveMinimum": 0.005, "maximum": 0.2 },
+                "construction": { "enum": ["plain", "wound"] },
+                "family": { "type": "string", "pattern": "^[a-z0-9-]+$", "description": "Rodzina strun; przy braku masy szacujemy z rodziny D'Addario (patrz src/core/catalog.ts)." },
+                "item": { "type": "string" },
+                "unitWeight": { "type": "number", "exclusiveMinimum": 0, "maximum": 0.01, "description": "Masa jednostkowa opublikowana przez producenta (lb/cal). Pomiń, jeśli producent jej nie podaje." },
+                "data": { "const": "manufacturer" }
+              },
+              "dependencies": { "unitWeight": ["data"], "data": ["unitWeight"] },
+              "additionalProperties": false
+            }
+          },
+          "officialTensions": {
+            "type": "object",
+            "required": ["scale", "notes", "tensionsLbs", "source"],
+            "properties": {
+              "scale": { "type": "number" },
+              "notes": { "type": "array", "items": { "type": "string" } },
+              "tensionsLbs": { "type": "array", "items": { "type": "number" } },
+              "tensionsKg": { "type": "array", "items": { "type": "number" } },
+              "source": { "$ref": "source.schema.json" }
+            },
+            "additionalProperties": false
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

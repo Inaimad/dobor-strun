@@ -1,0 +1,31 @@
+{
+  "name": "dobor-strun",
+  "version": "1.0.0",
+  "description": "Dobór strun do gitary elektrycznej: naciągi, komplety, porównania",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:e2e": "playwright test --trace off",
+    "data:import": "node scripts/import-sources.mjs",
+    "check": "npm run typecheck && npm test && npm run build && npm run test:e2e"
+  },
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.63.0",
+    "@types/node": "^26.6.12",
+    "ajv": "^8.20.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2",
+    "vite-plugin-singlefile": "^2.3.4",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "preact": "^11.3.0"
+  },
+  "private": true,
+  "type": "module"
+}

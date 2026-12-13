@@ -1,0 +1,1268 @@
+{
+ "$schema": "../schema/strings.schema.json",
+ "manufacturer": "Stringjoy",
+ "generatedBy": "scripts/import-sources.mjs",
+ "notes": "Masy jednostkowe z kalkulatora naciągu Stringjoy (tension.stringjoy.com), odczytane z dwóch niezależnych kopii tego samego pliku i porównane.",
+ "strings": [
+  {
+   "id": "stringjoy-nickel-018",
+   "item": "N180",
+   "family": "nickel-round",
+   "construction": "wound",
+   "material": "Nickel wound",
+   "gauge": 0.018,
+   "unitWeight": 0.00008093,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "nickel:.018w",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-nickel-02",
+   "item": "N200",
+   "family": "nickel-round",
+   "construction": "wound",
+   "material": "Nickel wound",
+   "gauge": 0.02,
+   "unitWeight": 0.0000873,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "nickel:.020w",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-nickel-022",
+   "item": "N220",
+   "family": "nickel-round",
+   "construction": "wound",
+   "material": "Nickel wound",
+   "gauge": 0.022,
+   "unitWeight": 0.00009605,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "nickel:.022w",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-nickel-024",
+   "item": "N240",
+   "family": "nickel-round",
+   "construction": "wound",
+   "material": "Nickel wound",
+   "gauge": 0.024,
+   "unitWeight": 0.00011485,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "nickel:.024w",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-nickel-026",
+   "item": "N260",
+   "family": "nickel-round",
+   "construction": "wound",
+   "material": "Nickel wound",
+   "gauge": 0.026,
+   "unitWeight": 0.00013774,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "nickel:.026w",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-nickel-028",
+   "item": "N280",
+   "family": "nickel-round",
+   "construction": "wound",
+   "material": "Nickel wound",
+   "gauge": 0.028,
+   "unitWeight": 0.00015979,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "nickel:.028w",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-nickel-03",
+   "item": "N300",
+   "family": "nickel-round",
+   "construction": "wound",
+   "material": "Nickel wound",
+   "gauge": 0.03,
+   "unitWeight": 0.00018104,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "nickel:.030w",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-nickel-032",
+   "item": "N320",
+   "family": "nickel-round",
+   "construction": "wound",
+   "material": "Nickel wound",
+   "gauge": 0.032,
+   "unitWeight": 0.00020818,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "nickel:.032w",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-nickel-034",
+   "item": "N340",
+   "family": "nickel-round",
+   "construction": "wound",
+   "material": "Nickel wound",
+   "gauge": 0.034,
+   "unitWeight": 0.00023192,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "nickel:.034w",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-nickel-036",
+   "item": "N360",
+   "family": "nickel-round",
+   "construction": "wound",
+   "material": "Nickel wound",
+   "gauge": 0.036,
+   "unitWeight": 0.00024888,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "nickel:.036w",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-nickel-038",
+   "item": "N380",
+   "family": "nickel-round",
+   "construction": "wound",
+   "material": "Nickel wound",
+   "gauge": 0.038,
+   "unitWeight": 0.0002811,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "nickel:.038w",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-nickel-04",
+   "item": "N400",
+   "family": "nickel-round",
+   "construction": "wound",
+   "material": "Nickel wound",
+   "gauge": 0.04,
+   "unitWeight": 0.00030838,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "nickel:.040w",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-nickel-042",
+   "item": "N420",
+   "family": "nickel-round",
+   "construction": "wound",
+   "material": "Nickel wound",
+   "gauge": 0.042,
+   "unitWeight": 0.00034625,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "nickel:.042w",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-nickel-044",
+   "item": "N440",
+   "family": "nickel-round",
+   "construction": "wound",
+   "material": "Nickel wound",
+   "gauge": 0.044,
+   "unitWeight": 0.00037225,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "nickel:.044w",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-nickel-046",
+   "item": "N460",
+   "family": "nickel-round",
+   "construction": "wound",
+   "material": "Nickel wound",
+   "gauge": 0.046,
+   "unitWeight": 0.00040108,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "nickel:.046w",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-nickel-048",
+   "item": "N480",
+   "family": "nickel-round",
+   "construction": "wound",
+   "material": "Nickel wound",
+   "gauge": 0.048,
+   "unitWeight": 0.00043738,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "nickel:.048w",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-nickel-05",
+   "item": "N500",
+   "family": "nickel-round",
+   "construction": "wound",
+   "material": "Nickel wound",
+   "gauge": 0.05,
+   "unitWeight": 0.00047877,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "nickel:.050w",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-nickel-052",
+   "item": "N520",
+   "family": "nickel-round",
+   "construction": "wound",
+   "material": "Nickel wound",
+   "gauge": 0.052,
+   "unitWeight": 0.00050703,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "nickel:.052w",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-nickel-054",
+   "item": "N540",
+   "family": "nickel-round",
+   "construction": "wound",
+   "material": "Nickel wound",
+   "gauge": 0.054,
+   "unitWeight": 0.00055734,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "nickel:.054w",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-nickel-056",
+   "item": "N560",
+   "family": "nickel-round",
+   "construction": "wound",
+   "material": "Nickel wound",
+   "gauge": 0.056,
+   "unitWeight": 0.00060313,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "nickel:.056w",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-nickel-058",
+   "item": "N580",
+   "family": "nickel-round",
+   "construction": "wound",
+   "material": "Nickel wound",
+   "gauge": 0.058,
+   "unitWeight": 0.00064031,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "nickel:.058w",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-nickel-06",
+   "item": "N600",
+   "family": "nickel-round",
+   "construction": "wound",
+   "material": "Nickel wound",
+   "gauge": 0.06,
+   "unitWeight": 0.00068762,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "nickel:.060w",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-nickel-062",
+   "item": "N620",
+   "family": "nickel-round",
+   "construction": "wound",
+   "material": "Nickel wound",
+   "gauge": 0.062,
+   "unitWeight": 0.0007472,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "nickel:.062w",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-nickel-064",
+   "item": "N640",
+   "family": "nickel-round",
+   "construction": "wound",
+   "material": "Nickel wound",
+   "gauge": 0.064,
+   "unitWeight": 0.00079889,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "nickel:.064w",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-nickel-068",
+   "item": "N680",
+   "family": "nickel-round",
+   "construction": "wound",
+   "material": "Nickel wound",
+   "gauge": 0.068,
+   "unitWeight": 0.00084614,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "nickel:.068w",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-nickel-07",
+   "item": "N700",
+   "family": "nickel-round",
+   "construction": "wound",
+   "material": "Nickel wound",
+   "gauge": 0.07,
+   "unitWeight": 0.000922562,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "nickel:.070w",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-nickel-072",
+   "item": "N720",
+   "family": "nickel-round",
+   "construction": "wound",
+   "material": "Nickel wound",
+   "gauge": 0.072,
+   "unitWeight": 0.00096239,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "nickel:.072w",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-nickel-074",
+   "item": "N740",
+   "family": "nickel-round",
+   "construction": "wound",
+   "material": "Nickel wound",
+   "gauge": 0.074,
+   "unitWeight": 0.00102422,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "nickel:.074w",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-nickel-08",
+   "item": "N800",
+   "family": "nickel-round",
+   "construction": "wound",
+   "material": "Nickel wound",
+   "gauge": 0.08,
+   "unitWeight": 0.00116,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "nickel:.080w",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-nickel-085",
+   "item": "N850",
+   "family": "nickel-round",
+   "construction": "wound",
+   "material": "Nickel wound",
+   "gauge": 0.085,
+   "unitWeight": 0.00133702,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "nickel:.085w",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-nickel-09",
+   "item": "N900",
+   "family": "nickel-round",
+   "construction": "wound",
+   "material": "Nickel wound",
+   "gauge": 0.09,
+   "unitWeight": 0.00150277,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "nickel:.090w",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-nickel-095",
+   "item": "N950",
+   "family": "nickel-round",
+   "construction": "wound",
+   "material": "Nickel wound",
+   "gauge": 0.095,
+   "unitWeight": 0.00177657,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "nickel:.095w",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-plain-007",
+   "item": "PL070",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Plain steel",
+   "gauge": 0.007,
+   "unitWeight": 0.0000119431,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "plain:.007",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-plain-008",
+   "item": "PL080",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Plain steel",
+   "gauge": 0.008,
+   "unitWeight": 0.0000156086,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "plain:.008",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-plain-0085",
+   "item": "PL085",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Plain steel",
+   "gauge": 0.0085,
+   "unitWeight": 0.0000176229,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "plain:.0085",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-plain-009",
+   "item": "PL090",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Plain steel",
+   "gauge": 0.009,
+   "unitWeight": 0.0000197474,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "plain:.009",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-plain-0095",
+   "item": "PL095",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Plain steel",
+   "gauge": 0.0095,
+   "unitWeight": 0.0000220039,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "plain:.0095",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-plain-01",
+   "item": "PL100",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Plain steel",
+   "gauge": 0.01,
+   "unitWeight": 0.0000243815,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "plain:.010",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-plain-0105",
+   "item": "PL105",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Plain steel",
+   "gauge": 0.0105,
+   "unitWeight": 0.0000268802,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "plain:.0105",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-plain-011",
+   "item": "PL110",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Plain steel",
+   "gauge": 0.011,
+   "unitWeight": 0.0000295,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "plain:.011",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-plain-0115",
+   "item": "PL115",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Plain steel",
+   "gauge": 0.0115,
+   "unitWeight": 0.0000322519,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "plain:.0115",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-plain-012",
+   "item": "PL120",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Plain steel",
+   "gauge": 0.012,
+   "unitWeight": 0.0000351138,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "plain:.012",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-plain-0125",
+   "item": "PL125",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Plain steel",
+   "gauge": 0.0125,
+   "unitWeight": 0.0000381628,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "plain:.0125",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-plain-013",
+   "item": "PL130",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Plain steel",
+   "gauge": 0.013,
+   "unitWeight": 0.0000412119,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "plain:.013",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-plain-0135",
+   "item": "PL135",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Plain steel",
+   "gauge": 0.0135,
+   "unitWeight": 0.0000444371,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "plain:.0135",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-plain-014",
+   "item": "PL140",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Plain steel",
+   "gauge": 0.014,
+   "unitWeight": 0.0000477944,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "plain:.014",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-plain-015",
+   "item": "PL150",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Plain steel",
+   "gauge": 0.015,
+   "unitWeight": 0.0000548612,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "plain:.015",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-plain-016",
+   "item": "PL160",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Plain steel",
+   "gauge": 0.016,
+   "unitWeight": 0.0000624233,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "plain:.016",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-plain-017",
+   "item": "PL170",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Plain steel",
+   "gauge": 0.017,
+   "unitWeight": 0.0000704698,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "plain:.017",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-plain-018",
+   "item": "PL180",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Plain steel",
+   "gauge": 0.018,
+   "unitWeight": 0.0000790006,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "plain:.018p",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-plain-019",
+   "item": "PL190",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Plain steel",
+   "gauge": 0.019,
+   "unitWeight": 0.0000880267,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "plain:.019p",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-plain-02",
+   "item": "PL200",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Plain steel",
+   "gauge": 0.02,
+   "unitWeight": 0.0000975371,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "plain:.020p",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-plain-022",
+   "item": "PL220",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Plain steel",
+   "gauge": 0.022,
+   "unitWeight": 0.000118022,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "plain:.022p",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-plain-024",
+   "item": "PL240",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Plain steel",
+   "gauge": 0.024,
+   "unitWeight": 0.0001404552,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "plain:.024p",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-pure-022",
+   "item": "PN220",
+   "family": "pure-nickel-round",
+   "construction": "wound",
+   "material": "Pure nickel wound",
+   "gauge": 0.022,
+   "unitWeight": 0.00009595,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "pure:.022w",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-pure-024",
+   "item": "PN240",
+   "family": "pure-nickel-round",
+   "construction": "wound",
+   "material": "Pure nickel wound",
+   "gauge": 0.024,
+   "unitWeight": 0.00011405,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "pure:.024w",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-pure-026",
+   "item": "PN260",
+   "family": "pure-nickel-round",
+   "construction": "wound",
+   "material": "Pure nickel wound",
+   "gauge": 0.026,
+   "unitWeight": 0.00013704,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "pure:.026w",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-pure-028",
+   "item": "PN280",
+   "family": "pure-nickel-round",
+   "construction": "wound",
+   "material": "Pure nickel wound",
+   "gauge": 0.028,
+   "unitWeight": 0.00015909,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "pure:.028w",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-pure-03",
+   "item": "PN300",
+   "family": "pure-nickel-round",
+   "construction": "wound",
+   "material": "Pure nickel wound",
+   "gauge": 0.03,
+   "unitWeight": 0.00018034,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "pure:.030w",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-pure-032",
+   "item": "PN320",
+   "family": "pure-nickel-round",
+   "construction": "wound",
+   "material": "Pure nickel wound",
+   "gauge": 0.032,
+   "unitWeight": 0.00020752,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "pure:.032w",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-pure-034",
+   "item": "PN340",
+   "family": "pure-nickel-round",
+   "construction": "wound",
+   "material": "Pure nickel wound",
+   "gauge": 0.034,
+   "unitWeight": 0.00023122,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "pure:.034w",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-pure-036",
+   "item": "PN360",
+   "family": "pure-nickel-round",
+   "construction": "wound",
+   "material": "Pure nickel wound",
+   "gauge": 0.036,
+   "unitWeight": 0.00024818,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "pure:.036w",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-pure-038",
+   "item": "PN380",
+   "family": "pure-nickel-round",
+   "construction": "wound",
+   "material": "Pure nickel wound",
+   "gauge": 0.038,
+   "unitWeight": 0.0002804,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "pure:.038w",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-pure-04",
+   "item": "PN400",
+   "family": "pure-nickel-round",
+   "construction": "wound",
+   "material": "Pure nickel wound",
+   "gauge": 0.04,
+   "unitWeight": 0.00030758,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "pure:.040w",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-pure-042",
+   "item": "PN420",
+   "family": "pure-nickel-round",
+   "construction": "wound",
+   "material": "Pure nickel wound",
+   "gauge": 0.042,
+   "unitWeight": 0.00034545,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "pure:.042w",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-pure-044",
+   "item": "PN440",
+   "family": "pure-nickel-round",
+   "construction": "wound",
+   "material": "Pure nickel wound",
+   "gauge": 0.044,
+   "unitWeight": 0.00037135,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "pure:.044w",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-pure-046",
+   "item": "PN460",
+   "family": "pure-nickel-round",
+   "construction": "wound",
+   "material": "Pure nickel wound",
+   "gauge": 0.046,
+   "unitWeight": 0.00040018,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "pure:.046w",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-pure-048",
+   "item": "PN480",
+   "family": "pure-nickel-round",
+   "construction": "wound",
+   "material": "Pure nickel wound",
+   "gauge": 0.048,
+   "unitWeight": 0.00043648,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "pure:.048w",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-pure-05",
+   "item": "PN500",
+   "family": "pure-nickel-round",
+   "construction": "wound",
+   "material": "Pure nickel wound",
+   "gauge": 0.05,
+   "unitWeight": 0.00047787,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "pure:.050w",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  },
+  {
+   "id": "stringjoy-pure-052",
+   "item": "PN520",
+   "family": "pure-nickel-round",
+   "construction": "wound",
+   "material": "Pure nickel wound",
+   "gauge": 0.052,
+   "unitWeight": 0.00050613,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://tension.stringjoy.com/static/js/main.4e22ff30.chunk.js",
+    "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+    "snapshot": "2026-08-08",
+    "accessed": "2026-12-12",
+    "record": "pure:.052w",
+    "crossCheck": "https://github.com/zmoon/stringcalc/blob/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv"
+   }
+  }
+ ]
+}

@@ -1,0 +1,249 @@
+// Katalog strun i kompletów: wczytuje pliki JSON z /data i odpowiada na pytanie
+// "jaka jest masa jednostkowa tej struny i skąd ją wiemy".
+import daddarioStrings from '../../data/strings/daddario.json';
+import stringjoyStrings from '../../data/strings/stringjoy.json';
+import daddarioSets from '../../data/sets/daddario.json';
+import stringjoySets from '../../data/sets/stringjoy.json';
+import manufacturersFile from '../../data/manufacturers.json';
+
+export type Construction = 'plain' | 'wound';
+export type DataKind = 'manufacturer' | 'estimate' | 'custom' | 'missing';
+
+export interface Source {
+  url: string;
+  via?: string;
+  snapshot?: string;
+  accessed: string;
+  record?: string;
+  crossCheck?: string;
+}
+
+export interface CatalogString {
+  id: string;
+  item: string;
+  family: string;
+  construction: Construction;
+  material?: string;
+  gauge: number;
+  unitWeight: number;
+  data: 'manufacturer';
+  note?: string;
+  source: Source;
+}
+
+export interface SetGauge {
+  gauge: number;
+  construction: Construction;
+  family: string;
+  item?: string;
+  unitWeight?: number;
+  data?: 'manufacturer';
+}
+
+export interface StringSet {
+  id: string;
+  sku: string | null;
+  name: string;
+  strings: number;
+  woundMaterial?: string | null;
+  source: Source;
+  gauges: SetGauge[];
+  officialTensions?: { scale: number; notes: string[]; tensionsLbs: number[]; tensionsKg?: number[]; source: Source };
+}
+
+export interface CatalogSet extends StringSet {
+  brand: string; // id producenta
+  brandName: string;
+}
+
+export interface Manufacturer {
+  id: string;
+  name: string;
+  status: 'ok' | 'partial' | 'unavailable';
+  summary: string;
+  unitWeights?: 'manufacturer' | 'estimate' | 'none';
+  files?: string[];
+  attempts?: { url: string; date: string; result: string }[];
+}
+
+interface StringsFile {
+  manufacturer: string;
+  strings: CatalogString[];
+}
+interface SetsFile {
+  manufacturer: string;
+  sets: StringSet[];
+}
+
+export interface Family {
+  /** klucz: "<producent>:<rodzina>" */
+  key: string;
+  brand: string;
+  family: string;
+  construction: Construction;
+  label: string;
+  /** Rodzina D'Addario o tej samej budowie, z której szacujemy brakujące masy. */
+  estimateFrom: string;
+}
+
+// Rodziny strun. estimateFrom wskazuje rodzinę D'Addario tej samej budowy,
+// z której szacujemy masę, gdy producent jej nie publikuje.
+export const FAMILIES: Family[] = [
+  { key: 'daddario:plain-steel', brand: 'daddario', family: 'plain-steel', construction: 'plain', label: "D'Addario PL – stal gładka", estimateFrom: 'daddario:plain-steel' },
+  { key: 'daddario:nps-round', brand: 'daddario', family: 'nps-round', construction: 'wound', label: "D'Addario NW – owijka niklowana stal (Nickel Plated Steel)", estimateFrom: 'daddario:nps-round' },
+  { key: 'daddario:ny-plain-steel', brand: 'daddario', family: 'ny-plain-steel', construction: 'plain', label: "D'Addario NYS – stal gładka NY", estimateFrom: 'daddario:ny-plain-steel' },
+  { key: 'daddario:nyxl-round', brand: 'daddario', family: 'nyxl-round', construction: 'wound', label: "D'Addario NYNW – owijka NYXL", estimateFrom: 'daddario:nyxl-round' },
+  { key: 'daddario:pure-nickel-round', brand: 'daddario', family: 'pure-nickel-round', construction: 'wound', label: "D'Addario PNG – owijka czysty nikiel (Pure Nickel)", estimateFrom: 'daddario:pure-nickel-round' },
+  { key: 'daddario:stainless-flat', brand: 'daddario', family: 'stainless-flat', construction: 'wound', label: "D'Addario CG – owijka płaska, stal nierdzewna (Flat Wound)", estimateFrom: 'daddario:stainless-flat' },
+  { key: 'daddario:stainless-half-round', brand: 'daddario', family: 'stainless-half-round', construction: 'wound', label: "D'Addario – owijka półokrągła, stal nierdzewna (Half Round)", estimateFrom: 'daddario:nps-round' },
+  { key: 'stringjoy:plain-steel', brand: 'stringjoy', family: 'plain-steel', construction: 'plain', label: 'Stringjoy – stal gładka', estimateFrom: 'daddario:plain-steel' },
+  { key: 'stringjoy:nickel-round', brand: 'stringjoy', family: 'nickel-round', construction: 'wound', label: 'Stringjoy – owijka niklowa (Nickel Wound)', estimateFrom: 'daddario:nps-round' },
+  { key: 'stringjoy:pure-nickel-round', brand: 'stringjoy', family: 'pure-nickel-round', construction: 'wound', label: 'Stringjoy – owijka czysty nikiel (Pure Nickel)', estimateFrom: 'daddario:pure-nickel-round' },
+];
+
+export const DEFAULT_FAMILY: Record<Construction, string> = {
+  plain: 'daddario:plain-steel',
+  wound: 'daddario:nps-round',
+};
+
+export const manufacturers: Manufacturer[] = (manufacturersFile as { manufacturers: Manufacturer[] }).manufacturers;
+
+const BRAND_BY_NAME: Record<string, string> = Object.fromEntries(manufacturers.map((m) => [m.name, m.id]));
+const brandId = (name: string) => BRAND_BY_NAME[name] ?? name.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+
+const stringFiles = [daddarioStrings, stringjoyStrings] as unknown as StringsFile[];
+const setFiles = [daddarioSets, stringjoySets] as unknown as SetsFile[];
+
+/** Wszystkie pojedyncze struny, pogrupowane według rodziny i posortowane po grubości. */
+export const familyStrings = new Map<string, CatalogString[]>();
+for (const file of stringFiles) {
+  const b = brandId(file.manufacturer);
+  for (const s of file.strings) {
+    const key = `${b}:${s.family}`;
+    if (!familyStrings.has(key)) familyStrings.set(key, []);
+    familyStrings.get(key)!.push(s);
+  }
+}
+for (const list of familyStrings.values()) list.sort((a, b) => a.gauge - b.gauge);
+
+export const sets: CatalogSet[] = setFiles.flatMap((file) =>
+  file.sets.map((s) => ({ ...s, brand: brandId(file.manufacturer), brandName: file.manufacturer })),
+);
+
+export function familyByKey(key: string): Family | undefined {
+  return FAMILIES.find((f) => f.key === key);
+}
+
+export function familiesFor(construction: Construction): Family[] {
+  return FAMILIES.filter((f) => f.construction === construction && (familyStrings.get(f.key)?.length ?? 0) > 0);
+}
+
+const EPS = 1e-7;
+
+/** Struna danej rodziny o dokładnie tej grubości. */
+export function findString(familyKey: string, gauge: number): CatalogString | undefined {
+  return familyStrings.get(familyKey)?.find((s) => Math.abs(s.gauge - gauge) < EPS);
+}
+
+export interface Resolved {
+  unitWeight: number | null;
+  kind: DataKind;
+  /** Krótki opis pochodzenia wartości, pokazywany w interfejsie. */
+  label: string;
+  item?: string;
+  source?: Source;
+}
+
+/**
+ * Szacunek masy z rodziny D'Addario: ta sama grubość albo interpolacja
+ * log-log między sąsiednimi grubościami (masa rośnie mniej więcej z kwadratem średnicy).
+ * Ekstrapolacja dopuszczalna tylko do 15% poza zakresem danych.
+ */
+export function estimateFromFamily(familyKey: string, gauge: number): Resolved {
+  const list = familyStrings.get(familyKey) ?? [];
+  const fam = familyByKey(familyKey);
+  const famLabel = fam ? fam.label.split(' – ')[0] : familyKey;
+  if (list.length === 0) return { unitWeight: null, kind: 'missing', label: 'brak danych o masie' };
+  const exact = list.find((s) => Math.abs(s.gauge - gauge) < EPS);
+  if (exact) return { unitWeight: exact.unitWeight, kind: 'estimate', label: `szacunek wg ${famLabel} ${exact.item}`, item: exact.item, source: exact.source };
+  let lo = list[0];
+  let hi = list[list.length - 1];
+  if (gauge < lo.gauge) {
+    if (gauge < lo.gauge / 1.15) return { unitWeight: null, kind: 'missing', label: 'poza zakresem danych – podaj własną masę' };
+    hi = list[1] ?? lo;
+  } else if (gauge > hi.gauge) {
+    if (gauge > hi.gauge * 1.15) return { unitWeight: null, kind: 'missing', label: 'poza zakresem danych – podaj własną masę' };
+    lo = list[list.length - 2] ?? hi;
+  } else {
+    for (let i = 1; i < list.length; i++) {
+      if (list[i].gauge > gauge) {
+        lo = list[i - 1];
+        hi = list[i];
+        break;
+      }
+    }
+  }
+  if (lo === hi) return { unitWeight: lo.unitWeight * (gauge / lo.gauge) ** 2, kind: 'estimate', label: `szacunek (skalowanie ${famLabel} ${lo.item})` };
+  const t = (Math.log(gauge) - Math.log(lo.gauge)) / (Math.log(hi.gauge) - Math.log(lo.gauge));
+  const uw = Math.exp(Math.log(lo.unitWeight) + t * (Math.log(hi.unitWeight) - Math.log(lo.unitWeight)));
+  const between = gauge > lo.gauge && gauge < hi.gauge;
+  return {
+    unitWeight: uw,
+    kind: 'estimate',
+    label: `szacunek (${between ? 'interpolacja' : 'ekstrapolacja'} ${famLabel} ${lo.item}–${hi.item})`,
+  };
+}
+
+export interface StringSpec {
+  gauge: number;
+  construction: Construction;
+  /** klucz rodziny "<producent>:<rodzina>" */
+  family: string;
+  /** Masa podana ręcznie przez użytkownika albo zapisana w komplecie producenta. */
+  unitWeight?: number;
+  unitWeightKind?: 'manufacturer' | 'custom';
+  item?: string;
+  label?: string;
+}
+
+/** Ustala masę jednostkową struny i jej pochodzenie. */
+export function resolveString(spec: StringSpec): Resolved {
+  if (spec.unitWeight !== undefined && spec.unitWeight > 0) {
+    if (spec.unitWeightKind === 'custom') return { unitWeight: spec.unitWeight, kind: 'custom', label: 'własna masa jednostkowa' };
+    return { unitWeight: spec.unitWeight, kind: 'manufacturer', label: spec.label ?? `dane producenta${spec.item ? ' ' + spec.item : ''}`, item: spec.item };
+  }
+  const fam = familyByKey(spec.family) ?? familyByKey(DEFAULT_FAMILY[spec.construction])!;
+  const exact = findString(fam.key, spec.gauge);
+  if (exact) {
+    const brand = manufacturers.find((m) => m.id === fam.brand)?.name ?? fam.brand;
+    return { unitWeight: exact.unitWeight, kind: 'manufacturer', label: `dane producenta: ${brand} ${exact.item}`, item: exact.item, source: exact.source };
+  }
+  // Brak tej grubości u producenta: najpierw interpolacja w danych tego samego producenta,
+  // a gdy ich nie ma – struna D'Addario o tej samej budowie.
+  const own = familyStrings.get(fam.key);
+  if (own && own.length >= 2 && spec.gauge >= own[0].gauge && spec.gauge <= own[own.length - 1].gauge) {
+    return estimateFromFamily(fam.key, spec.gauge);
+  }
+  return estimateFromFamily(fam.estimateFrom, spec.gauge);
+}
+
+/** Zamienia strunę z kompletu na specyfikację z masą (dane producenta lub szacunek). */
+export function setGaugeToSpec(set: CatalogSet, g: SetGauge): StringSpec {
+  const family = `${set.brand}:${g.family}`;
+  if (g.unitWeight !== undefined) {
+    return { gauge: g.gauge, construction: g.construction, family, unitWeight: g.unitWeight, unitWeightKind: 'manufacturer', item: g.item, label: `dane producenta: ${set.brandName} ${g.item ?? ''}`.trim() };
+  }
+  return { gauge: g.gauge, construction: g.construction, family: familyByKey(family) ? family : DEFAULT_FAMILY[g.construction], item: g.item };
+}
+
+export function setSpecs(set: CatalogSet): StringSpec[] {
+  return set.gauges.map((g) => setGaugeToSpec(set, g));
+}
+
+export function setById(id: string): CatalogSet | undefined {
+  return sets.find((s) => s.id === id);
+}
+
+export function setLabel(set: CatalogSet): string {
+  return `${set.brandName} ${set.name}`;
+}

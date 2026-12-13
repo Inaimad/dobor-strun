@@ -1,0 +1,71 @@
+{
+  "$schema": "./schema/manufacturers.schema.json",
+  "manufacturers": [
+    {
+      "id": "daddario",
+      "name": "D'Addario",
+      "status": "ok",
+      "summary": "Masy jednostkowe i skład kompletów z danych oficjalnego kalkulatora String Tension Pro. Pobrane z kopii (stan z 2026-08-08), bo strony D'Addario były zablokowane w środowisku pracy. Naciągi 70 kompletów zgadzają się z tabelą naciągów D'Addario.",
+      "unitWeights": "manufacturer",
+      "files": ["strings/daddario.json", "sets/daddario.json"],
+      "attempts": [
+        { "url": "https://www.daddario.com/globalassets/pdfs/accessories/tension_chart_13934.pdf", "date": "2026-12-12", "result": "zablokowane przez politykę sieci środowiska (HTTP 403 z proxy)" },
+        { "url": "http://www.kevinkastning.com/D'Addario_tension_chart.pdf", "date": "2026-12-12", "result": "nie udało się rozwiązać nazwy hosta" },
+        { "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json", "date": "2026-12-12", "result": "zablokowane przez politykę sieci; użyto kopii z github.com/rmolloy/toolsandcalcs (commit 928beef)" }
+      ]
+    },
+    {
+      "id": "stringjoy",
+      "name": "Stringjoy",
+      "status": "ok",
+      "summary": "Masy jednostkowe z kalkulatora naciągu Stringjoy (dwie niezależne kopie tego samego pliku, zgodne). Skład 25 kompletów Signatures 6-strunowych ze stron produktów w odczycie z 2026-11-19 (kopia). Komplety 7- i 8-strunowe nie zostały pobrane.",
+      "unitWeights": "manufacturer",
+      "files": ["strings/stringjoy.json", "sets/stringjoy.json"],
+      "attempts": [
+        { "url": "https://www.stringjoy.com/", "date": "2026-12-12", "result": "zablokowane przez politykę sieci środowiska (HTTP 403 z proxy)" },
+        { "url": "https://tension.stringjoy.com/", "date": "2026-12-12", "result": "zablokowane przez politykę sieci; użyto kopii z github.com/zmoon/stringcalc (commit e5b992e) i github.com/rmolloy/toolsandcalcs (commit 928beef)" }
+      ]
+    },
+    {
+      "id": "ernie-ball",
+      "name": "Ernie Ball",
+      "status": "unavailable",
+      "summary": "Brak danych: strona producenta była niedostępna, a nie znaleziono kopii z udokumentowanym źródłem. Zgodnie z zasadami projektu nie wpisano składu kompletów z pamięci.",
+      "unitWeights": "none",
+      "attempts": [
+        { "url": "https://www.ernieball.com", "date": "2026-12-12", "result": "zablokowane przez politykę sieci środowiska (HTTP 403 z proxy)" },
+        { "url": "https://web.archive.org/", "date": "2026-12-12", "result": "zablokowane przez politykę sieci środowiska (HTTP 403 z proxy)" }
+      ]
+    },
+    {
+      "id": "elixir",
+      "name": "Elixir",
+      "status": "unavailable",
+      "summary": "Brak danych: strona producenta była niedostępna, a nie znaleziono kopii z udokumentowanym źródłem.",
+      "unitWeights": "none",
+      "attempts": [
+        { "url": "https://www.elixirstrings.com/guitar-strings/electric", "date": "2026-12-12", "result": "zablokowane przez politykę sieci środowiska (HTTP 403 z proxy)" }
+      ]
+    },
+    {
+      "id": "dr",
+      "name": "DR Strings",
+      "status": "unavailable",
+      "summary": "Brak danych: strona producenta była niedostępna, a nie znaleziono kopii z udokumentowanym źródłem.",
+      "unitWeights": "none",
+      "attempts": [
+        { "url": "https://www.drstrings.com/", "date": "2026-12-12", "result": "zablokowane przez politykę sieci środowiska (HTTP 403 z proxy)" }
+      ]
+    },
+    {
+      "id": "dunlop",
+      "name": "Dunlop",
+      "status": "unavailable",
+      "summary": "Brak danych: strona producenta była niedostępna, a nie znaleziono kopii z udokumentowanym źródłem.",
+      "unitWeights": "none",
+      "attempts": [
+        { "url": "https://www.jimdunlop.com/", "date": "2026-12-12", "result": "zablokowane przez politykę sieci środowiska (HTTP 403 z proxy)" }
+      ]
+    }
+  ]
+}

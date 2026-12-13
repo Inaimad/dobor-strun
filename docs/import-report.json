@@ -1,0 +1,58 @@
+{
+  "accessed": "2026-12-12",
+  "inputs": {
+    "stpCatalog": {
+      "url": "https://raw.githubusercontent.com/rmolloy/toolsandcalcs/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
+      "sha256": "5a9c556beaeb3b147db2a9a396c99dc699e2172bf61359c157f841968f53446f"
+    },
+    "stringjoySets": {
+      "url": "https://raw.githubusercontent.com/rmolloy/toolsandcalcs/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/string_tension_matcher/stringjoy_sets.json",
+      "sha256": "11234e75a2a6c3c498b262bc7b5d03f3b919349a812dabff546e2afe3eb71390"
+    },
+    "stringjoyCsv": {
+      "url": "https://raw.githubusercontent.com/zmoon/stringcalc/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/stringcalc/data/stringjoy.csv",
+      "sha256": "3f538b7be5e835703bf616b77ce3fc3d45394e7035cca000fec265ce70bb7bd3"
+    },
+    "daddario1999": {
+      "url": "https://raw.githubusercontent.com/zmoon/stringcalc/e5b992e0ebbc4cad7ebb0a3903c76373c6887f88/data/daddario-tension.txt",
+      "sha256": "f4891d8e20f8f1a8a85c89332e20ac2e76d4b7727e4c9b634489c81421cbca50"
+    }
+  },
+  "daddario": {
+    "strings": 179,
+    "sets": 83,
+    "setsWithOfficialTensions": 70,
+    "skipped": [
+      {
+        "code": "EXL150H",
+        "reason": "struny nie są uporządkowane od najcieńszej"
+      }
+    ],
+    "conflicts": [
+      {
+        "item": "NW059",
+        "values": [
+          0.0005512932483,
+          0.0006181663545
+        ],
+        "chosen": 0.0006181663545
+      },
+      {
+        "item": "NW065",
+        "values": [
+          0.0007393972262,
+          0.0007490123428
+        ],
+        "chosen": 0.0007490123428
+      }
+    ]
+  },
+  "stringjoy": {
+    "strings": 70,
+    "sets": 25,
+    "mismatches": []
+  },
+  "old1999": {
+    "rows": 55
+  }
+}
