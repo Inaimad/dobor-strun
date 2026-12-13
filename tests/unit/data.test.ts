@@ -130,6 +130,15 @@ describe("D'Addario: zgodność z danymi z zadania", () => {
     expect(t36 * 0.45359237).toBeCloseTo(8.62, 1);
     expect(t46 * 0.45359237).toBeCloseTo(7.67, 1);
   });
+  it('sprzeczne masy w źródle: rekord w cytacie to ten, z którego wzięto masę', () => {
+    const strings = read('strings/daddario.json').strings;
+    const report = JSON.parse(readFileSync(join(ROOT, 'docs/import-report.json'), 'utf8'));
+    for (const c of report.daddario.conflicts) {
+      const s = strings.find((x: { item: string }) => x.item === c.item);
+      expect(s.unitWeight).toBe(c.chosen);
+      expect(s.source.record).toBe(c.chosenRecord);
+    }
+  });
   it('starszy katalog (PDF 13934): transkrypcja jest spójna z wydrukowanymi naciągami', () => {
     const old = JSON.parse(readFileSync(join(ROOT, 'docs/daddario-13934-chart.json'), 'utf8'));
     let checked = 0;

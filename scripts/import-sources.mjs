@@ -118,7 +118,7 @@ function importDaddario(catalog) {
     const key = `${fam.family}|${r.productCode}`;
     const prev = singles.get(key);
     if (prev) {
-      if (Math.abs(prev.unitWeight - r.unitWeightLbPerIn) / prev.unitWeight > 1e-9) conflicts.push([key, prev.unitWeight, r.unitWeightLbPerIn]);
+      if (Math.abs(prev.unitWeight - r.unitWeightLbPerIn) / prev.unitWeight > 1e-9) conflicts.push([key, prev.unitWeight, r.unitWeightLbPerIn, prev.source.record, r.sourceId]);
       continue;
     }
     singles.set(key, {
@@ -145,7 +145,7 @@ function importDaddario(catalog) {
   }
   const resolved = [];
   const seen = new Set();
-  for (const [key, a, b] of conflicts) {
+  for (const [key, a, b, recA, recB] of conflicts) {
     if (seen.has(key)) continue;
     seen.add(key);
     const entry = singles.get(key);
@@ -154,8 +154,11 @@ function importDaddario(catalog) {
     const pick = [a, b].map((v) => round(v)).find((v) => [...used].some((u) => Math.abs(u - v) / v < 1e-6));
     if (pick) {
       entry.unitWeight = pick;
-      entry.note = `W danych źródłowych ta struna ma też inną masę (${[a, b].map((v) => round(v)).filter((v) => v !== pick).join(', ')}); przyjęto wartość używaną w kompletach D'Addario.`;
-      resolved.push({ item: entry.item, values: [round(a), round(b)], chosen: pick });
+      const pickedRecord = round(a) === pick ? recA : recB;
+      const otherRecord = pickedRecord === recA ? recB : recA;
+      entry.source = { ...entry.source, record: pickedRecord };
+      entry.note = `W danych źródłowych ta struna ma też inną masę (${[a, b].map((v) => round(v)).filter((v) => v !== pick).join(', ')}); przyjęto wartość używaną w kompletach D'Addario. Rekord z drugą wartością: ${otherRecord}.`;
+      resolved.push({ item: entry.item, values: [round(a), round(b)], records: [recA, recB], chosen: pick, chosenRecord: pickedRecord });
     } else {
       singles.delete(key);
       resolved.push({ item: entry.item, values: [round(a), round(b)], chosen: null });

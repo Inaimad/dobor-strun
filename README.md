@@ -144,6 +144,18 @@ W obecnej bazie wszystkie struny kompletów mają dane producenta. Szacunki poja
 
 **Ernie Ball, Elixir, DR i Dunlop**: ich strony były niedostępne, a nie znaleziono kopii z udokumentowanym źródłem. Zgodnie z zasadami nie wpisano składu kompletów z pamięci. Próby pobrania są zapisane w `data/manufacturers.json`, a w aplikacji ci producenci mają oznaczenie „brak danych”. Stringjoy: brak kompletów 7- i 8-strunowych.
 
+### Niezależna weryfikacja próbki
+
+Osobny agent, uruchomiony bez kontekstu tej pracy, wylosował 28 rekordów (ziarno `1797115523`): 9 strun i 9 kompletów D'Addario oraz 5 strun i 5 kompletów Stringjoy, razem 86 strun w kompletach. Sam pobrał przypięte kopie źródeł (sumy SHA-256 zgodne z `docs/import-report.json`) i porównał je z rekordami. Pełny raport jest w `docs/weryfikacja-danych.md`.
+
+- Próbka: **28 z 28 rekordów zgodnych** ze źródłem, 0 niezgodnych. Naciągi oficjalne D'Addario zgadzają się co do wartości. Naciągi przeliczone wzorem są o około 0,08% niższe, co pasuje do tego, że D'Addario przyjmuje g ≈ 386,09 zamiast 386,4.
+- Przegląd wszystkich 357 rekordów: 355 zgodnych. Struny **NW059** i **NW065** miały przy masie wskazany zły rekord źródłowy. Źródło podaje dla nich dwie różne masy, a do strun dopisano numer rekordu z drugą masą. **Poprawione**: importer wpisuje teraz rekord, z którego naprawdę pochodzi masa (X1AGFNP059, X1AGFNP065), a test to sprawdza.
+- Strony producentów były zablokowane także dla weryfikatora. Zgodność dotyczy więc kopii w serwisie GitHub, a nie oryginałów.
+- Inne uwagi weryfikatora:
+  - 47 strun w 13 kompletach D'Addario ma w źródle kod „MISC” zamiast numeru katalogowego. Masy i grubości tych strun są poprawne.
+  - Kody strun Stringjoy (np. PL070) nadała aplikacja, a nie producent.
+  - Obie kopie danych Stringjoy pochodzą z tego samego kalkulatora, więc nie są od siebie niezależne.
+
 ## Dodawanie kompletu lub producenta
 
 Pliki danych są wczytywane automatycznie z `data/strings/*.json` i `data/sets/*.json`. Schematy: `data/schema/*.schema.json`.

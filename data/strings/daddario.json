@@ -494,9 +494,9 @@
     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
     "snapshot": "2026-08-08",
     "accessed": "2026-12-12",
-    "record": "U1AGFNP059"
+    "record": "X1AGFNP059"
    },
-   "note": "W danych źródłowych ta struna ma też inną masę (0.0005512932483); przyjęto wartość używaną w kompletach D'Addario."
+   "note": "W danych źródłowych ta struna ma też inną masę (0.0005512932483); przyjęto wartość używaną w kompletach D'Addario. Rekord z drugą wartością: U1AGFNP059."
   },
   {
    "id": "daddario-NW060",
@@ -563,9 +563,9 @@
     "via": "https://github.com/rmolloy/toolsandcalcs/blob/928beef133e88b46d357a4ce47d1eee68f582755/tools/guitar_setup_calculator/tension_catalog.json",
     "snapshot": "2026-08-08",
     "accessed": "2026-12-12",
-    "record": "U1AGFNP065"
+    "record": "X1AGFNP065"
    },
-   "note": "W danych źródłowych ta struna ma też inną masę (0.0007393972262); przyjęto wartość używaną w kompletach D'Addario."
+   "note": "W danych źródłowych ta struna ma też inną masę (0.0007393972262); przyjęto wartość używaną w kompletach D'Addario. Rekord z drugą wartością: U1AGFNP065."
   },
   {
    "id": "daddario-NW066",
