@@ -103,10 +103,11 @@ export function TensionChart({ series, title }: { series: ChartSeries[]; title: 
                   return (
                     <g
                       class={`bar ${on ? 'on' : ''}`}
-                      tabIndex={0}
+                      tabindex={0}
                       role="img"
                       aria-label={label}
                       onMouseEnter={() => setHover({ s: si, i })}
+                      onClick={() => setHover({ s: si, i })}
                       onMouseLeave={() => setHover(null)}
                       onFocus={() => setHover({ s: si, i })}
                       onBlur={() => setHover(null)}
