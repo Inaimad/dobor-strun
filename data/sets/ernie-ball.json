@@ -1,0 +1,3317 @@
+{
+ "$schema": "../schema/sets.schema.json",
+ "manufacturer": "Ernie Ball",
+ "generatedBy": "scripts/import-ernieball.mjs",
+ "notes": "Skład kompletów przepisany z nadruków na opakowaniach w katalogu Ernie Ball 2021 (scripts/sources/ernieball-catalog-2021.json). Masy z String Tension Guide; struny gładkie linii Cobalt i Classic Rock'n'Roll oraz owijane RPS nie mają osobnych mas w przewodniku i są szacowane.",
+ "sets": [
+  {
+   "id": "ernie-ball-p02225-extra-slinky",
+   "sku": "P02225",
+   "name": "Extra Slinky",
+   "strings": 6,
+   "woundMaterial": "Slinky Nickel Wound",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB-2021-Catalog-10.27.21.pdf",
+    "snapshot": "2021-10-27",
+    "accessed": "2026-12-13",
+    "record": "P02225, nadruk na opakowaniu: 8 11 14 22 30 38 (s. 9 katalogu, strona PDF 5)"
+   },
+   "gauges": [
+    {
+     "gauge": 0.008,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01008",
+     "unitWeight": 0.000014,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.011,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01011",
+     "unitWeight": 0.000029,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.014,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01014",
+     "unitWeight": 0.000042,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.022,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01122",
+     "unitWeight": 0.000096,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.03,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01130",
+     "unitWeight": 0.000171,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.038,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01138",
+     "unitWeight": 0.000271,
+     "data": "manufacturer"
+    }
+   ]
+  },
+  {
+   "id": "ernie-ball-p02228-mighty-slinky",
+   "sku": "P02228",
+   "name": "Mighty Slinky",
+   "strings": 6,
+   "woundMaterial": "Slinky Nickel Wound",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB-2021-Catalog-10.27.21.pdf",
+    "snapshot": "2021-10-27",
+    "accessed": "2026-12-13",
+    "record": "P02228, nadruk na opakowaniu: 8.5 11 15 22w 30 40 (s. 9 katalogu, strona PDF 5)"
+   },
+   "gauges": [
+    {
+     "gauge": 0.0085,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P010085",
+     "unitWeight": 0.000016,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.011,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01011",
+     "unitWeight": 0.000029,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.015,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01015",
+     "unitWeight": 0.00005,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.022,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01122",
+     "unitWeight": 0.000096,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.03,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01130",
+     "unitWeight": 0.000171,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.04,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01140",
+     "unitWeight": 0.000297,
+     "data": "manufacturer"
+    }
+   ]
+  },
+  {
+   "id": "ernie-ball-p02223-super-slinky",
+   "sku": "P02223",
+   "name": "Super Slinky",
+   "strings": 6,
+   "woundMaterial": "Slinky Nickel Wound",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB-2021-Catalog-10.27.21.pdf",
+    "snapshot": "2021-10-27",
+    "accessed": "2026-12-13",
+    "record": "P02223, nadruk na opakowaniu: 9 11 16 24 32 42 (s. 9 katalogu, strona PDF 5)"
+   },
+   "gauges": [
+    {
+     "gauge": 0.009,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01009",
+     "unitWeight": 0.000018,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.011,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01011",
+     "unitWeight": 0.000029,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.016,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01016",
+     "unitWeight": 0.000057,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.024,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01124",
+     "unitWeight": 0.000108,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.032,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01132",
+     "unitWeight": 0.000193,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.042,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01142",
+     "unitWeight": 0.000328,
+     "data": "manufacturer"
+    }
+   ]
+  },
+  {
+   "id": "ernie-ball-p02222-hybrid-slinky",
+   "sku": "P02222",
+   "name": "Hybrid Slinky",
+   "strings": 6,
+   "woundMaterial": "Slinky Nickel Wound",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB-2021-Catalog-10.27.21.pdf",
+    "snapshot": "2021-10-27",
+    "accessed": "2026-12-13",
+    "record": "P02222, nadruk na opakowaniu: 9 11 16 26 36 46 (s. 9 katalogu, strona PDF 5)"
+   },
+   "gauges": [
+    {
+     "gauge": 0.009,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01009",
+     "unitWeight": 0.000018,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.011,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01011",
+     "unitWeight": 0.000029,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.016,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01016",
+     "unitWeight": 0.000057,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.026,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01126",
+     "unitWeight": 0.00013,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.036,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01136",
+     "unitWeight": 0.000243,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.046,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01146",
+     "unitWeight": 0.00039,
+     "data": "manufacturer"
+    }
+   ]
+  },
+  {
+   "id": "ernie-ball-p02212-primo-slinky",
+   "sku": "P02212",
+   "name": "Primo Slinky",
+   "strings": 6,
+   "woundMaterial": "Slinky Nickel Wound",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB-2021-Catalog-10.27.21.pdf",
+    "snapshot": "2021-10-27",
+    "accessed": "2026-12-13",
+    "record": "P02212, nadruk na opakowaniu: 9.5 12 16 24 34 44 (s. 9 katalogu, strona PDF 5)"
+   },
+   "gauges": [
+    {
+     "gauge": 0.0095,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P010095",
+     "unitWeight": 0.000021,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.012,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01012",
+     "unitWeight": 0.000032,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.016,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01016",
+     "unitWeight": 0.000057,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.024,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01124",
+     "unitWeight": 0.000108,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.034,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01134",
+     "unitWeight": 0.000218,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.044,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01144",
+     "unitWeight": 0.000358,
+     "data": "manufacturer"
+    }
+   ]
+  },
+  {
+   "id": "ernie-ball-p02224-turbo-slinky",
+   "sku": "P02224",
+   "name": "Turbo Slinky",
+   "strings": 6,
+   "woundMaterial": "Slinky Nickel Wound",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB-2021-Catalog-10.27.21.pdf",
+    "snapshot": "2021-10-27",
+    "accessed": "2026-12-13",
+    "record": "P02224, nadruk na opakowaniu: 9.5 12 16 26 36 46 (s. 9 katalogu, strona PDF 5)"
+   },
+   "gauges": [
+    {
+     "gauge": 0.0095,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P010095",
+     "unitWeight": 0.000021,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.012,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01012",
+     "unitWeight": 0.000032,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.016,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01016",
+     "unitWeight": 0.000057,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.026,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01126",
+     "unitWeight": 0.00013,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.036,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01136",
+     "unitWeight": 0.000243,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.046,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01146",
+     "unitWeight": 0.00039,
+     "data": "manufacturer"
+    }
+   ]
+  },
+  {
+   "id": "ernie-ball-p02221-regular-slinky",
+   "sku": "P02221",
+   "name": "Regular Slinky",
+   "strings": 6,
+   "woundMaterial": "Slinky Nickel Wound",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB-2021-Catalog-10.27.21.pdf",
+    "snapshot": "2021-10-27",
+    "accessed": "2026-12-13",
+    "record": "P02221, nadruk na opakowaniu: 10 13 17 26 36 46 (s. 9 katalogu, strona PDF 5)"
+   },
+   "gauges": [
+    {
+     "gauge": 0.01,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01010",
+     "unitWeight": 0.000024,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.013,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01013",
+     "unitWeight": 0.000037,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.017,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01017",
+     "unitWeight": 0.000064,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.026,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01126",
+     "unitWeight": 0.00013,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.036,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01136",
+     "unitWeight": 0.000243,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.046,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01146",
+     "unitWeight": 0.00039,
+     "data": "manufacturer"
+    }
+   ]
+  },
+  {
+   "id": "ernie-ball-p02227-ultra-slinky",
+   "sku": "P02227",
+   "name": "Ultra Slinky",
+   "strings": 6,
+   "woundMaterial": "Slinky Nickel Wound",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB-2021-Catalog-10.27.21.pdf",
+    "snapshot": "2021-10-27",
+    "accessed": "2026-12-13",
+    "record": "P02227, nadruk na opakowaniu: 10 13 17 28 38 48 (s. 9 katalogu, strona PDF 5)"
+   },
+   "gauges": [
+    {
+     "gauge": 0.01,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01010",
+     "unitWeight": 0.000024,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.013,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01013",
+     "unitWeight": 0.000037,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.017,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01017",
+     "unitWeight": 0.000064,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.028,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01128",
+     "unitWeight": 0.000147,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.038,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01138",
+     "unitWeight": 0.000271,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.048,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01148",
+     "unitWeight": 0.000422,
+     "data": "manufacturer"
+    }
+   ]
+  },
+  {
+   "id": "ernie-ball-p02213-mega-slinky",
+   "sku": "P02213",
+   "name": "Mega Slinky",
+   "strings": 6,
+   "woundMaterial": "Slinky Nickel Wound",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB-2021-Catalog-10.27.21.pdf",
+    "snapshot": "2021-10-27",
+    "accessed": "2026-12-13",
+    "record": "P02213, nadruk na opakowaniu: 10.5 13.5 17.5 28 38 48 (s. 9 katalogu, strona PDF 5)"
+   },
+   "gauges": [
+    {
+     "gauge": 0.0105,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P010105",
+     "unitWeight": 0.000026,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.0135,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P010135",
+     "unitWeight": 0.000039,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.0175,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P010175",
+     "unitWeight": 0.000067,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.028,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01128",
+     "unitWeight": 0.000147,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.038,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01138",
+     "unitWeight": 0.000271,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.048,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01148",
+     "unitWeight": 0.000422,
+     "data": "manufacturer"
+    }
+   ]
+  },
+  {
+   "id": "ernie-ball-p02220-power-slinky",
+   "sku": "P02220",
+   "name": "Power Slinky",
+   "strings": 6,
+   "woundMaterial": "Slinky Nickel Wound",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB-2021-Catalog-10.27.21.pdf",
+    "snapshot": "2021-10-27",
+    "accessed": "2026-12-13",
+    "record": "P02220, nadruk na opakowaniu: 11 14 18p 28 38 48 (s. 9 katalogu, strona PDF 5)"
+   },
+   "gauges": [
+    {
+     "gauge": 0.011,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01011",
+     "unitWeight": 0.000029,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.014,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01014",
+     "unitWeight": 0.000042,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.018,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01018",
+     "unitWeight": 0.000071,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.028,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01128",
+     "unitWeight": 0.000147,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.038,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01138",
+     "unitWeight": 0.000271,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.048,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01148",
+     "unitWeight": 0.000422,
+     "data": "manufacturer"
+    }
+   ]
+  },
+  {
+   "id": "ernie-ball-p02215-skinny-top-heavy-bottom-slinky",
+   "sku": "P02215",
+   "name": "Skinny Top Heavy Bottom Slinky",
+   "strings": 6,
+   "woundMaterial": "Slinky Nickel Wound",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB-2021-Catalog-10.27.21.pdf",
+    "snapshot": "2021-10-27",
+    "accessed": "2026-12-13",
+    "record": "P02215, nadruk na opakowaniu: 10 13 17 30 42 52 (s. 9 katalogu, strona PDF 5)"
+   },
+   "gauges": [
+    {
+     "gauge": 0.01,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01010",
+     "unitWeight": 0.000024,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.013,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01013",
+     "unitWeight": 0.000037,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.017,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01017",
+     "unitWeight": 0.000064,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.03,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01130",
+     "unitWeight": 0.000171,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.042,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01142",
+     "unitWeight": 0.000328,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.052,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01152",
+     "unitWeight": 0.0005,
+     "data": "manufacturer"
+    }
+   ]
+  },
+  {
+   "id": "ernie-ball-p02211-mondo-slinky",
+   "sku": "P02211",
+   "name": "Mondo Slinky",
+   "strings": 6,
+   "woundMaterial": "Slinky Nickel Wound",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB-2021-Catalog-10.27.21.pdf",
+    "snapshot": "2021-10-27",
+    "accessed": "2026-12-13",
+    "record": "P02211, nadruk na opakowaniu: 10.5 13.5 17.5 30 42 52 (s. 9 katalogu, strona PDF 5)"
+   },
+   "gauges": [
+    {
+     "gauge": 0.0105,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P010105",
+     "unitWeight": 0.000026,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.0135,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P010135",
+     "unitWeight": 0.000039,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.0175,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P010175",
+     "unitWeight": 0.000067,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.03,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01130",
+     "unitWeight": 0.000171,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.042,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01142",
+     "unitWeight": 0.000328,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.052,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01152",
+     "unitWeight": 0.0005,
+     "data": "manufacturer"
+    }
+   ]
+  },
+  {
+   "id": "ernie-ball-p02226-burly-slinky",
+   "sku": "P02226",
+   "name": "Burly Slinky",
+   "strings": 6,
+   "woundMaterial": "Slinky Nickel Wound",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB-2021-Catalog-10.27.21.pdf",
+    "snapshot": "2021-10-27",
+    "accessed": "2026-12-13",
+    "record": "P02226, nadruk na opakowaniu: 11 14 18p 30 42 52 (s. 10 katalogu, strona PDF 6)"
+   },
+   "gauges": [
+    {
+     "gauge": 0.011,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01011",
+     "unitWeight": 0.000029,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.014,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01014",
+     "unitWeight": 0.000042,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.018,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01018",
+     "unitWeight": 0.000071,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.03,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01130",
+     "unitWeight": 0.000171,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.042,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01142",
+     "unitWeight": 0.000328,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.052,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01152",
+     "unitWeight": 0.0005,
+     "data": "manufacturer"
+    }
+   ]
+  },
+  {
+   "id": "ernie-ball-p02216-skinny-top-beefy-bottom-slinky",
+   "sku": "P02216",
+   "name": "Skinny Top Beefy Bottom Slinky",
+   "strings": 6,
+   "woundMaterial": "Slinky Nickel Wound",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB-2021-Catalog-10.27.21.pdf",
+    "snapshot": "2021-10-27",
+    "accessed": "2026-12-13",
+    "record": "P02216, nadruk na opakowaniu: 10 13 17 32 44 54 (s. 10 katalogu, strona PDF 6)"
+   },
+   "gauges": [
+    {
+     "gauge": 0.01,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01010",
+     "unitWeight": 0.000024,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.013,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01013",
+     "unitWeight": 0.000037,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.017,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01017",
+     "unitWeight": 0.000064,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.032,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01132",
+     "unitWeight": 0.000193,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.044,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01144",
+     "unitWeight": 0.000358,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.054,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01154",
+     "unitWeight": 0.000536,
+     "data": "manufacturer"
+    }
+   ]
+  },
+  {
+   "id": "ernie-ball-p02627-beefy-slinky",
+   "sku": "P02627",
+   "name": "Beefy Slinky",
+   "strings": 6,
+   "woundMaterial": "Slinky Nickel Wound",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB-2021-Catalog-10.27.21.pdf",
+    "snapshot": "2021-10-27",
+    "accessed": "2026-12-13",
+    "record": "P02627, nadruk na opakowaniu: 11 15 22p 30 42 54 (s. 10 katalogu, strona PDF 6)"
+   },
+   "gauges": [
+    {
+     "gauge": 0.011,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01011",
+     "unitWeight": 0.000029,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.015,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01015",
+     "unitWeight": 0.00005,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.022,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01022",
+     "unitWeight": 0.000107,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.03,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01130",
+     "unitWeight": 0.000171,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.042,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01142",
+     "unitWeight": 0.000328,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.054,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01154",
+     "unitWeight": 0.000536,
+     "data": "manufacturer"
+    }
+   ]
+  },
+  {
+   "id": "ernie-ball-p02626-not-even-slinky",
+   "sku": "P02626",
+   "name": "Not Even Slinky",
+   "strings": 6,
+   "woundMaterial": "Slinky Nickel Wound",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB-2021-Catalog-10.27.21.pdf",
+    "snapshot": "2021-10-27",
+    "accessed": "2026-12-13",
+    "record": "P02626, nadruk na opakowaniu: 12 16 24p 32 44 56 (s. 10 katalogu, strona PDF 6)"
+   },
+   "gauges": [
+    {
+     "gauge": 0.012,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01012",
+     "unitWeight": 0.000032,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.016,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01016",
+     "unitWeight": 0.000057,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.024,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01024",
+     "unitWeight": 0.000127,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.032,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01132",
+     "unitWeight": 0.000193,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.044,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01144",
+     "unitWeight": 0.000358,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.056,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01156",
+     "unitWeight": 0.000579,
+     "data": "manufacturer"
+    }
+   ]
+  },
+  {
+   "id": "ernie-ball-p02214-mammoth-slinky",
+   "sku": "P02214",
+   "name": "Mammoth Slinky",
+   "strings": 6,
+   "woundMaterial": "Slinky Nickel Wound",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB-2021-Catalog-10.27.21.pdf",
+    "snapshot": "2021-10-27",
+    "accessed": "2026-12-13",
+    "record": "P02214, nadruk na opakowaniu: 12 16 24w 34 48 62 (s. 10 katalogu, strona PDF 6)"
+   },
+   "gauges": [
+    {
+     "gauge": 0.012,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01012",
+     "unitWeight": 0.000032,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.016,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01016",
+     "unitWeight": 0.000057,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.024,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01124",
+     "unitWeight": 0.000108,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.034,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01134",
+     "unitWeight": 0.000218,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.048,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01148",
+     "unitWeight": 0.000422,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.062,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01162",
+     "unitWeight": 0.000713,
+     "data": "manufacturer"
+    }
+   ]
+  },
+  {
+   "id": "ernie-ball-p02839-6-string-baritone-slinky",
+   "sku": "P02839",
+   "name": "6-String Baritone Slinky",
+   "strings": 6,
+   "woundMaterial": "Slinky Nickel Wound",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB-2021-Catalog-10.27.21.pdf",
+    "snapshot": "2021-10-27",
+    "accessed": "2026-12-13",
+    "record": "P02839, nadruk na opakowaniu: 13 18 30 44 56 72 (s. 10 katalogu, strona PDF 6)"
+   },
+   "gauges": [
+    {
+     "gauge": 0.013,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01013",
+     "unitWeight": 0.000037,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.018,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01018",
+     "unitWeight": 0.000071,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.03,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01130",
+     "unitWeight": 0.000171,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.044,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01144",
+     "unitWeight": 0.000358,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.056,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01156",
+     "unitWeight": 0.000579,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.072,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01172",
+     "unitWeight": 0.000933,
+     "data": "manufacturer"
+    }
+   ]
+  },
+  {
+   "id": "ernie-ball-p02621-7-string-regular-slinky",
+   "sku": "P02621",
+   "name": "7-String Regular Slinky",
+   "strings": 7,
+   "woundMaterial": "Slinky Nickel Wound",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB-2021-Catalog-10.27.21.pdf",
+    "snapshot": "2021-10-27",
+    "accessed": "2026-12-13",
+    "record": "P02621, nadruk na opakowaniu: 10 13 17 26 36 46 56 (s. 10 katalogu, strona PDF 6)"
+   },
+   "gauges": [
+    {
+     "gauge": 0.01,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01010",
+     "unitWeight": 0.000024,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.013,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01013",
+     "unitWeight": 0.000037,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.017,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01017",
+     "unitWeight": 0.000064,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.026,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01126",
+     "unitWeight": 0.00013,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.036,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01136",
+     "unitWeight": 0.000243,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.046,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01146",
+     "unitWeight": 0.00039,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.056,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01156",
+     "unitWeight": 0.000579,
+     "data": "manufacturer"
+    }
+   ]
+  },
+  {
+   "id": "ernie-ball-p02623-7-string-super-slinky",
+   "sku": "P02623",
+   "name": "7-String Super Slinky",
+   "strings": 7,
+   "woundMaterial": "Slinky Nickel Wound",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB-2021-Catalog-10.27.21.pdf",
+    "snapshot": "2021-10-27",
+    "accessed": "2026-12-13",
+    "record": "P02623, nadruk na opakowaniu: 9 11 16 24 32 42 52 (s. 10 katalogu, strona PDF 6)"
+   },
+   "gauges": [
+    {
+     "gauge": 0.009,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01009",
+     "unitWeight": 0.000018,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.011,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01011",
+     "unitWeight": 0.000029,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.016,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01016",
+     "unitWeight": 0.000057,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.024,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01124",
+     "unitWeight": 0.000108,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.032,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01132",
+     "unitWeight": 0.000193,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.042,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01142",
+     "unitWeight": 0.000328,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.052,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01152",
+     "unitWeight": 0.0005,
+     "data": "manufacturer"
+    }
+   ]
+  },
+  {
+   "id": "ernie-ball-p02620-7-string-power-slinky",
+   "sku": "P02620",
+   "name": "7-String Power Slinky",
+   "strings": 7,
+   "woundMaterial": "Slinky Nickel Wound",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB-2021-Catalog-10.27.21.pdf",
+    "snapshot": "2021-10-27",
+    "accessed": "2026-12-13",
+    "record": "P02620, nadruk na opakowaniu: 11 14 18p 28 38 48 58 (s. 10 katalogu, strona PDF 6)"
+   },
+   "gauges": [
+    {
+     "gauge": 0.011,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01011",
+     "unitWeight": 0.000029,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.014,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01014",
+     "unitWeight": 0.000042,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.018,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01018",
+     "unitWeight": 0.000071,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.028,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01128",
+     "unitWeight": 0.000147,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.038,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01138",
+     "unitWeight": 0.000271,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.048,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01148",
+     "unitWeight": 0.000422,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.058,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01158",
+     "unitWeight": 0.000621,
+     "data": "manufacturer"
+    }
+   ]
+  },
+  {
+   "id": "ernie-ball-p02629-8-string-regular-slinky",
+   "sku": "P02629",
+   "name": "8-String Regular Slinky",
+   "strings": 8,
+   "woundMaterial": "Slinky Nickel Wound",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB-2021-Catalog-10.27.21.pdf",
+    "snapshot": "2021-10-27",
+    "accessed": "2026-12-13",
+    "record": "P02629, nadruk na opakowaniu: 10 13 16.5 24w 32 44 58 74 (s. 10 katalogu, strona PDF 6)"
+   },
+   "gauges": [
+    {
+     "gauge": 0.01,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01010",
+     "unitWeight": 0.000024,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.013,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01013",
+     "unitWeight": 0.000037,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.0165,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P010165",
+     "unitWeight": 0.00006,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.024,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01124",
+     "unitWeight": 0.000108,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.032,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01132",
+     "unitWeight": 0.000193,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.044,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01144",
+     "unitWeight": 0.000358,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.058,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01158",
+     "unitWeight": 0.000621,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.074,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01174",
+     "unitWeight": 0.001005,
+     "data": "manufacturer"
+    }
+   ]
+  },
+  {
+   "id": "ernie-ball-p02624-8-string-skinny-top-heavy-bottom-slinky",
+   "sku": "P02624",
+   "name": "8-String Skinny Top Heavy Bottom Slinky",
+   "strings": 8,
+   "woundMaterial": "Slinky Nickel Wound",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB-2021-Catalog-10.27.21.pdf",
+    "snapshot": "2021-10-27",
+    "accessed": "2026-12-13",
+    "record": "P02624, nadruk na opakowaniu: 9 11 16 24 34 46 64 80 (s. 10 katalogu, strona PDF 6)"
+   },
+   "gauges": [
+    {
+     "gauge": 0.009,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01009",
+     "unitWeight": 0.000018,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.011,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01011",
+     "unitWeight": 0.000029,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.016,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01016",
+     "unitWeight": 0.000057,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.024,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01124",
+     "unitWeight": 0.000108,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.034,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01134",
+     "unitWeight": 0.000218,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.046,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01146",
+     "unitWeight": 0.00039,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.064,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01164",
+     "unitWeight": 0.000753,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.08,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P11080",
+     "unitWeight": 0.001167,
+     "data": "manufacturer"
+    }
+   ]
+  },
+  {
+   "id": "ernie-ball-p02625-8-string-slinky",
+   "sku": "P02625",
+   "name": "8-String Slinky",
+   "strings": 8,
+   "woundMaterial": "Slinky Nickel Wound",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB-2021-Catalog-10.27.21.pdf",
+    "snapshot": "2021-10-27",
+    "accessed": "2026-12-13",
+    "record": "P02625, nadruk na opakowaniu: 10 13 17 30 42 54 64 74 (s. 10 katalogu, strona PDF 6)"
+   },
+   "gauges": [
+    {
+     "gauge": 0.01,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01010",
+     "unitWeight": 0.000024,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.013,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01013",
+     "unitWeight": 0.000037,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.017,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01017",
+     "unitWeight": 0.000064,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.03,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01130",
+     "unitWeight": 0.000171,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.042,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01142",
+     "unitWeight": 0.000328,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.054,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01154",
+     "unitWeight": 0.000536,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.064,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01164",
+     "unitWeight": 0.000753,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.074,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01174",
+     "unitWeight": 0.001005,
+     "data": "manufacturer"
+    }
+   ]
+  },
+  {
+   "id": "ernie-ball-p02721-cobalt-slinky-10-46",
+   "sku": "P02721",
+   "name": "Cobalt Slinky 10-46",
+   "strings": 6,
+   "woundMaterial": "Slinky Cobalt",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB-2021-Catalog-10.27.21.pdf",
+    "snapshot": "2021-10-27",
+    "accessed": "2026-12-13",
+    "record": "P02721, nadruk na opakowaniu: 10 13 17 26 36 46 (s. 14 katalogu, strona PDF 8)"
+   },
+   "gauges": [
+    {
+     "gauge": 0.01,
+     "construction": "plain",
+     "family": "plain-unlisted"
+    },
+    {
+     "gauge": 0.013,
+     "construction": "plain",
+     "family": "plain-unlisted"
+    },
+    {
+     "gauge": 0.017,
+     "construction": "plain",
+     "family": "plain-unlisted"
+    },
+    {
+     "gauge": 0.026,
+     "construction": "wound",
+     "family": "cobalt",
+     "item": "P10426",
+     "unitWeight": 0.000123,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.036,
+     "construction": "wound",
+     "family": "cobalt",
+     "item": "P10436",
+     "unitWeight": 0.000246,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.046,
+     "construction": "wound",
+     "family": "cobalt",
+     "item": "P10446",
+     "unitWeight": 0.000382,
+     "data": "manufacturer"
+    }
+   ]
+  },
+  {
+   "id": "ernie-ball-p02723-cobalt-slinky-9-42",
+   "sku": "P02723",
+   "name": "Cobalt Slinky 9-42",
+   "strings": 6,
+   "woundMaterial": "Slinky Cobalt",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB-2021-Catalog-10.27.21.pdf",
+    "snapshot": "2021-10-27",
+    "accessed": "2026-12-13",
+    "record": "P02723, nadruk na opakowaniu: 9 11 16 24 32 42 (s. 14 katalogu, strona PDF 8)"
+   },
+   "gauges": [
+    {
+     "gauge": 0.009,
+     "construction": "plain",
+     "family": "plain-unlisted"
+    },
+    {
+     "gauge": 0.011,
+     "construction": "plain",
+     "family": "plain-unlisted"
+    },
+    {
+     "gauge": 0.016,
+     "construction": "plain",
+     "family": "plain-unlisted"
+    },
+    {
+     "gauge": 0.024,
+     "construction": "wound",
+     "family": "cobalt",
+     "item": "P10424",
+     "unitWeight": 0.00011,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.032,
+     "construction": "wound",
+     "family": "cobalt",
+     "item": "P10432",
+     "unitWeight": 0.00018,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.042,
+     "construction": "wound",
+     "family": "cobalt",
+     "item": "P10442",
+     "unitWeight": 0.000329,
+     "data": "manufacturer"
+    }
+   ]
+  },
+  {
+   "id": "ernie-ball-p02722-cobalt-slinky-9-46",
+   "sku": "P02722",
+   "name": "Cobalt Slinky 9-46",
+   "strings": 6,
+   "woundMaterial": "Slinky Cobalt",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB-2021-Catalog-10.27.21.pdf",
+    "snapshot": "2021-10-27",
+    "accessed": "2026-12-13",
+    "record": "P02722, nadruk na opakowaniu: 9 11 16 26 36 46 (s. 14 katalogu, strona PDF 8)"
+   },
+   "gauges": [
+    {
+     "gauge": 0.009,
+     "construction": "plain",
+     "family": "plain-unlisted"
+    },
+    {
+     "gauge": 0.011,
+     "construction": "plain",
+     "family": "plain-unlisted"
+    },
+    {
+     "gauge": 0.016,
+     "construction": "plain",
+     "family": "plain-unlisted"
+    },
+    {
+     "gauge": 0.026,
+     "construction": "wound",
+     "family": "cobalt",
+     "item": "P10426",
+     "unitWeight": 0.000123,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.036,
+     "construction": "wound",
+     "family": "cobalt",
+     "item": "P10436",
+     "unitWeight": 0.000246,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.046,
+     "construction": "wound",
+     "family": "cobalt",
+     "item": "P10446",
+     "unitWeight": 0.000382,
+     "data": "manufacturer"
+    }
+   ]
+  },
+  {
+   "id": "ernie-ball-p02720-cobalt-slinky-11-48",
+   "sku": "P02720",
+   "name": "Cobalt Slinky 11-48",
+   "strings": 6,
+   "woundMaterial": "Slinky Cobalt",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB-2021-Catalog-10.27.21.pdf",
+    "snapshot": "2021-10-27",
+    "accessed": "2026-12-13",
+    "record": "P02720, nadruk na opakowaniu: 11 14 18P 28 38 48 (s. 14 katalogu, strona PDF 8)"
+   },
+   "gauges": [
+    {
+     "gauge": 0.011,
+     "construction": "plain",
+     "family": "plain-unlisted"
+    },
+    {
+     "gauge": 0.014,
+     "construction": "plain",
+     "family": "plain-unlisted"
+    },
+    {
+     "gauge": 0.018,
+     "construction": "plain",
+     "family": "plain-unlisted"
+    },
+    {
+     "gauge": 0.028,
+     "construction": "wound",
+     "family": "cobalt",
+     "item": "P10428",
+     "unitWeight": 0.000145,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.038,
+     "construction": "wound",
+     "family": "cobalt",
+     "item": "P10438",
+     "unitWeight": 0.000263,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.048,
+     "construction": "wound",
+     "family": "cobalt",
+     "item": "P10448",
+     "unitWeight": 0.000425,
+     "data": "manufacturer"
+    }
+   ]
+  },
+  {
+   "id": "ernie-ball-p02715-cobalt-slinky-10-52",
+   "sku": "P02715",
+   "name": "Cobalt Slinky 10-52",
+   "strings": 6,
+   "woundMaterial": "Slinky Cobalt",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB-2021-Catalog-10.27.21.pdf",
+    "snapshot": "2021-10-27",
+    "accessed": "2026-12-13",
+    "record": "P02715, nadruk na opakowaniu: 10 13 17 30 42 52 (s. 14 katalogu, strona PDF 8)"
+   },
+   "gauges": [
+    {
+     "gauge": 0.01,
+     "construction": "plain",
+     "family": "plain-unlisted"
+    },
+    {
+     "gauge": 0.013,
+     "construction": "plain",
+     "family": "plain-unlisted"
+    },
+    {
+     "gauge": 0.017,
+     "construction": "plain",
+     "family": "plain-unlisted"
+    },
+    {
+     "gauge": 0.03,
+     "construction": "wound",
+     "family": "cobalt",
+     "item": "P10430",
+     "unitWeight": 0.000167,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.042,
+     "construction": "wound",
+     "family": "cobalt",
+     "item": "P10442",
+     "unitWeight": 0.000329,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.052,
+     "construction": "wound",
+     "family": "cobalt",
+     "item": "P10452",
+     "unitWeight": 0.000491,
+     "data": "manufacturer"
+    }
+   ]
+  },
+  {
+   "id": "ernie-ball-p02727-cobalt-slinky-11-54",
+   "sku": "P02727",
+   "name": "Cobalt Slinky 11-54",
+   "strings": 6,
+   "woundMaterial": "Slinky Cobalt",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB-2021-Catalog-10.27.21.pdf",
+    "snapshot": "2021-10-27",
+    "accessed": "2026-12-13",
+    "record": "P02727, nadruk na opakowaniu: 11 15 22P 30 42 54 (s. 14 katalogu, strona PDF 8)"
+   },
+   "gauges": [
+    {
+     "gauge": 0.011,
+     "construction": "plain",
+     "family": "plain-unlisted"
+    },
+    {
+     "gauge": 0.015,
+     "construction": "plain",
+     "family": "plain-unlisted"
+    },
+    {
+     "gauge": 0.022,
+     "construction": "plain",
+     "family": "plain-unlisted"
+    },
+    {
+     "gauge": 0.03,
+     "construction": "wound",
+     "family": "cobalt",
+     "item": "P10430",
+     "unitWeight": 0.000167,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.042,
+     "construction": "wound",
+     "family": "cobalt",
+     "item": "P10442",
+     "unitWeight": 0.000329,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.054,
+     "construction": "wound",
+     "family": "cobalt",
+     "item": "P10454",
+     "unitWeight": 0.000526,
+     "data": "manufacturer"
+    }
+   ]
+  },
+  {
+   "id": "ernie-ball-p02725-cobalt-slinky-8-38",
+   "sku": "P02725",
+   "name": "Cobalt Slinky 8-38",
+   "strings": 6,
+   "woundMaterial": "Slinky Cobalt",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB-2021-Catalog-10.27.21.pdf",
+    "snapshot": "2021-10-27",
+    "accessed": "2026-12-13",
+    "record": "P02725, nadruk na opakowaniu: 8 11 14 22 30 38 (s. 14 katalogu, strona PDF 8)"
+   },
+   "gauges": [
+    {
+     "gauge": 0.008,
+     "construction": "plain",
+     "family": "plain-unlisted"
+    },
+    {
+     "gauge": 0.011,
+     "construction": "plain",
+     "family": "plain-unlisted"
+    },
+    {
+     "gauge": 0.014,
+     "construction": "plain",
+     "family": "plain-unlisted"
+    },
+    {
+     "gauge": 0.022,
+     "construction": "wound",
+     "family": "cobalt",
+     "item": "P10422",
+     "unitWeight": 0.000092,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.03,
+     "construction": "wound",
+     "family": "cobalt",
+     "item": "P10430",
+     "unitWeight": 0.000167,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.038,
+     "construction": "wound",
+     "family": "cobalt",
+     "item": "P10438",
+     "unitWeight": 0.000263,
+     "data": "manufacturer"
+    }
+   ]
+  },
+  {
+   "id": "ernie-ball-p02726-cobalt-slinky-12-56",
+   "sku": "P02726",
+   "name": "Cobalt Slinky 12-56",
+   "strings": 6,
+   "woundMaterial": "Slinky Cobalt",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB-2021-Catalog-10.27.21.pdf",
+    "snapshot": "2021-10-27",
+    "accessed": "2026-12-13",
+    "record": "P02726, nadruk na opakowaniu: 12 16 24P 32 44 56 (s. 14 katalogu, strona PDF 8)"
+   },
+   "gauges": [
+    {
+     "gauge": 0.012,
+     "construction": "plain",
+     "family": "plain-unlisted"
+    },
+    {
+     "gauge": 0.016,
+     "construction": "plain",
+     "family": "plain-unlisted"
+    },
+    {
+     "gauge": 0.024,
+     "construction": "plain",
+     "family": "plain-unlisted"
+    },
+    {
+     "gauge": 0.032,
+     "construction": "wound",
+     "family": "cobalt",
+     "item": "P10432",
+     "unitWeight": 0.00018,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.044,
+     "construction": "wound",
+     "family": "cobalt",
+     "item": "P10444",
+     "unitWeight": 0.000355,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.056,
+     "construction": "wound",
+     "family": "cobalt",
+     "item": "P10456",
+     "unitWeight": 0.00057,
+     "data": "manufacturer"
+    }
+   ]
+  },
+  {
+   "id": "ernie-ball-p02728-7-string-cobalt-slinky-10-56",
+   "sku": "P02728",
+   "name": "7-String Cobalt Slinky 10-56",
+   "strings": 7,
+   "woundMaterial": "Slinky Cobalt",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB-2021-Catalog-10.27.21.pdf",
+    "snapshot": "2021-10-27",
+    "accessed": "2026-12-13",
+    "record": "P02728, nadruk na opakowaniu: 10 13 17 26 36 46 56 (s. 14 katalogu, strona PDF 8)"
+   },
+   "gauges": [
+    {
+     "gauge": 0.01,
+     "construction": "plain",
+     "family": "plain-unlisted"
+    },
+    {
+     "gauge": 0.013,
+     "construction": "plain",
+     "family": "plain-unlisted"
+    },
+    {
+     "gauge": 0.017,
+     "construction": "plain",
+     "family": "plain-unlisted"
+    },
+    {
+     "gauge": 0.026,
+     "construction": "wound",
+     "family": "cobalt",
+     "item": "P10426",
+     "unitWeight": 0.000123,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.036,
+     "construction": "wound",
+     "family": "cobalt",
+     "item": "P10436",
+     "unitWeight": 0.000246,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.046,
+     "construction": "wound",
+     "family": "cobalt",
+     "item": "P10446",
+     "unitWeight": 0.000382,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.056,
+     "construction": "wound",
+     "family": "cobalt",
+     "item": "P10456",
+     "unitWeight": 0.00057,
+     "data": "manufacturer"
+    }
+   ]
+  },
+  {
+   "id": "ernie-ball-p02729-7-string-cobalt-slinky-11-58",
+   "sku": "P02729",
+   "name": "7-String Cobalt Slinky 11-58",
+   "strings": 7,
+   "woundMaterial": "Slinky Cobalt",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB-2021-Catalog-10.27.21.pdf",
+    "snapshot": "2021-10-27",
+    "accessed": "2026-12-13",
+    "record": "P02729, nadruk na opakowaniu: 11 14 18p 28 38 48 58 (s. 14 katalogu, strona PDF 8)"
+   },
+   "gauges": [
+    {
+     "gauge": 0.011,
+     "construction": "plain",
+     "family": "plain-unlisted"
+    },
+    {
+     "gauge": 0.014,
+     "construction": "plain",
+     "family": "plain-unlisted"
+    },
+    {
+     "gauge": 0.018,
+     "construction": "plain",
+     "family": "plain-unlisted"
+    },
+    {
+     "gauge": 0.028,
+     "construction": "wound",
+     "family": "cobalt",
+     "item": "P10428",
+     "unitWeight": 0.000145,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.038,
+     "construction": "wound",
+     "family": "cobalt",
+     "item": "P10438",
+     "unitWeight": 0.000263,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.048,
+     "construction": "wound",
+     "family": "cobalt",
+     "item": "P10448",
+     "unitWeight": 0.000425,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.058,
+     "construction": "wound",
+     "family": "cobalt",
+     "item": "P10458",
+     "unitWeight": 0.000614,
+     "data": "manufacturer"
+    }
+   ]
+  },
+  {
+   "id": "ernie-ball-p02730-7-string-cobalt-slinky-10-62",
+   "sku": "P02730",
+   "name": "7-String Cobalt Slinky 10-62",
+   "strings": 7,
+   "woundMaterial": "Slinky Cobalt",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB-2021-Catalog-10.27.21.pdf",
+    "snapshot": "2021-10-27",
+    "accessed": "2026-12-13",
+    "record": "P02730, nadruk na opakowaniu: 10 13 17 30 42 52 62 (s. 14 katalogu, strona PDF 8)"
+   },
+   "gauges": [
+    {
+     "gauge": 0.01,
+     "construction": "plain",
+     "family": "plain-unlisted"
+    },
+    {
+     "gauge": 0.013,
+     "construction": "plain",
+     "family": "plain-unlisted"
+    },
+    {
+     "gauge": 0.017,
+     "construction": "plain",
+     "family": "plain-unlisted"
+    },
+    {
+     "gauge": 0.03,
+     "construction": "wound",
+     "family": "cobalt",
+     "item": "P10430",
+     "unitWeight": 0.000167,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.042,
+     "construction": "wound",
+     "family": "cobalt",
+     "item": "P10442",
+     "unitWeight": 0.000329,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.052,
+     "construction": "wound",
+     "family": "cobalt",
+     "item": "P10452",
+     "unitWeight": 0.000491,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.062,
+     "construction": "wound",
+     "family": "cobalt",
+     "item": "P10462",
+     "unitWeight": 0.000702,
+     "data": "manufacturer"
+    }
+   ]
+  },
+  {
+   "id": "ernie-ball-p02240-rps-10-regular-slinky",
+   "sku": "P02240",
+   "name": "RPS 10 Regular Slinky",
+   "strings": 6,
+   "woundMaterial": "Slinky RPS Nickel Wound",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB-2021-Catalog-10.27.21.pdf",
+    "snapshot": "2021-10-27",
+    "accessed": "2026-12-13",
+    "record": "P02240, nadruk na opakowaniu: 10 13 17 26 36 46 (s. 15 katalogu, strona PDF 8)"
+   },
+   "gauges": [
+    {
+     "gauge": 0.01,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01010",
+     "unitWeight": 0.000024,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.013,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01013",
+     "unitWeight": 0.000037,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.017,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01017",
+     "unitWeight": 0.000064,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.026,
+     "construction": "wound",
+     "family": "rps-wound"
+    },
+    {
+     "gauge": 0.036,
+     "construction": "wound",
+     "family": "rps-wound"
+    },
+    {
+     "gauge": 0.046,
+     "construction": "wound",
+     "family": "rps-wound"
+    }
+   ]
+  },
+  {
+   "id": "ernie-ball-p02239-rps-9-super-slinky",
+   "sku": "P02239",
+   "name": "RPS 9 Super Slinky",
+   "strings": 6,
+   "woundMaterial": "Slinky RPS Nickel Wound",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB-2021-Catalog-10.27.21.pdf",
+    "snapshot": "2021-10-27",
+    "accessed": "2026-12-13",
+    "record": "P02239, nadruk na opakowaniu: 9 11 16 24 32 42 (s. 15 katalogu, strona PDF 8)"
+   },
+   "gauges": [
+    {
+     "gauge": 0.009,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01009",
+     "unitWeight": 0.000018,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.011,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01011",
+     "unitWeight": 0.000029,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.016,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01016",
+     "unitWeight": 0.000057,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.024,
+     "construction": "wound",
+     "family": "rps-wound"
+    },
+    {
+     "gauge": 0.032,
+     "construction": "wound",
+     "family": "rps-wound"
+    },
+    {
+     "gauge": 0.042,
+     "construction": "wound",
+     "family": "rps-wound"
+    }
+   ]
+  },
+  {
+   "id": "ernie-ball-p02241-hybrid-rps-slinky",
+   "sku": "P02241",
+   "name": "Hybrid RPS Slinky",
+   "strings": 6,
+   "woundMaterial": "Slinky RPS Nickel Wound",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB-2021-Catalog-10.27.21.pdf",
+    "snapshot": "2021-10-27",
+    "accessed": "2026-12-13",
+    "record": "P02241, nadruk na opakowaniu: 9 11 16 26 36 46 (s. 15 katalogu, strona PDF 8)"
+   },
+   "gauges": [
+    {
+     "gauge": 0.009,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01009",
+     "unitWeight": 0.000018,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.011,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01011",
+     "unitWeight": 0.000029,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.016,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01016",
+     "unitWeight": 0.000057,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.026,
+     "construction": "wound",
+     "family": "rps-wound"
+    },
+    {
+     "gauge": 0.036,
+     "construction": "wound",
+     "family": "rps-wound"
+    },
+    {
+     "gauge": 0.046,
+     "construction": "wound",
+     "family": "rps-wound"
+    }
+   ]
+  },
+  {
+   "id": "ernie-ball-p02242-rps-11-power-slinky",
+   "sku": "P02242",
+   "name": "RPS 11 Power Slinky",
+   "strings": 6,
+   "woundMaterial": "Slinky RPS Nickel Wound",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB-2021-Catalog-10.27.21.pdf",
+    "snapshot": "2021-10-27",
+    "accessed": "2026-12-13",
+    "record": "P02242, nadruk na opakowaniu: 11 14 18P 28 38 48 (s. 15 katalogu, strona PDF 8)"
+   },
+   "gauges": [
+    {
+     "gauge": 0.011,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01011",
+     "unitWeight": 0.000029,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.014,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01014",
+     "unitWeight": 0.000042,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.018,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01018",
+     "unitWeight": 0.000071,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.028,
+     "construction": "wound",
+     "family": "rps-wound"
+    },
+    {
+     "gauge": 0.038,
+     "construction": "wound",
+     "family": "rps-wound"
+    },
+    {
+     "gauge": 0.048,
+     "construction": "wound",
+     "family": "rps-wound"
+    }
+   ]
+  },
+  {
+   "id": "ernie-ball-p02238-rps-8-extra-slinky",
+   "sku": "P02238",
+   "name": "RPS 8 Extra Slinky",
+   "strings": 6,
+   "woundMaterial": "Slinky RPS Nickel Wound",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB-2021-Catalog-10.27.21.pdf",
+    "snapshot": "2021-10-27",
+    "accessed": "2026-12-13",
+    "record": "P02238, nadruk na opakowaniu: 8 11 14 22 30 38 (s. 15 katalogu, strona PDF 8)"
+   },
+   "gauges": [
+    {
+     "gauge": 0.008,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01008",
+     "unitWeight": 0.000014,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.011,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01011",
+     "unitWeight": 0.000029,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.014,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01014",
+     "unitWeight": 0.000042,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.022,
+     "construction": "wound",
+     "family": "rps-wound"
+    },
+    {
+     "gauge": 0.03,
+     "construction": "wound",
+     "family": "rps-wound"
+    },
+    {
+     "gauge": 0.038,
+     "construction": "wound",
+     "family": "rps-wound"
+    }
+   ]
+  },
+  {
+   "id": "ernie-ball-p02251-classic-rocknroll-regular-slinky",
+   "sku": "P02251",
+   "name": "Classic Rock'n'Roll Regular Slinky",
+   "strings": 6,
+   "woundMaterial": "Slinky Classic Rock'n'Roll",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB-2021-Catalog-10.27.21.pdf",
+    "snapshot": "2021-10-27",
+    "accessed": "2026-12-13",
+    "record": "P02251, nadruk na opakowaniu: 10 13 17 26 36 46 (s. 16 katalogu, strona PDF 9)"
+   },
+   "gauges": [
+    {
+     "gauge": 0.01,
+     "construction": "plain",
+     "family": "plain-unlisted"
+    },
+    {
+     "gauge": 0.013,
+     "construction": "plain",
+     "family": "plain-unlisted"
+    },
+    {
+     "gauge": 0.017,
+     "construction": "plain",
+     "family": "plain-unlisted"
+    },
+    {
+     "gauge": 0.026,
+     "construction": "wound",
+     "family": "pure-nickel",
+     "item": "P01226",
+     "unitWeight": 0.00014,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.036,
+     "construction": "wound",
+     "family": "pure-nickel",
+     "item": "P01236",
+     "unitWeight": 0.000276,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.046,
+     "construction": "wound",
+     "family": "pure-nickel",
+     "item": "P01246",
+     "unitWeight": 0.000425,
+     "data": "manufacturer"
+    }
+   ]
+  },
+  {
+   "id": "ernie-ball-p02253-classic-rocknroll-super-slinky",
+   "sku": "P02253",
+   "name": "Classic Rock'n'Roll Super Slinky",
+   "strings": 6,
+   "woundMaterial": "Slinky Classic Rock'n'Roll",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB-2021-Catalog-10.27.21.pdf",
+    "snapshot": "2021-10-27",
+    "accessed": "2026-12-13",
+    "record": "P02253, nadruk na opakowaniu: 9 11 16 24 32 42 (s. 16 katalogu, strona PDF 9)"
+   },
+   "gauges": [
+    {
+     "gauge": 0.009,
+     "construction": "plain",
+     "family": "plain-unlisted"
+    },
+    {
+     "gauge": 0.011,
+     "construction": "plain",
+     "family": "plain-unlisted"
+    },
+    {
+     "gauge": 0.016,
+     "construction": "plain",
+     "family": "plain-unlisted"
+    },
+    {
+     "gauge": 0.024,
+     "construction": "wound",
+     "family": "pure-nickel",
+     "item": "P01224",
+     "unitWeight": 0.000114,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.032,
+     "construction": "wound",
+     "family": "pure-nickel",
+     "item": "P01232",
+     "unitWeight": 0.000215,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.042,
+     "construction": "wound",
+     "family": "pure-nickel",
+     "item": "P01242",
+     "unitWeight": 0.00036,
+     "data": "manufacturer"
+    }
+   ]
+  },
+  {
+   "id": "ernie-ball-p02252-classic-rocknroll-hybrid-slinky",
+   "sku": "P02252",
+   "name": "Classic Rock'n'Roll Hybrid Slinky",
+   "strings": 6,
+   "woundMaterial": "Slinky Classic Rock'n'Roll",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB-2021-Catalog-10.27.21.pdf",
+    "snapshot": "2021-10-27",
+    "accessed": "2026-12-13",
+    "record": "P02252, nadruk na opakowaniu: 9 11 16 26 36 46 (s. 16 katalogu, strona PDF 9)"
+   },
+   "gauges": [
+    {
+     "gauge": 0.009,
+     "construction": "plain",
+     "family": "plain-unlisted"
+    },
+    {
+     "gauge": 0.011,
+     "construction": "plain",
+     "family": "plain-unlisted"
+    },
+    {
+     "gauge": 0.016,
+     "construction": "plain",
+     "family": "plain-unlisted"
+    },
+    {
+     "gauge": 0.026,
+     "construction": "wound",
+     "family": "pure-nickel",
+     "item": "P01226",
+     "unitWeight": 0.00014,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.036,
+     "construction": "wound",
+     "family": "pure-nickel",
+     "item": "P01236",
+     "unitWeight": 0.000276,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.046,
+     "construction": "wound",
+     "family": "pure-nickel",
+     "item": "P01246",
+     "unitWeight": 0.000425,
+     "data": "manufacturer"
+    }
+   ]
+  },
+  {
+   "id": "ernie-ball-p02250-classic-rocknroll-power-slinky",
+   "sku": "P02250",
+   "name": "Classic Rock'n'Roll Power Slinky",
+   "strings": 6,
+   "woundMaterial": "Slinky Classic Rock'n'Roll",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB-2021-Catalog-10.27.21.pdf",
+    "snapshot": "2021-10-27",
+    "accessed": "2026-12-13",
+    "record": "P02250, nadruk na opakowaniu: 11 14 18p 28 38 48 (s. 16 katalogu, strona PDF 9)"
+   },
+   "gauges": [
+    {
+     "gauge": 0.011,
+     "construction": "plain",
+     "family": "plain-unlisted"
+    },
+    {
+     "gauge": 0.014,
+     "construction": "plain",
+     "family": "plain-unlisted"
+    },
+    {
+     "gauge": 0.018,
+     "construction": "plain",
+     "family": "plain-unlisted"
+    },
+    {
+     "gauge": 0.028,
+     "construction": "wound",
+     "family": "pure-nickel",
+     "item": "P01228",
+     "unitWeight": 0.000162,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.038,
+     "construction": "wound",
+     "family": "pure-nickel",
+     "item": "P01238",
+     "unitWeight": 0.000298,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.048,
+     "construction": "wound",
+     "family": "pure-nickel",
+     "item": "P01248",
+     "unitWeight": 0.000469,
+     "data": "manufacturer"
+    }
+   ]
+  },
+  {
+   "id": "ernie-ball-p02255-classic-rocknroll-extra-slinky",
+   "sku": "P02255",
+   "name": "Classic Rock'n'Roll Extra Slinky",
+   "strings": 6,
+   "woundMaterial": "Slinky Classic Rock'n'Roll",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB-2021-Catalog-10.27.21.pdf",
+    "snapshot": "2021-10-27",
+    "accessed": "2026-12-13",
+    "record": "P02255, nadruk na opakowaniu: 08 11 14 22 30 38 (s. 16 katalogu, strona PDF 9)"
+   },
+   "gauges": [
+    {
+     "gauge": 0.008,
+     "construction": "plain",
+     "family": "plain-unlisted"
+    },
+    {
+     "gauge": 0.011,
+     "construction": "plain",
+     "family": "plain-unlisted"
+    },
+    {
+     "gauge": 0.014,
+     "construction": "plain",
+     "family": "plain-unlisted"
+    },
+    {
+     "gauge": 0.022,
+     "construction": "wound",
+     "family": "pure-nickel",
+     "item": "P01222",
+     "unitWeight": 0.000092,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.03,
+     "construction": "wound",
+     "family": "pure-nickel",
+     "item": "P01230",
+     "unitWeight": 0.000184,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.038,
+     "construction": "wound",
+     "family": "pure-nickel",
+     "item": "P01238",
+     "unitWeight": 0.000298,
+     "data": "manufacturer"
+    }
+   ]
+  },
+  {
+   "id": "ernie-ball-p02246-stainless-steel-regular-slinky",
+   "sku": "P02246",
+   "name": "Stainless Steel Regular Slinky",
+   "strings": 6,
+   "woundMaterial": "Slinky Stainless Steel Wound",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB-2021-Catalog-10.27.21.pdf",
+    "snapshot": "2021-10-27",
+    "accessed": "2026-12-13",
+    "record": "P02246, nadruk na opakowaniu: 10 13 17 26 36 46 (s. 16 katalogu, strona PDF 9)"
+   },
+   "gauges": [
+    {
+     "gauge": 0.01,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01010",
+     "unitWeight": 0.000024,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.013,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01013",
+     "unitWeight": 0.000037,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.017,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01017",
+     "unitWeight": 0.000064,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.026,
+     "construction": "wound",
+     "family": "stainless",
+     "item": "P01926",
+     "unitWeight": 0.000132,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.036,
+     "construction": "wound",
+     "family": "stainless",
+     "item": "P01936",
+     "unitWeight": 0.000241,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.046,
+     "construction": "wound",
+     "family": "stainless",
+     "item": "P01946",
+     "unitWeight": 0.000382,
+     "data": "manufacturer"
+    }
+   ]
+  },
+  {
+   "id": "ernie-ball-p02248-stainless-steel-super-slinky",
+   "sku": "P02248",
+   "name": "Stainless Steel Super Slinky",
+   "strings": 6,
+   "woundMaterial": "Slinky Stainless Steel Wound",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB-2021-Catalog-10.27.21.pdf",
+    "snapshot": "2021-10-27",
+    "accessed": "2026-12-13",
+    "record": "P02248, nadruk na opakowaniu: 9 11 16 24 32 42 (s. 16 katalogu, strona PDF 9)"
+   },
+   "gauges": [
+    {
+     "gauge": 0.009,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01009",
+     "unitWeight": 0.000018,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.011,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01011",
+     "unitWeight": 0.000029,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.016,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01016",
+     "unitWeight": 0.000057,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.024,
+     "construction": "wound",
+     "family": "stainless",
+     "item": "P01924",
+     "unitWeight": 0.00011,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.032,
+     "construction": "wound",
+     "family": "stainless",
+     "item": "P01932",
+     "unitWeight": 0.000197,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.042,
+     "construction": "wound",
+     "family": "stainless",
+     "item": "P01942",
+     "unitWeight": 0.000316,
+     "data": "manufacturer"
+    }
+   ]
+  },
+  {
+   "id": "ernie-ball-p02247-stainless-steel-hybrid-slinky",
+   "sku": "P02247",
+   "name": "Stainless Steel Hybrid Slinky",
+   "strings": 6,
+   "woundMaterial": "Slinky Stainless Steel Wound",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB-2021-Catalog-10.27.21.pdf",
+    "snapshot": "2021-10-27",
+    "accessed": "2026-12-13",
+    "record": "P02247, nadruk na opakowaniu: 9 11 16 26 36 46 (s. 16 katalogu, strona PDF 9)"
+   },
+   "gauges": [
+    {
+     "gauge": 0.009,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01009",
+     "unitWeight": 0.000018,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.011,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01011",
+     "unitWeight": 0.000029,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.016,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01016",
+     "unitWeight": 0.000057,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.026,
+     "construction": "wound",
+     "family": "stainless",
+     "item": "P01926",
+     "unitWeight": 0.000132,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.036,
+     "construction": "wound",
+     "family": "stainless",
+     "item": "P01936",
+     "unitWeight": 0.000241,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.046,
+     "construction": "wound",
+     "family": "stainless",
+     "item": "P01946",
+     "unitWeight": 0.000382,
+     "data": "manufacturer"
+    }
+   ]
+  },
+  {
+   "id": "ernie-ball-p02245-stainless-steel-power-slinky",
+   "sku": "P02245",
+   "name": "Stainless Steel Power Slinky",
+   "strings": 6,
+   "woundMaterial": "Slinky Stainless Steel Wound",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB-2021-Catalog-10.27.21.pdf",
+    "snapshot": "2021-10-27",
+    "accessed": "2026-12-13",
+    "record": "P02245, nadruk na opakowaniu: 11 14 18P 28 38 48 (s. 16 katalogu, strona PDF 9)"
+   },
+   "gauges": [
+    {
+     "gauge": 0.011,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01011",
+     "unitWeight": 0.000029,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.014,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01014",
+     "unitWeight": 0.000042,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.018,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01018",
+     "unitWeight": 0.000071,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.028,
+     "construction": "wound",
+     "family": "stainless",
+     "item": "P01928",
+     "unitWeight": 0.000145,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.038,
+     "construction": "wound",
+     "family": "stainless",
+     "item": "P01938",
+     "unitWeight": 0.000263,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.048,
+     "construction": "wound",
+     "family": "stainless",
+     "item": "P01948",
+     "unitWeight": 0.000421,
+     "data": "manufacturer"
+    }
+   ]
+  },
+  {
+   "id": "ernie-ball-p02249-stainless-steel-extra-slinky",
+   "sku": "P02249",
+   "name": "Stainless Steel Extra Slinky",
+   "strings": 6,
+   "woundMaterial": "Slinky Stainless Steel Wound",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB-2021-Catalog-10.27.21.pdf",
+    "snapshot": "2021-10-27",
+    "accessed": "2026-12-13",
+    "record": "P02249, nadruk na opakowaniu: 8 11 14 22 30 38 (s. 16 katalogu, strona PDF 9)"
+   },
+   "gauges": [
+    {
+     "gauge": 0.008,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01008",
+     "unitWeight": 0.000014,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.011,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01011",
+     "unitWeight": 0.000029,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.014,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01014",
+     "unitWeight": 0.000042,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.022,
+     "construction": "wound",
+     "family": "stainless",
+     "item": "P01922",
+     "unitWeight": 0.000088,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.03,
+     "construction": "wound",
+     "family": "stainless",
+     "item": "P01930",
+     "unitWeight": 0.000171,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.038,
+     "construction": "wound",
+     "family": "stainless",
+     "item": "P01938",
+     "unitWeight": 0.000263,
+     "data": "manufacturer"
+    }
+   ]
+  },
+  {
+   "id": "ernie-ball-p02210-nickel-wound-extra-light",
+   "sku": "P02210",
+   "name": "Nickel Wound Extra Light",
+   "strings": 6,
+   "woundMaterial": "Nickel Wound Custom Gauge (owijana struna G)",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB-2021-Catalog-10.27.21.pdf",
+    "snapshot": "2021-10-27",
+    "accessed": "2026-12-13",
+    "record": "P02210, nadruk na opakowaniu: 10 14 20 28 40 50 (s. 18 katalogu, strona PDF 10)"
+   },
+   "gauges": [
+    {
+     "gauge": 0.01,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01010",
+     "unitWeight": 0.000024,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.014,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01014",
+     "unitWeight": 0.000042,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.02,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01120",
+     "unitWeight": 0.000077,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.028,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01128",
+     "unitWeight": 0.000147,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.04,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01140",
+     "unitWeight": 0.000297,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.05,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01150",
+     "unitWeight": 0.00046,
+     "data": "manufacturer"
+    }
+   ]
+  },
+  {
+   "id": "ernie-ball-p02208-nickel-wound-light",
+   "sku": "P02208",
+   "name": "Nickel Wound Light",
+   "strings": 6,
+   "woundMaterial": "Nickel Wound Custom Gauge (owijana struna G)",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB-2021-Catalog-10.27.21.pdf",
+    "snapshot": "2021-10-27",
+    "accessed": "2026-12-13",
+    "record": "P02208, nadruk na opakowaniu: 11 15 22 30 42 52 (s. 18 katalogu, strona PDF 10)"
+   },
+   "gauges": [
+    {
+     "gauge": 0.011,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01011",
+     "unitWeight": 0.000029,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.015,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01015",
+     "unitWeight": 0.00005,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.022,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01122",
+     "unitWeight": 0.000096,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.03,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01130",
+     "unitWeight": 0.000171,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.042,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01142",
+     "unitWeight": 0.000328,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.052,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01152",
+     "unitWeight": 0.0005,
+     "data": "manufacturer"
+    }
+   ]
+  },
+  {
+   "id": "ernie-ball-p02206-nickel-wound-medium-light",
+   "sku": "P02206",
+   "name": "Nickel Wound Medium Light",
+   "strings": 6,
+   "woundMaterial": "Nickel Wound Custom Gauge (owijana struna G)",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB-2021-Catalog-10.27.21.pdf",
+    "snapshot": "2021-10-27",
+    "accessed": "2026-12-13",
+    "record": "P02206, nadruk na opakowaniu: 12 16 24 32 44 54 (s. 18 katalogu, strona PDF 10)"
+   },
+   "gauges": [
+    {
+     "gauge": 0.012,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01012",
+     "unitWeight": 0.000032,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.016,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01016",
+     "unitWeight": 0.000057,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.024,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01124",
+     "unitWeight": 0.000108,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.032,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01132",
+     "unitWeight": 0.000193,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.044,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01144",
+     "unitWeight": 0.000358,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.054,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01154",
+     "unitWeight": 0.000536,
+     "data": "manufacturer"
+    }
+   ]
+  },
+  {
+   "id": "ernie-ball-p02204-nickel-wound-medium",
+   "sku": "P02204",
+   "name": "Nickel Wound Medium",
+   "strings": 6,
+   "woundMaterial": "Nickel Wound Custom Gauge (owijana struna G)",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB-2021-Catalog-10.27.21.pdf",
+    "snapshot": "2021-10-27",
+    "accessed": "2026-12-13",
+    "record": "P02204, nadruk na opakowaniu: 13 17 26 34 46 56 (s. 18 katalogu, strona PDF 10)"
+   },
+   "gauges": [
+    {
+     "gauge": 0.013,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01013",
+     "unitWeight": 0.000037,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.017,
+     "construction": "plain",
+     "family": "plain-steel",
+     "item": "P01017",
+     "unitWeight": 0.000064,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.026,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01126",
+     "unitWeight": 0.00013,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.034,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01134",
+     "unitWeight": 0.000218,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.046,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01146",
+     "unitWeight": 0.00039,
+     "data": "manufacturer"
+    },
+    {
+     "gauge": 0.056,
+     "construction": "wound",
+     "family": "nickel-wound",
+     "item": "P01156",
+     "unitWeight": 0.000579,
+     "data": "manufacturer"
+    }
+   ]
+  }
+ ]
+}

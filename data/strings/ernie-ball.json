@@ -1,0 +1,2088 @@
+{
+ "$schema": "../schema/strings.schema.json",
+ "manufacturer": "Ernie Ball",
+ "generatedBy": "scripts/import-ernieball.mjs",
+ "notes": "Masy jednostkowe strun elektrycznych z oficjalnego Ernie Ball String Tension Guide (PDF z serwera producenta). Producent podaje masy z dokładnością do 0,000001 lb/cal, więc dla najcieńszych strun gładkich zaokrąglenie to kilka procent masy.",
+ "strings": [
+  {
+   "id": "ernie-ball-P10422",
+   "item": "P10422",
+   "family": "cobalt",
+   "construction": "wound",
+   "material": "Cobalt",
+   "gauge": 0.022,
+   "unitWeight": 0.000092,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P10422 (tabela Cobalt, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P10424",
+   "item": "P10424",
+   "family": "cobalt",
+   "construction": "wound",
+   "material": "Cobalt",
+   "gauge": 0.024,
+   "unitWeight": 0.00011,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P10424 (tabela Cobalt, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P10426",
+   "item": "P10426",
+   "family": "cobalt",
+   "construction": "wound",
+   "material": "Cobalt",
+   "gauge": 0.026,
+   "unitWeight": 0.000123,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P10426 (tabela Cobalt, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P10428",
+   "item": "P10428",
+   "family": "cobalt",
+   "construction": "wound",
+   "material": "Cobalt",
+   "gauge": 0.028,
+   "unitWeight": 0.000145,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P10428 (tabela Cobalt, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P10430",
+   "item": "P10430",
+   "family": "cobalt",
+   "construction": "wound",
+   "material": "Cobalt",
+   "gauge": 0.03,
+   "unitWeight": 0.000167,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P10430 (tabela Cobalt, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P10432",
+   "item": "P10432",
+   "family": "cobalt",
+   "construction": "wound",
+   "material": "Cobalt",
+   "gauge": 0.032,
+   "unitWeight": 0.00018,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P10432 (tabela Cobalt, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P10434",
+   "item": "P10434",
+   "family": "cobalt",
+   "construction": "wound",
+   "material": "Cobalt",
+   "gauge": 0.034,
+   "unitWeight": 0.000224,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P10434 (tabela Cobalt, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P10436",
+   "item": "P10436",
+   "family": "cobalt",
+   "construction": "wound",
+   "material": "Cobalt",
+   "gauge": 0.036,
+   "unitWeight": 0.000246,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P10436 (tabela Cobalt, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P10438",
+   "item": "P10438",
+   "family": "cobalt",
+   "construction": "wound",
+   "material": "Cobalt",
+   "gauge": 0.038,
+   "unitWeight": 0.000263,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P10438 (tabela Cobalt, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P10440",
+   "item": "P10440",
+   "family": "cobalt",
+   "construction": "wound",
+   "material": "Cobalt",
+   "gauge": 0.04,
+   "unitWeight": 0.000294,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P10440 (tabela Cobalt, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P10442",
+   "item": "P10442",
+   "family": "cobalt",
+   "construction": "wound",
+   "material": "Cobalt",
+   "gauge": 0.042,
+   "unitWeight": 0.000329,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P10442 (tabela Cobalt, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P10444",
+   "item": "P10444",
+   "family": "cobalt",
+   "construction": "wound",
+   "material": "Cobalt",
+   "gauge": 0.044,
+   "unitWeight": 0.000355,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P10444 (tabela Cobalt, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P10446",
+   "item": "P10446",
+   "family": "cobalt",
+   "construction": "wound",
+   "material": "Cobalt",
+   "gauge": 0.046,
+   "unitWeight": 0.000382,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P10446 (tabela Cobalt, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P10448",
+   "item": "P10448",
+   "family": "cobalt",
+   "construction": "wound",
+   "material": "Cobalt",
+   "gauge": 0.048,
+   "unitWeight": 0.000425,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P10448 (tabela Cobalt, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P10450",
+   "item": "P10450",
+   "family": "cobalt",
+   "construction": "wound",
+   "material": "Cobalt",
+   "gauge": 0.05,
+   "unitWeight": 0.000452,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P10450 (tabela Cobalt, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P10452",
+   "item": "P10452",
+   "family": "cobalt",
+   "construction": "wound",
+   "material": "Cobalt",
+   "gauge": 0.052,
+   "unitWeight": 0.000491,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P10452 (tabela Cobalt, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P10454",
+   "item": "P10454",
+   "family": "cobalt",
+   "construction": "wound",
+   "material": "Cobalt",
+   "gauge": 0.054,
+   "unitWeight": 0.000526,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P10454 (tabela Cobalt, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P10456",
+   "item": "P10456",
+   "family": "cobalt",
+   "construction": "wound",
+   "material": "Cobalt",
+   "gauge": 0.056,
+   "unitWeight": 0.00057,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P10456 (tabela Cobalt, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P10458",
+   "item": "P10458",
+   "family": "cobalt",
+   "construction": "wound",
+   "material": "Cobalt",
+   "gauge": 0.058,
+   "unitWeight": 0.000614,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P10458 (tabela Cobalt, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P10460",
+   "item": "P10460",
+   "family": "cobalt",
+   "construction": "wound",
+   "material": "Cobalt",
+   "gauge": 0.06,
+   "unitWeight": 0.000662,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P10460 (tabela Cobalt, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P10462",
+   "item": "P10462",
+   "family": "cobalt",
+   "construction": "wound",
+   "material": "Cobalt",
+   "gauge": 0.062,
+   "unitWeight": 0.000702,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P10462 (tabela Cobalt, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P10464",
+   "item": "P10464",
+   "family": "cobalt",
+   "construction": "wound",
+   "material": "Cobalt",
+   "gauge": 0.064,
+   "unitWeight": 0.000746,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P10464 (tabela Cobalt, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P10466",
+   "item": "P10466",
+   "family": "cobalt",
+   "construction": "wound",
+   "material": "Cobalt",
+   "gauge": 0.066,
+   "unitWeight": 0.000803,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P10466 (tabela Cobalt, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P10468",
+   "item": "P10468",
+   "family": "cobalt",
+   "construction": "wound",
+   "material": "Cobalt",
+   "gauge": 0.068,
+   "unitWeight": 0.000851,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P10468 (tabela Cobalt, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P10524",
+   "item": "P10524",
+   "family": "m-steel",
+   "construction": "wound",
+   "material": "M-Steel",
+   "gauge": 0.024,
+   "unitWeight": 0.00011,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P10524 (tabela M-Steel, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P10526",
+   "item": "P10526",
+   "family": "m-steel",
+   "construction": "wound",
+   "material": "M-Steel",
+   "gauge": 0.026,
+   "unitWeight": 0.000127,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P10526 (tabela M-Steel, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P10528",
+   "item": "P10528",
+   "family": "m-steel",
+   "construction": "wound",
+   "material": "M-Steel",
+   "gauge": 0.028,
+   "unitWeight": 0.000149,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P10528 (tabela M-Steel, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P10530",
+   "item": "P10530",
+   "family": "m-steel",
+   "construction": "wound",
+   "material": "M-Steel",
+   "gauge": 0.03,
+   "unitWeight": 0.000162,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P10530 (tabela M-Steel, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P10532",
+   "item": "P10532",
+   "family": "m-steel",
+   "construction": "wound",
+   "material": "M-Steel",
+   "gauge": 0.032,
+   "unitWeight": 0.000193,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P10532 (tabela M-Steel, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P10536",
+   "item": "P10536",
+   "family": "m-steel",
+   "construction": "wound",
+   "material": "M-Steel",
+   "gauge": 0.036,
+   "unitWeight": 0.00024,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P10536 (tabela M-Steel, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P10538",
+   "item": "P10538",
+   "family": "m-steel",
+   "construction": "wound",
+   "material": "M-Steel",
+   "gauge": 0.038,
+   "unitWeight": 0.000263,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P10538 (tabela M-Steel, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P10542",
+   "item": "P10542",
+   "family": "m-steel",
+   "construction": "wound",
+   "material": "M-Steel",
+   "gauge": 0.042,
+   "unitWeight": 0.000329,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P10542 (tabela M-Steel, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P10546",
+   "item": "P10546",
+   "family": "m-steel",
+   "construction": "wound",
+   "material": "M-Steel",
+   "gauge": 0.046,
+   "unitWeight": 0.000382,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P10546 (tabela M-Steel, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P10548",
+   "item": "P10548",
+   "family": "m-steel",
+   "construction": "wound",
+   "material": "M-Steel",
+   "gauge": 0.048,
+   "unitWeight": 0.00043,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P10548 (tabela M-Steel, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P10552",
+   "item": "P10552",
+   "family": "m-steel",
+   "construction": "wound",
+   "material": "M-Steel",
+   "gauge": 0.052,
+   "unitWeight": 0.000509,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P10552 (tabela M-Steel, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01118",
+   "item": "P01118",
+   "family": "nickel-wound",
+   "construction": "wound",
+   "material": "Nickel Wound",
+   "gauge": 0.018,
+   "unitWeight": 0.000064,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01118 (tabela Nickel Wound, s. 4–5)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01120",
+   "item": "P01120",
+   "family": "nickel-wound",
+   "construction": "wound",
+   "material": "Nickel Wound",
+   "gauge": 0.02,
+   "unitWeight": 0.000077,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01120 (tabela Nickel Wound, s. 4–5)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01122",
+   "item": "P01122",
+   "family": "nickel-wound",
+   "construction": "wound",
+   "material": "Nickel Wound",
+   "gauge": 0.022,
+   "unitWeight": 0.000096,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01122 (tabela Nickel Wound, s. 4–5)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01124",
+   "item": "P01124",
+   "family": "nickel-wound",
+   "construction": "wound",
+   "material": "Nickel Wound",
+   "gauge": 0.024,
+   "unitWeight": 0.000108,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01124 (tabela Nickel Wound, s. 4–5)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01126",
+   "item": "P01126",
+   "family": "nickel-wound",
+   "construction": "wound",
+   "material": "Nickel Wound",
+   "gauge": 0.026,
+   "unitWeight": 0.00013,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01126 (tabela Nickel Wound, s. 4–5)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01128",
+   "item": "P01128",
+   "family": "nickel-wound",
+   "construction": "wound",
+   "material": "Nickel Wound",
+   "gauge": 0.028,
+   "unitWeight": 0.000147,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01128 (tabela Nickel Wound, s. 4–5)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01130",
+   "item": "P01130",
+   "family": "nickel-wound",
+   "construction": "wound",
+   "material": "Nickel Wound",
+   "gauge": 0.03,
+   "unitWeight": 0.000171,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01130 (tabela Nickel Wound, s. 4–5)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01132",
+   "item": "P01132",
+   "family": "nickel-wound",
+   "construction": "wound",
+   "material": "Nickel Wound",
+   "gauge": 0.032,
+   "unitWeight": 0.000193,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01132 (tabela Nickel Wound, s. 4–5)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01134",
+   "item": "P01134",
+   "family": "nickel-wound",
+   "construction": "wound",
+   "material": "Nickel Wound",
+   "gauge": 0.034,
+   "unitWeight": 0.000218,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01134 (tabela Nickel Wound, s. 4–5)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01136",
+   "item": "P01136",
+   "family": "nickel-wound",
+   "construction": "wound",
+   "material": "Nickel Wound",
+   "gauge": 0.036,
+   "unitWeight": 0.000243,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01136 (tabela Nickel Wound, s. 4–5)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01138",
+   "item": "P01138",
+   "family": "nickel-wound",
+   "construction": "wound",
+   "material": "Nickel Wound",
+   "gauge": 0.038,
+   "unitWeight": 0.000271,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01138 (tabela Nickel Wound, s. 4–5)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01140",
+   "item": "P01140",
+   "family": "nickel-wound",
+   "construction": "wound",
+   "material": "Nickel Wound",
+   "gauge": 0.04,
+   "unitWeight": 0.000297,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01140 (tabela Nickel Wound, s. 4–5)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01142",
+   "item": "P01142",
+   "family": "nickel-wound",
+   "construction": "wound",
+   "material": "Nickel Wound",
+   "gauge": 0.042,
+   "unitWeight": 0.000328,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01142 (tabela Nickel Wound, s. 4–5)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01144",
+   "item": "P01144",
+   "family": "nickel-wound",
+   "construction": "wound",
+   "material": "Nickel Wound",
+   "gauge": 0.044,
+   "unitWeight": 0.000358,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01144 (tabela Nickel Wound, s. 4–5)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01146",
+   "item": "P01146",
+   "family": "nickel-wound",
+   "construction": "wound",
+   "material": "Nickel Wound",
+   "gauge": 0.046,
+   "unitWeight": 0.00039,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01146 (tabela Nickel Wound, s. 4–5)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01148",
+   "item": "P01148",
+   "family": "nickel-wound",
+   "construction": "wound",
+   "material": "Nickel Wound",
+   "gauge": 0.048,
+   "unitWeight": 0.000422,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01148 (tabela Nickel Wound, s. 4–5)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01150",
+   "item": "P01150",
+   "family": "nickel-wound",
+   "construction": "wound",
+   "material": "Nickel Wound",
+   "gauge": 0.05,
+   "unitWeight": 0.00046,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01150 (tabela Nickel Wound, s. 4–5)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01152",
+   "item": "P01152",
+   "family": "nickel-wound",
+   "construction": "wound",
+   "material": "Nickel Wound",
+   "gauge": 0.052,
+   "unitWeight": 0.0005,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01152 (tabela Nickel Wound, s. 4–5)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01154",
+   "item": "P01154",
+   "family": "nickel-wound",
+   "construction": "wound",
+   "material": "Nickel Wound",
+   "gauge": 0.054,
+   "unitWeight": 0.000536,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01154 (tabela Nickel Wound, s. 4–5)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01156",
+   "item": "P01156",
+   "family": "nickel-wound",
+   "construction": "wound",
+   "material": "Nickel Wound",
+   "gauge": 0.056,
+   "unitWeight": 0.000579,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01156 (tabela Nickel Wound, s. 4–5)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01158",
+   "item": "P01158",
+   "family": "nickel-wound",
+   "construction": "wound",
+   "material": "Nickel Wound",
+   "gauge": 0.058,
+   "unitWeight": 0.000621,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01158 (tabela Nickel Wound, s. 4–5)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01160",
+   "item": "P01160",
+   "family": "nickel-wound",
+   "construction": "wound",
+   "material": "Nickel Wound",
+   "gauge": 0.06,
+   "unitWeight": 0.000676,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01160 (tabela Nickel Wound, s. 4–5)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01162",
+   "item": "P01162",
+   "family": "nickel-wound",
+   "construction": "wound",
+   "material": "Nickel Wound",
+   "gauge": 0.062,
+   "unitWeight": 0.000713,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01162 (tabela Nickel Wound, s. 4–5)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01164",
+   "item": "P01164",
+   "family": "nickel-wound",
+   "construction": "wound",
+   "material": "Nickel Wound",
+   "gauge": 0.064,
+   "unitWeight": 0.000753,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01164 (tabela Nickel Wound, s. 4–5)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01166",
+   "item": "P01166",
+   "family": "nickel-wound",
+   "construction": "wound",
+   "material": "Nickel Wound",
+   "gauge": 0.066,
+   "unitWeight": 0.0008,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01166 (tabela Nickel Wound, s. 4–5)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01168",
+   "item": "P01168",
+   "family": "nickel-wound",
+   "construction": "wound",
+   "material": "Nickel Wound",
+   "gauge": 0.068,
+   "unitWeight": 0.000843,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01168 (tabela Nickel Wound, s. 4–5)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01170",
+   "item": "P01170",
+   "family": "nickel-wound",
+   "construction": "wound",
+   "material": "Nickel Wound",
+   "gauge": 0.07,
+   "unitWeight": 0.000886,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01170 (tabela Nickel Wound, s. 4–5)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01172",
+   "item": "P01172",
+   "family": "nickel-wound",
+   "construction": "wound",
+   "material": "Nickel Wound",
+   "gauge": 0.072,
+   "unitWeight": 0.000933,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01172 (tabela Nickel Wound, s. 4–5)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01174",
+   "item": "P01174",
+   "family": "nickel-wound",
+   "construction": "wound",
+   "material": "Nickel Wound",
+   "gauge": 0.074,
+   "unitWeight": 0.001005,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01174 (tabela Nickel Wound, s. 4–5)"
+   }
+  },
+  {
+   "id": "ernie-ball-P11075",
+   "item": "P11075",
+   "family": "nickel-wound",
+   "construction": "wound",
+   "material": "Nickel Wound",
+   "gauge": 0.075,
+   "unitWeight": 0.001031,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P11075 (tabela Nickel Wound, s. 4–5)"
+   }
+  },
+  {
+   "id": "ernie-ball-P11080",
+   "item": "P11080",
+   "family": "nickel-wound",
+   "construction": "wound",
+   "material": "Nickel Wound",
+   "gauge": 0.08,
+   "unitWeight": 0.001167,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P11080 (tabela Nickel Wound, s. 4–5)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01691",
+   "item": "P01691",
+   "family": "nickel-wound",
+   "construction": "wound",
+   "material": "Nickel Wound",
+   "gauge": 0.09,
+   "unitWeight": 0.0015,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01691 (tabela Nickel Wound, s. 4–5)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01007",
+   "item": "P01007",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Plain Steel (tin plated high carbon steel)",
+   "gauge": 0.007,
+   "unitWeight": 0.000012,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01007 (tabela Plain Steel, s. 4–5)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01008",
+   "item": "P01008",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Plain Steel (tin plated high carbon steel)",
+   "gauge": 0.008,
+   "unitWeight": 0.000014,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01008 (tabela Plain Steel, s. 4–5)"
+   }
+  },
+  {
+   "id": "ernie-ball-P010085",
+   "item": "P010085",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Plain Steel (tin plated high carbon steel)",
+   "gauge": 0.0085,
+   "unitWeight": 0.000016,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P010085 (tabela Plain Steel, s. 4–5)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01009",
+   "item": "P01009",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Plain Steel (tin plated high carbon steel)",
+   "gauge": 0.009,
+   "unitWeight": 0.000018,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01009 (tabela Plain Steel, s. 4–5)"
+   }
+  },
+  {
+   "id": "ernie-ball-P010095",
+   "item": "P010095",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Plain Steel (tin plated high carbon steel)",
+   "gauge": 0.0095,
+   "unitWeight": 0.000021,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P010095 (tabela Plain Steel, s. 4–5)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01010",
+   "item": "P01010",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Plain Steel (tin plated high carbon steel)",
+   "gauge": 0.01,
+   "unitWeight": 0.000024,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01010 (tabela Plain Steel, s. 4–5)"
+   }
+  },
+  {
+   "id": "ernie-ball-P010105",
+   "item": "P010105",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Plain Steel (tin plated high carbon steel)",
+   "gauge": 0.0105,
+   "unitWeight": 0.000026,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P010105 (tabela Plain Steel, s. 4–5)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01011",
+   "item": "P01011",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Plain Steel (tin plated high carbon steel)",
+   "gauge": 0.011,
+   "unitWeight": 0.000029,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01011 (tabela Plain Steel, s. 4–5)"
+   }
+  },
+  {
+   "id": "ernie-ball-P010115",
+   "item": "P010115",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Plain Steel (tin plated high carbon steel)",
+   "gauge": 0.0115,
+   "unitWeight": 0.00003,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P010115 (tabela Plain Steel, s. 4–5)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01012",
+   "item": "P01012",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Plain Steel (tin plated high carbon steel)",
+   "gauge": 0.012,
+   "unitWeight": 0.000032,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01012 (tabela Plain Steel, s. 4–5)"
+   }
+  },
+  {
+   "id": "ernie-ball-P010125",
+   "item": "P010125",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Plain Steel (tin plated high carbon steel)",
+   "gauge": 0.0125,
+   "unitWeight": 0.000034,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P010125 (tabela Plain Steel, s. 4–5)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01013",
+   "item": "P01013",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Plain Steel (tin plated high carbon steel)",
+   "gauge": 0.013,
+   "unitWeight": 0.000037,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01013 (tabela Plain Steel, s. 4–5)"
+   }
+  },
+  {
+   "id": "ernie-ball-P010135",
+   "item": "P010135",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Plain Steel (tin plated high carbon steel)",
+   "gauge": 0.0135,
+   "unitWeight": 0.000039,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P010135 (tabela Plain Steel, s. 4–5)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01014",
+   "item": "P01014",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Plain Steel (tin plated high carbon steel)",
+   "gauge": 0.014,
+   "unitWeight": 0.000042,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01014 (tabela Plain Steel, s. 4–5)"
+   }
+  },
+  {
+   "id": "ernie-ball-P010145",
+   "item": "P010145",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Plain Steel (tin plated high carbon steel)",
+   "gauge": 0.0145,
+   "unitWeight": 0.000046,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P010145 (tabela Plain Steel, s. 4–5)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01015",
+   "item": "P01015",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Plain Steel (tin plated high carbon steel)",
+   "gauge": 0.015,
+   "unitWeight": 0.00005,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01015 (tabela Plain Steel, s. 4–5)"
+   }
+  },
+  {
+   "id": "ernie-ball-P010155",
+   "item": "P010155",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Plain Steel (tin plated high carbon steel)",
+   "gauge": 0.0155,
+   "unitWeight": 0.000053,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P010155 (tabela Plain Steel, s. 4–5)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01016",
+   "item": "P01016",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Plain Steel (tin plated high carbon steel)",
+   "gauge": 0.016,
+   "unitWeight": 0.000057,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01016 (tabela Plain Steel, s. 4–5)"
+   }
+  },
+  {
+   "id": "ernie-ball-P010165",
+   "item": "P010165",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Plain Steel (tin plated high carbon steel)",
+   "gauge": 0.0165,
+   "unitWeight": 0.00006,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P010165 (tabela Plain Steel, s. 4–5)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01017",
+   "item": "P01017",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Plain Steel (tin plated high carbon steel)",
+   "gauge": 0.017,
+   "unitWeight": 0.000064,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01017 (tabela Plain Steel, s. 4–5)"
+   }
+  },
+  {
+   "id": "ernie-ball-P010175",
+   "item": "P010175",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Plain Steel (tin plated high carbon steel)",
+   "gauge": 0.0175,
+   "unitWeight": 0.000067,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P010175 (tabela Plain Steel, s. 4–5)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01018",
+   "item": "P01018",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Plain Steel (tin plated high carbon steel)",
+   "gauge": 0.018,
+   "unitWeight": 0.000071,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01018 (tabela Plain Steel, s. 4–5)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01020",
+   "item": "P01020",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Plain Steel (tin plated high carbon steel)",
+   "gauge": 0.02,
+   "unitWeight": 0.000088,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01020 (tabela Plain Steel, s. 4–5)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01022",
+   "item": "P01022",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Plain Steel (tin plated high carbon steel)",
+   "gauge": 0.022,
+   "unitWeight": 0.000107,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01022 (tabela Plain Steel, s. 4–5)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01024",
+   "item": "P01024",
+   "family": "plain-steel",
+   "construction": "plain",
+   "material": "Plain Steel (tin plated high carbon steel)",
+   "gauge": 0.024,
+   "unitWeight": 0.000127,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01024 (tabela Plain Steel, s. 4–5)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01220",
+   "item": "P01220",
+   "family": "pure-nickel",
+   "construction": "wound",
+   "material": "Pure Nickel Wound",
+   "gauge": 0.02,
+   "unitWeight": 0.000075,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01220 (tabela Pure Nickel Wound, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01222",
+   "item": "P01222",
+   "family": "pure-nickel",
+   "construction": "wound",
+   "material": "Pure Nickel Wound",
+   "gauge": 0.022,
+   "unitWeight": 0.000092,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01222 (tabela Pure Nickel Wound, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01224",
+   "item": "P01224",
+   "family": "pure-nickel",
+   "construction": "wound",
+   "material": "Pure Nickel Wound",
+   "gauge": 0.024,
+   "unitWeight": 0.000114,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01224 (tabela Pure Nickel Wound, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01226",
+   "item": "P01226",
+   "family": "pure-nickel",
+   "construction": "wound",
+   "material": "Pure Nickel Wound",
+   "gauge": 0.026,
+   "unitWeight": 0.00014,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01226 (tabela Pure Nickel Wound, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01228",
+   "item": "P01228",
+   "family": "pure-nickel",
+   "construction": "wound",
+   "material": "Pure Nickel Wound",
+   "gauge": 0.028,
+   "unitWeight": 0.000162,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01228 (tabela Pure Nickel Wound, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01230",
+   "item": "P01230",
+   "family": "pure-nickel",
+   "construction": "wound",
+   "material": "Pure Nickel Wound",
+   "gauge": 0.03,
+   "unitWeight": 0.000184,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01230 (tabela Pure Nickel Wound, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01232",
+   "item": "P01232",
+   "family": "pure-nickel",
+   "construction": "wound",
+   "material": "Pure Nickel Wound",
+   "gauge": 0.032,
+   "unitWeight": 0.000215,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01232 (tabela Pure Nickel Wound, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01234",
+   "item": "P01234",
+   "family": "pure-nickel",
+   "construction": "wound",
+   "material": "Pure Nickel Wound",
+   "gauge": 0.034,
+   "unitWeight": 0.000241,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01234 (tabela Pure Nickel Wound, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01236",
+   "item": "P01236",
+   "family": "pure-nickel",
+   "construction": "wound",
+   "material": "Pure Nickel Wound",
+   "gauge": 0.036,
+   "unitWeight": 0.000276,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01236 (tabela Pure Nickel Wound, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01238",
+   "item": "P01238",
+   "family": "pure-nickel",
+   "construction": "wound",
+   "material": "Pure Nickel Wound",
+   "gauge": 0.038,
+   "unitWeight": 0.000298,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01238 (tabela Pure Nickel Wound, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01240",
+   "item": "P01240",
+   "family": "pure-nickel",
+   "construction": "wound",
+   "material": "Pure Nickel Wound",
+   "gauge": 0.04,
+   "unitWeight": 0.000329,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01240 (tabela Pure Nickel Wound, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01242",
+   "item": "P01242",
+   "family": "pure-nickel",
+   "construction": "wound",
+   "material": "Pure Nickel Wound",
+   "gauge": 0.042,
+   "unitWeight": 0.00036,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01242 (tabela Pure Nickel Wound, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01244",
+   "item": "P01244",
+   "family": "pure-nickel",
+   "construction": "wound",
+   "material": "Pure Nickel Wound",
+   "gauge": 0.044,
+   "unitWeight": 0.000399,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01244 (tabela Pure Nickel Wound, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01246",
+   "item": "P01246",
+   "family": "pure-nickel",
+   "construction": "wound",
+   "material": "Pure Nickel Wound",
+   "gauge": 0.046,
+   "unitWeight": 0.000425,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01246 (tabela Pure Nickel Wound, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01248",
+   "item": "P01248",
+   "family": "pure-nickel",
+   "construction": "wound",
+   "material": "Pure Nickel Wound",
+   "gauge": 0.048,
+   "unitWeight": 0.000469,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01248 (tabela Pure Nickel Wound, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01250",
+   "item": "P01250",
+   "family": "pure-nickel",
+   "construction": "wound",
+   "material": "Pure Nickel Wound",
+   "gauge": 0.05,
+   "unitWeight": 0.000513,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01250 (tabela Pure Nickel Wound, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01252",
+   "item": "P01252",
+   "family": "pure-nickel",
+   "construction": "wound",
+   "material": "Pure Nickel Wound",
+   "gauge": 0.052,
+   "unitWeight": 0.000557,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01252 (tabela Pure Nickel Wound, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01254",
+   "item": "P01254",
+   "family": "pure-nickel",
+   "construction": "wound",
+   "material": "Pure Nickel Wound",
+   "gauge": 0.054,
+   "unitWeight": 0.000601,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01254 (tabela Pure Nickel Wound, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01256",
+   "item": "P01256",
+   "family": "pure-nickel",
+   "construction": "wound",
+   "material": "Pure Nickel Wound",
+   "gauge": 0.056,
+   "unitWeight": 0.000658,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01256 (tabela Pure Nickel Wound, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01920",
+   "item": "P01920",
+   "family": "stainless",
+   "construction": "wound",
+   "material": "Stainless Steel",
+   "gauge": 0.02,
+   "unitWeight": 0.000075,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01920 (tabela Stainless Steel, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01922",
+   "item": "P01922",
+   "family": "stainless",
+   "construction": "wound",
+   "material": "Stainless Steel",
+   "gauge": 0.022,
+   "unitWeight": 0.000088,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01922 (tabela Stainless Steel, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01924",
+   "item": "P01924",
+   "family": "stainless",
+   "construction": "wound",
+   "material": "Stainless Steel",
+   "gauge": 0.024,
+   "unitWeight": 0.00011,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01924 (tabela Stainless Steel, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01926",
+   "item": "P01926",
+   "family": "stainless",
+   "construction": "wound",
+   "material": "Stainless Steel",
+   "gauge": 0.026,
+   "unitWeight": 0.000132,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01926 (tabela Stainless Steel, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01928",
+   "item": "P01928",
+   "family": "stainless",
+   "construction": "wound",
+   "material": "Stainless Steel",
+   "gauge": 0.028,
+   "unitWeight": 0.000145,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01928 (tabela Stainless Steel, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01930",
+   "item": "P01930",
+   "family": "stainless",
+   "construction": "wound",
+   "material": "Stainless Steel",
+   "gauge": 0.03,
+   "unitWeight": 0.000171,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01930 (tabela Stainless Steel, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01932",
+   "item": "P01932",
+   "family": "stainless",
+   "construction": "wound",
+   "material": "Stainless Steel",
+   "gauge": 0.032,
+   "unitWeight": 0.000197,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01932 (tabela Stainless Steel, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01934",
+   "item": "P01934",
+   "family": "stainless",
+   "construction": "wound",
+   "material": "Stainless Steel",
+   "gauge": 0.034,
+   "unitWeight": 0.000219,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01934 (tabela Stainless Steel, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01936",
+   "item": "P01936",
+   "family": "stainless",
+   "construction": "wound",
+   "material": "Stainless Steel",
+   "gauge": 0.036,
+   "unitWeight": 0.000241,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01936 (tabela Stainless Steel, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01938",
+   "item": "P01938",
+   "family": "stainless",
+   "construction": "wound",
+   "material": "Stainless Steel",
+   "gauge": 0.038,
+   "unitWeight": 0.000263,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01938 (tabela Stainless Steel, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01940",
+   "item": "P01940",
+   "family": "stainless",
+   "construction": "wound",
+   "material": "Stainless Steel",
+   "gauge": 0.04,
+   "unitWeight": 0.000281,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01940 (tabela Stainless Steel, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01942",
+   "item": "P01942",
+   "family": "stainless",
+   "construction": "wound",
+   "material": "Stainless Steel",
+   "gauge": 0.042,
+   "unitWeight": 0.000316,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01942 (tabela Stainless Steel, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01944",
+   "item": "P01944",
+   "family": "stainless",
+   "construction": "wound",
+   "material": "Stainless Steel",
+   "gauge": 0.044,
+   "unitWeight": 0.000355,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01944 (tabela Stainless Steel, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01946",
+   "item": "P01946",
+   "family": "stainless",
+   "construction": "wound",
+   "material": "Stainless Steel",
+   "gauge": 0.046,
+   "unitWeight": 0.000382,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01946 (tabela Stainless Steel, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01948",
+   "item": "P01948",
+   "family": "stainless",
+   "construction": "wound",
+   "material": "Stainless Steel",
+   "gauge": 0.048,
+   "unitWeight": 0.000421,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01948 (tabela Stainless Steel, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01950",
+   "item": "P01950",
+   "family": "stainless",
+   "construction": "wound",
+   "material": "Stainless Steel",
+   "gauge": 0.05,
+   "unitWeight": 0.000447,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01950 (tabela Stainless Steel, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01952",
+   "item": "P01952",
+   "family": "stainless",
+   "construction": "wound",
+   "material": "Stainless Steel",
+   "gauge": 0.052,
+   "unitWeight": 0.000482,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01952 (tabela Stainless Steel, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01954",
+   "item": "P01954",
+   "family": "stainless",
+   "construction": "wound",
+   "material": "Stainless Steel",
+   "gauge": 0.054,
+   "unitWeight": 0.000522,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01954 (tabela Stainless Steel, s. 6–7)"
+   }
+  },
+  {
+   "id": "ernie-ball-P01956",
+   "item": "P01956",
+   "family": "stainless",
+   "construction": "wound",
+   "material": "Stainless Steel",
+   "gauge": 0.056,
+   "unitWeight": 0.000561,
+   "data": "manufacturer",
+   "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+    "snapshot": "2026-03-10",
+    "accessed": "2026-12-13",
+    "record": "P01956 (tabela Stainless Steel, s. 6–7)"
+   }
+  }
+ ]
+}

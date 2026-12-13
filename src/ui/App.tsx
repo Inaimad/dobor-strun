@@ -954,7 +954,10 @@ function DataSection() {
             D'Addario: używane są dane z obecnego kalkulatora String Tension Pro (te same, z których D'Addario liczy naciągi na stronach produktów). Starszy katalog PDF podaje dla strun owijanych masy o ok. 2–3% wyższe; szczegóły w README.
           </li>
           <li>Stringjoy: masy gładkich strun są dokładnie o 10% wyższe niż D'Addario, a owijanych o 5–10% (N018 o 31%). Pokazujemy je jako dane producenta, ale naciągi kompletów Stringjoy mogą być przez to zawyżone.</li>
-          <li>Ernie Ball, Elixir, DR i Dunlop: strony producentów były niedostępne podczas zbierania danych, więc nie ma ich kompletów (nic nie wpisano z pamięci).</li>
+          <li>
+            Ernie Ball: masy z oficjalnego String Tension Guide (2026), skład kompletów z nadruków na opakowaniach w katalogu 2021. Producent podaje masy z dokładnością do 0,000001 lb/cal, więc dla cienkich strun gładkich zaokrąglenie to do kilku procent. Owijane Nickel Wound są o 0–9% cięższe niż D'Addario NW tej samej grubości. Gładkie struny Cobalt i Classic Rock'n'Roll oraz owijane RPS to szacunki z tabel tego samego producenta.
+          </li>
+          <li>Elixir, DR i Dunlop: strony producentów były niedostępne podczas zbierania danych, a nie znaleziono ich plików na dostępnych serwerach, więc nie ma ich kompletów (nic nie wpisano z pamięci).</li>
           <li>Docelowe naciągi w trybie „odczucie” to naciągi kompletów D'Addario 9–42, 10–46, 11–49 (E standard, 25,5″), dla strun 7 i 8 – kompletów 7- i 8-strunowych.</li>
         </ul>
       </details>

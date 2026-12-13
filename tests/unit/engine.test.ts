@@ -1,7 +1,8 @@
 import { describe, expect, it } from 'vitest';
 import { estimateFromFamily, resolveString, setById, setSpecs, sets } from '../../src/core/catalog';
 import { computeSetup, feelTargets, keepTargets, rankSets, suggestSingles, warningsFor, type Setup, type Tuned } from '../../src/core/engine';
-import { midiFromName } from '../../src/core/notes';
+import { frequency, midiFromName } from '../../src/core/notes';
+import { tensionLbs } from '../../src/core/units';
 import { TUNINGS, tuningMidi, tuningsFor } from '../../src/core/tunings';
 
 const tuned = (notes: string, scale = 25.5, a4 = 440): Tuned => ({ scale, a4, tuning: notes.split(' ').map((n) => midiFromName(n)!) });
@@ -160,7 +161,7 @@ describe('ostrzeżenia', () => {
 describe('producent bez danych o masach', () => {
   it('struny z jego kompletu to szacunki ze strun D\'Addario tej samej budowy, nigdy „dane producenta”', async () => {
     const { setGaugeToSpec } = await import('../../src/core/catalog');
-    const fake = { id: 'x-1046', sku: null, name: '10–46', strings: 6, brand: 'ernie-ball', brandName: 'Ernie Ball', source: { url: 'https://example.com', accessed: '2026-12-12' }, gauges: [] };
+    const fake = { id: 'x-1046', sku: null, name: '10–46', strings: 6, brand: 'dr', brandName: 'DR Strings', source: { url: 'https://example.com', accessed: '2026-12-12' }, gauges: [] };
     const plain = resolveString(setGaugeToSpec(fake, { gauge: 0.01, construction: 'plain', family: 'plain-steel' }));
     expect(plain.kind).toBe('estimate');
     expect(plain.unitWeight).toBeCloseTo(2.21639e-5, 9);
@@ -168,5 +169,39 @@ describe('producent bez danych o masach', () => {
     const wound = resolveString(setGaugeToSpec(fake, { gauge: 0.047, construction: 'wound', family: 'nps-round' }));
     expect(wound.kind).toBe('estimate');
     expect(wound.label).toMatch(/interpolacja/);
+  });
+});
+
+describe('Ernie Ball', () => {
+  it('Regular Slinky 10–46: masy z String Tension Guide, naciągi w obu jednostkach', async () => {
+    const { sets, setSpecs } = await import('../../src/core/catalog');
+    const rs = sets.find((s) => s.sku === 'P02221')!;
+    expect(rs.name).toBe('Regular Slinky');
+    const res = setSpecs(rs).map((sp) => resolveString(sp));
+    expect(res.every((r) => r.kind === 'manufacturer')).toBe(true);
+    expect(res.map((r) => r.item)).toEqual(['P01010', 'P01013', 'P01017', 'P01126', 'P01136', 'P01146']);
+    // P01010 = 0,000024 lb/cal, E4 przy 25,5": T = UW·(2Lf)²/386,4
+    const t = tensionLbs(res[0].unitWeight!, 25.5, frequency(midiFromName('E4')!, 440));
+    expect(t).toBeCloseTo(17.55, 1);
+    expect(t * 0.45359237).toBeCloseTo(7.96, 1);
+  });
+  it('Cobalt: owijane z tabeli Cobalt, gładkie oznaczone jako szacunek z Plain Steel tego producenta', async () => {
+    const { sets, setSpecs } = await import('../../src/core/catalog');
+    const res = setSpecs(sets.find((s) => s.sku === 'P02721')!).map((sp) => resolveString(sp));
+    expect(res.slice(0, 3).every((r) => r.kind === 'estimate' && /szacunek wg Ernie Ball/.test(r.label))).toBe(true);
+    expect(res[0].unitWeight).toBeCloseTo(0.000024, 9);
+    expect(res.slice(3).map((r) => [r.kind, r.item])).toEqual([['manufacturer', 'P10426'], ['manufacturer', 'P10436'], ['manufacturer', 'P10446']]);
+  });
+  it('RPS: owijane to szacunek z Nickel Wound, gładkie to dane producenta', async () => {
+    const { sets, setSpecs } = await import('../../src/core/catalog');
+    const res = setSpecs(sets.find((s) => s.sku === 'P02240')!).map((sp) => resolveString(sp));
+    expect(res.slice(0, 3).every((r) => r.kind === 'manufacturer')).toBe(true);
+    expect(res.slice(3).every((r) => r.kind === 'estimate' && /P011/.test(r.label))).toBe(true);
+  });
+  it('komplety 7- i 8-strunowe Ernie Ball są w bazie', async () => {
+    const { sets } = await import('../../src/core/catalog');
+    const eb = sets.filter((s) => s.brand === 'ernie-ball');
+    expect(eb.filter((s) => s.strings === 7).length).toBeGreaterThanOrEqual(6);
+    expect(eb.filter((s) => s.strings === 8).length).toBeGreaterThanOrEqual(3);
   });
 });

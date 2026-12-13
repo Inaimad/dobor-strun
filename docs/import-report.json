@@ -64,5 +64,70 @@
   },
   "old13934": {
     "rows": 55
+  },
+  "ernieBall": {
+    "guide": {
+      "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+      "sha256": "3c1180809bb952b04d9228303a5f1e4760f5ff43927e5fbeacf4f7c0651ef432",
+      "snapshot": "2026-03-10"
+    },
+    "catalog": {
+      "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB-2021-Catalog-10.27.21.pdf",
+      "sha256": "79a19b94edd4340ea8fcb790f18f77174f364fe2fee541ae25eebf48218744f8",
+      "snapshot": "2021-10-27",
+      "accessed": "2026-12-13"
+    },
+    "strings": 130,
+    "stringsByFamily": {
+      "plain-steel": 25,
+      "nickel-wound": 32,
+      "cobalt": 24,
+      "pure-nickel": 19,
+      "m-steel": 11,
+      "stainless": 19
+    },
+    "sets": 54,
+    "setsByLine": {
+      "slinky-nickel": 24,
+      "cobalt": 11,
+      "rps": 5,
+      "classic-rnr": 5,
+      "stainless": 5,
+      "custom-gauge": 4
+    },
+    "skippedStrings": [
+      {
+        "code": "P11098",
+        "table": "Nickel Wound",
+        "reason": "grubość .105 poza zakresem gitary (struna basowa)"
+      },
+      {
+        "code": "P01256",
+        "table": "Stainless Steel",
+        "reason": "kod z serii Pure Nickel Wound (P01256, .56, 0.000658) powtórzony w tabeli Stainless Steel – prawdopodobnie błąd składu w PDF; rekord pominięty"
+      }
+    ],
+    "skippedSets": [
+      {
+        "what": "Paradigm Slinky (P02021, P02023, P02022, P02020, P02015, P02027, P02026, P02028, P02030)",
+        "why": "Na opakowaniach w katalogu widać tylko zakres grubości, bez pełnego składu."
+      },
+      {
+        "what": "Slinky M-Steel (P02921, P02923, P02922, P02920, P02915)",
+        "why": "Na opakowaniach w katalogu widać tylko zakres grubości, bez pełnego składu."
+      },
+      {
+        "what": "Slinky Coated Titanium RPS (P03121, P03123, P03122, P03120, P03115, P03127, P03126, P03125)",
+        "why": "String Tension Guide nie podaje mas strun powlekanych; pominięto zamiast zgadywać."
+      },
+      {
+        "what": "Komplety 3-pak (P03223, P03222, P03221, P03220, P03215, P03721)",
+        "why": "Ten sam skład co pojedyncze komplety."
+      },
+      {
+        "what": "9-String Slinky (P02628), 12-String (P02230, P02233, P02236), 6-String Bass Guitar Slinky (P02837)",
+        "why": "Aplikacja obsługuje 6, 7 i 8 strun."
+      }
+    ]
   }
 }

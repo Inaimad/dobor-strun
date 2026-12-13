@@ -85,11 +85,11 @@ export interface Family {
   label: string;
   /** krótka nazwa do list wyboru */
   short: string;
-  /** Rodzina D'Addario o tej samej budowie, z której szacujemy brakujące masy. */
+  /** Rodzina tej samej budowy (zwykle D'Addario), z której szacujemy brakujące masy. */
   estimateFrom: string;
 }
 
-// Rodziny strun. estimateFrom wskazuje rodzinę D'Addario tej samej budowy,
+// Rodziny strun. estimateFrom wskazuje rodzinę tej samej budowy (zwykle D'Addario),
 // z której szacujemy masę, gdy producent jej nie publikuje.
 export const FAMILIES: Family[] = [
   { key: 'daddario:plain-steel', short: "D'Addario PL", brand: 'daddario', family: 'plain-steel', construction: 'plain', label: "D'Addario PL – stal gładka", estimateFrom: 'daddario:plain-steel' },
@@ -102,6 +102,15 @@ export const FAMILIES: Family[] = [
   { key: 'stringjoy:plain-steel', short: "Stringjoy", brand: 'stringjoy', family: 'plain-steel', construction: 'plain', label: 'Stringjoy – stal gładka', estimateFrom: 'daddario:plain-steel' },
   { key: 'stringjoy:nickel-round', short: "Stringjoy Nickel", brand: 'stringjoy', family: 'nickel-round', construction: 'wound', label: 'Stringjoy – owijka niklowa (Nickel Wound)', estimateFrom: 'daddario:nps-round' },
   { key: 'stringjoy:pure-nickel-round', short: "Stringjoy Pure Nickel", brand: 'stringjoy', family: 'pure-nickel-round', construction: 'wound', label: 'Stringjoy – owijka czysty nikiel (Pure Nickel)', estimateFrom: 'daddario:pure-nickel-round' },
+  { key: 'ernie-ball:plain-steel', short: 'Ernie Ball', brand: 'ernie-ball', family: 'plain-steel', construction: 'plain', label: 'Ernie Ball – stal gładka (Plain Steel)', estimateFrom: 'daddario:plain-steel' },
+  { key: 'ernie-ball:nickel-wound', short: 'Ernie Ball Nickel', brand: 'ernie-ball', family: 'nickel-wound', construction: 'wound', label: 'Ernie Ball – owijka niklowana stal (Nickel Wound)', estimateFrom: 'daddario:nps-round' },
+  { key: 'ernie-ball:cobalt', short: 'Ernie Ball Cobalt', brand: 'ernie-ball', family: 'cobalt', construction: 'wound', label: 'Ernie Ball – owijka kobaltowa (Cobalt)', estimateFrom: 'daddario:nps-round' },
+  { key: 'ernie-ball:pure-nickel', short: 'Ernie Ball Pure Nickel', brand: 'ernie-ball', family: 'pure-nickel', construction: 'wound', label: 'Ernie Ball – owijka czysty nikiel (Pure Nickel Wound)', estimateFrom: 'daddario:pure-nickel-round' },
+  { key: 'ernie-ball:m-steel', short: 'Ernie Ball M-Steel', brand: 'ernie-ball', family: 'm-steel', construction: 'wound', label: 'Ernie Ball – M-Steel', estimateFrom: 'daddario:nps-round' },
+  { key: 'ernie-ball:stainless', short: 'Ernie Ball Stainless', brand: 'ernie-ball', family: 'stainless', construction: 'wound', label: 'Ernie Ball – owijka ze stali nierdzewnej (Stainless Steel)', estimateFrom: 'daddario:nps-round' },
+  // Struny, dla których przewodnik Ernie Ball nie podaje osobnych mas: szacunek z najbliższej tabeli tego samego producenta.
+  { key: 'ernie-ball:plain-unlisted', short: 'Ernie Ball (gładka, szacunek)', brand: 'ernie-ball', family: 'plain-unlisted', construction: 'plain', label: 'Ernie Ball – stal gładka bez osobnej tabeli mas', estimateFrom: 'ernie-ball:plain-steel' },
+  { key: 'ernie-ball:rps-wound', short: 'Ernie Ball RPS (szacunek)', brand: 'ernie-ball', family: 'rps-wound', construction: 'wound', label: 'Ernie Ball – owijka RPS bez osobnej tabeli mas', estimateFrom: 'ernie-ball:nickel-wound' },
 ];
 
 export const DEFAULT_FAMILY: Record<Construction, string> = {

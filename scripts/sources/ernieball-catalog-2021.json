@@ -1,0 +1,128 @@
+{
+  "about": "Ręczny odpis grubości strun z nadruków na opakowaniach w katalogu Ernie Ball 2021 (strony renderowane w 400 dpi). Pole printed zawiera grubości dokładnie w kolejności i zapisie z opakowania (w tysięcznych cala; 'p' = struna gładka, 'w' = owijana, tak jak na nadruku). Strony: numer strony pliku PDF i numer strony wydrukowany w katalogu.",
+  "source": {
+    "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB-2021-Catalog-10.27.21.pdf",
+    "sha256": "79a19b94edd4340ea8fcb790f18f77174f364fe2fee541ae25eebf48218744f8",
+    "snapshot": "2021-10-27",
+    "accessed": "2026-12-13"
+  },
+  "constructionRule": "Struna z dopiskiem 'p' jest gładka, z dopiskiem 'w' owijana. Bez dopisku: grubość do .018 to struna gładka, od .026 owijana, a .020–.024 bez dopisku jest owijana tylko na pozycji 4 i dalej (na pozycjach 1–3 taki zapis byłby niejednoznaczny i import go odrzuca). Linia Custom Gauge ma z definicji owijaną strunę G (opis w katalogu: 'feature wound G strings').",
+  "lines": [
+    {
+      "id": "slinky-nickel",
+      "label": "Slinky Nickel Wound",
+      "catalogText": "Regular Slinky wound strings are made from nickel plated steel wire wrapped around a hex shaped steel core wire.",
+      "plain": "plain-steel",
+      "wound": "nickel-wound",
+      "sets": [
+        { "sku": "P02225", "name": "Extra Slinky", "printed": "8 11 14 22 30 38", "pdfPage": 5, "catalogPage": 9 },
+        { "sku": "P02228", "name": "Mighty Slinky", "printed": "8.5 11 15 22w 30 40", "pdfPage": 5, "catalogPage": 9 },
+        { "sku": "P02223", "name": "Super Slinky", "printed": "9 11 16 24 32 42", "pdfPage": 5, "catalogPage": 9 },
+        { "sku": "P02222", "name": "Hybrid Slinky", "printed": "9 11 16 26 36 46", "pdfPage": 5, "catalogPage": 9 },
+        { "sku": "P02212", "name": "Primo Slinky", "printed": "9.5 12 16 24 34 44", "pdfPage": 5, "catalogPage": 9 },
+        { "sku": "P02224", "name": "Turbo Slinky", "printed": "9.5 12 16 26 36 46", "pdfPage": 5, "catalogPage": 9 },
+        { "sku": "P02221", "name": "Regular Slinky", "printed": "10 13 17 26 36 46", "pdfPage": 5, "catalogPage": 9 },
+        { "sku": "P02227", "name": "Ultra Slinky", "printed": "10 13 17 28 38 48", "pdfPage": 5, "catalogPage": 9 },
+        { "sku": "P02213", "name": "Mega Slinky", "printed": "10.5 13.5 17.5 28 38 48", "pdfPage": 5, "catalogPage": 9 },
+        { "sku": "P02220", "name": "Power Slinky", "printed": "11 14 18p 28 38 48", "pdfPage": 5, "catalogPage": 9 },
+        { "sku": "P02215", "name": "Skinny Top Heavy Bottom Slinky", "printed": "10 13 17 30 42 52", "pdfPage": 5, "catalogPage": 9 },
+        { "sku": "P02211", "name": "Mondo Slinky", "printed": "10.5 13.5 17.5 30 42 52", "pdfPage": 5, "catalogPage": 9 },
+        { "sku": "P02226", "name": "Burly Slinky", "printed": "11 14 18p 30 42 52", "pdfPage": 6, "catalogPage": 10 },
+        { "sku": "P02216", "name": "Skinny Top Beefy Bottom Slinky", "printed": "10 13 17 32 44 54", "pdfPage": 6, "catalogPage": 10 },
+        { "sku": "P02627", "name": "Beefy Slinky", "printed": "11 15 22p 30 42 54", "pdfPage": 6, "catalogPage": 10 },
+        { "sku": "P02626", "name": "Not Even Slinky", "printed": "12 16 24p 32 44 56", "pdfPage": 6, "catalogPage": 10 },
+        { "sku": "P02214", "name": "Mammoth Slinky", "printed": "12 16 24w 34 48 62", "pdfPage": 6, "catalogPage": 10 },
+        { "sku": "P02839", "name": "6-String Baritone Slinky", "printed": "13 18 30 44 56 72", "pdfPage": 6, "catalogPage": 10 },
+        { "sku": "P02621", "name": "7-String Regular Slinky", "printed": "10 13 17 26 36 46 56", "pdfPage": 6, "catalogPage": 10 },
+        { "sku": "P02623", "name": "7-String Super Slinky", "printed": "9 11 16 24 32 42 52", "pdfPage": 6, "catalogPage": 10 },
+        { "sku": "P02620", "name": "7-String Power Slinky", "printed": "11 14 18p 28 38 48 58", "pdfPage": 6, "catalogPage": 10 },
+        { "sku": "P02629", "name": "8-String Regular Slinky", "printed": "10 13 16.5 24w 32 44 58 74", "pdfPage": 6, "catalogPage": 10 },
+        { "sku": "P02624", "name": "8-String Skinny Top Heavy Bottom Slinky", "printed": "9 11 16 24 34 46 64 80", "pdfPage": 6, "catalogPage": 10 },
+        { "sku": "P02625", "name": "8-String Slinky", "printed": "10 13 17 30 42 54 64 74", "pdfPage": 6, "catalogPage": 10 }
+      ]
+    },
+    {
+      "id": "cobalt",
+      "label": "Slinky Cobalt",
+      "catalogText": "Cobalt Slinky: nawinięcie ze stopu kobaltu. Katalog nie opisuje strun gładkich tej linii.",
+      "plain": "plain-unlisted",
+      "wound": "cobalt",
+      "sets": [
+        { "sku": "P02721", "name": "Cobalt Slinky 10-46", "printed": "10 13 17 26 36 46", "pdfPage": 8, "catalogPage": 14 },
+        { "sku": "P02723", "name": "Cobalt Slinky 9-42", "printed": "9 11 16 24 32 42", "pdfPage": 8, "catalogPage": 14 },
+        { "sku": "P02722", "name": "Cobalt Slinky 9-46", "printed": "9 11 16 26 36 46", "pdfPage": 8, "catalogPage": 14 },
+        { "sku": "P02720", "name": "Cobalt Slinky 11-48", "printed": "11 14 18P 28 38 48", "pdfPage": 8, "catalogPage": 14 },
+        { "sku": "P02715", "name": "Cobalt Slinky 10-52", "printed": "10 13 17 30 42 52", "pdfPage": 8, "catalogPage": 14 },
+        { "sku": "P02727", "name": "Cobalt Slinky 11-54", "printed": "11 15 22P 30 42 54", "pdfPage": 8, "catalogPage": 14 },
+        { "sku": "P02725", "name": "Cobalt Slinky 8-38", "printed": "8 11 14 22 30 38", "pdfPage": 8, "catalogPage": 14 },
+        { "sku": "P02726", "name": "Cobalt Slinky 12-56", "printed": "12 16 24P 32 44 56", "pdfPage": 8, "catalogPage": 14 },
+        { "sku": "P02728", "name": "7-String Cobalt Slinky 10-56", "printed": "10 13 17 26 36 46 56", "pdfPage": 8, "catalogPage": 14 },
+        { "sku": "P02729", "name": "7-String Cobalt Slinky 11-58", "printed": "11 14 18p 28 38 48 58", "pdfPage": 8, "catalogPage": 14 },
+        { "sku": "P02730", "name": "7-String Cobalt Slinky 10-62", "printed": "10 13 17 30 42 52 62", "pdfPage": 8, "catalogPage": 14 }
+      ]
+    },
+    {
+      "id": "rps",
+      "label": "Slinky RPS Nickel Wound",
+      "catalogText": "Plain strings in RPS sets last longer... Ernie Ball's RPS wound strings consists of specific gauges and core to wrap ratios. (String Tension Guide: masy strun gładkich 'also apply to RPS & Paradigm RPS lines'; o strunach owijanych RPS nic nie mówi.)",
+      "plain": "plain-steel",
+      "wound": "rps-wound",
+      "sets": [
+        { "sku": "P02240", "name": "RPS 10 Regular Slinky", "printed": "10 13 17 26 36 46", "pdfPage": 8, "catalogPage": 15 },
+        { "sku": "P02239", "name": "RPS 9 Super Slinky", "printed": "9 11 16 24 32 42", "pdfPage": 8, "catalogPage": 15 },
+        { "sku": "P02241", "name": "Hybrid RPS Slinky", "printed": "9 11 16 26 36 46", "pdfPage": 8, "catalogPage": 15 },
+        { "sku": "P02242", "name": "RPS 11 Power Slinky", "printed": "11 14 18P 28 38 48", "pdfPage": 8, "catalogPage": 15 },
+        { "sku": "P02238", "name": "RPS 8 Extra Slinky", "printed": "8 11 14 22 30 38", "pdfPage": 8, "catalogPage": 15 }
+      ]
+    },
+    {
+      "id": "classic-rnr",
+      "label": "Slinky Classic Rock'n'Roll",
+      "catalogText": "Classic Rock'N'Roll strings consist of pure nickel steel wrapped around a tin plated high carbon steel core. Nadruk na opakowaniu: 'Pure Nickel Wrap'. Katalog nie opisuje strun gładkich tej linii.",
+      "plain": "plain-unlisted",
+      "wound": "pure-nickel",
+      "sets": [
+        { "sku": "P02251", "name": "Classic Rock'n'Roll Regular Slinky", "printed": "10 13 17 26 36 46", "pdfPage": 9, "catalogPage": 16 },
+        { "sku": "P02253", "name": "Classic Rock'n'Roll Super Slinky", "printed": "9 11 16 24 32 42", "pdfPage": 9, "catalogPage": 16 },
+        { "sku": "P02252", "name": "Classic Rock'n'Roll Hybrid Slinky", "printed": "9 11 16 26 36 46", "pdfPage": 9, "catalogPage": 16 },
+        { "sku": "P02250", "name": "Classic Rock'n'Roll Power Slinky", "printed": "11 14 18p 28 38 48", "pdfPage": 9, "catalogPage": 16 },
+        { "sku": "P02255", "name": "Classic Rock'n'Roll Extra Slinky", "printed": "08 11 14 22 30 38", "pdfPage": 9, "catalogPage": 16 }
+      ]
+    },
+    {
+      "id": "stainless",
+      "label": "Slinky Stainless Steel Wound",
+      "catalogText": "Stainless Steel Wound Slinky strings consist of stainless steel wire wrapped around a tin plated high carbon steel core wire... Plain strings are made from tin plated high carbon steel.",
+      "plain": "plain-steel",
+      "wound": "stainless",
+      "sets": [
+        { "sku": "P02246", "name": "Stainless Steel Regular Slinky", "printed": "10 13 17 26 36 46", "pdfPage": 9, "catalogPage": 16 },
+        { "sku": "P02248", "name": "Stainless Steel Super Slinky", "printed": "9 11 16 24 32 42", "pdfPage": 9, "catalogPage": 16 },
+        { "sku": "P02247", "name": "Stainless Steel Hybrid Slinky", "printed": "9 11 16 26 36 46", "pdfPage": 9, "catalogPage": 16 },
+        { "sku": "P02245", "name": "Stainless Steel Power Slinky", "printed": "11 14 18P 28 38 48", "pdfPage": 9, "catalogPage": 16 },
+        { "sku": "P02249", "name": "Stainless Steel Extra Slinky", "printed": "8 11 14 22 30 38", "pdfPage": 9, "catalogPage": 16 }
+      ]
+    },
+    {
+      "id": "custom-gauge",
+      "label": "Nickel Wound Custom Gauge (owijana struna G)",
+      "catalogText": "Ernie Ball Nickel Wound Custom Gauge strings feature wound G strings... All wound strings are made from nickel plated steel wire wrapped around a hex shaped steel core wire. The plain strings are made of specially tempered tin plated high carbon steel.",
+      "plain": "plain-steel",
+      "wound": "nickel-wound",
+      "thirdWound": true,
+      "sets": [
+        { "sku": "P02210", "name": "Nickel Wound Extra Light", "printed": "10 14 20 28 40 50", "pdfPage": 10, "catalogPage": 18 },
+        { "sku": "P02208", "name": "Nickel Wound Light", "printed": "11 15 22 30 42 52", "pdfPage": 10, "catalogPage": 18 },
+        { "sku": "P02206", "name": "Nickel Wound Medium Light", "printed": "12 16 24 32 44 54", "pdfPage": 10, "catalogPage": 18 },
+        { "sku": "P02204", "name": "Nickel Wound Medium", "printed": "13 17 26 34 46 56", "pdfPage": 10, "catalogPage": 18 }
+      ]
+    }
+  ],
+  "skipped": [
+    { "what": "Paradigm Slinky (P02021, P02023, P02022, P02020, P02015, P02027, P02026, P02028, P02030)", "why": "Na opakowaniach w katalogu widać tylko zakres grubości, bez pełnego składu." },
+    { "what": "Slinky M-Steel (P02921, P02923, P02922, P02920, P02915)", "why": "Na opakowaniach w katalogu widać tylko zakres grubości, bez pełnego składu." },
+    { "what": "Slinky Coated Titanium RPS (P03121, P03123, P03122, P03120, P03115, P03127, P03126, P03125)", "why": "String Tension Guide nie podaje mas strun powlekanych; pominięto zamiast zgadywać." },
+    { "what": "Komplety 3-pak (P03223, P03222, P03221, P03220, P03215, P03721)", "why": "Ten sam skład co pojedyncze komplety." },
+    { "what": "9-String Slinky (P02628), 12-String (P02230, P02233, P02236), 6-String Bass Guitar Slinky (P02837)", "why": "Aplikacja obsługuje 6, 7 i 8 strun." }
+  ]
+}

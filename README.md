@@ -2,7 +2,7 @@
 
 Statyczna aplikacja (jedna strona, bez backendu, kont i analityki), która dobiera grubości strun do menzury i stroju, liczy naciąg każdej struny i sumę (zawsze jednocześnie w **lbs i kg**), szereguje gotowe komplety producentów i porównuje konfiguracje obok siebie.
 
-Wynik builda to **jeden samodzielny plik `dist/index.html`** (ok. 360 kB, 46 kB po gzip). Działa po otwarciu z dysku (offline) i na dowolnym hostingu statycznym.
+Wynik builda to **jeden samodzielny plik `dist/index.html`** (ok. 470 kB, 53 kB po gzip). Działa po otwarciu z dysku (offline) i na dowolnym hostingu statycznym.
 
 ## Funkcje
 
@@ -20,7 +20,7 @@ Wynik builda to **jeden samodzielny plik `dist/index.html`** (ok. 360 kB, 46 kB 
 9. **Link do udostępnienia:** cały stan jest zapisany w adresie (`#s=…`), przycisk „Udostępnij link” kopiuje go do schowka.
 10. Jasny i ciemny motyw (systemowy albo wybrany ręcznie). Układ działa na telefonie i komputerze, a całość obsłużysz klawiaturą (także słupki wykresu).
 
-Każda masa jednostkowa w interfejsie ma oznaczenie: **producent** (dane producenta tej struny), **szacunek** (struna D'Addario o tej samej budowie i grubości albo interpolacja), **własna** (wpisana przez Ciebie).
+Każda masa jednostkowa w interfejsie ma oznaczenie: **producent** (dane producenta tej struny), **szacunek** (najbliższa tabela mas tego samego producenta albo struna D'Addario o tej samej budowie i grubości, ewentualnie interpolacja), **własna** (wpisana przez Ciebie).
 
 ## Uruchomienie
 
@@ -95,9 +95,10 @@ Testy Playwright działają na zbudowanym pliku, w Chromium, Firefox, WebKit ora
 |---|---|---|---|
 | D'Addario | 83 (6/7/8 strun) | 179 | dane oficjalnego kalkulatora **String Tension Pro** (`embed.cartfulsolutions.com/daddario-string-tension-finder/data/…`, używane przez daddario.com) |
 | Stringjoy | 25 (6 strun, Signatures) | 70 | masy z kalkulatora `tension.stringjoy.com` (plik `main.4e22ff30.chunk.js`), skład kompletów ze stron produktów |
-| Ernie Ball, Elixir, DR, Dunlop | 0 | 0 | **brak danych**, patrz niżej |
+| Ernie Ball | 54 (6/7/8 strun) | 130 | masy z oficjalnego **String Tension Guide** (PDF z serwera producenta), skład kompletów z nadruków na opakowaniach w **katalogu 2021** (też z serwera producenta) |
+| Elixir, DR, Dunlop | 0 | 0 | **brak danych**, patrz niżej |
 
-**Ważne zastrzeżenie dotyczące pobierania.** W środowisku, w którym powstał projekt (12.12.2026), polityka sieci blokowała strony producentów (daddario.com, ernieball.com, elixirstrings.com, drstrings.com, jimdunlop.com, stringjoy.com), web.archive.org oraz hosty plików kalkulatorów. Dane pobrano więc z publicznych kopii na GitHubie, przypiętych do konkretnych commitów:
+**Ważne zastrzeżenie dotyczące pobierania (D'Addario i Stringjoy).** W środowisku, w którym powstał projekt (12.12.2026), polityka sieci blokowała strony producentów (daddario.com, ernieball.com, elixirstrings.com, drstrings.com, jimdunlop.com, stringjoy.com), web.archive.org oraz hosty plików kalkulatorów. Dane pobrano więc z publicznych kopii na GitHubie, przypiętych do konkretnych commitów:
 
 - `rmolloy/toolsandcalcs@928beef`: `tension_catalog.json` (zrzut danych String Tension Pro i Stringjoy z 2026-08-08) oraz `stringjoy_sets.json` (skład kompletów Stringjoy odczytany ze stron produktów 2026-11-19);
 - `zmoon/stringcalc@e5b992e`: niezależny odczyt mas Stringjoy (`stringjoy.csv`, zgodny z pierwszym co do wartości) i transkrypcja starego katalogu D'Addario 13934 (`daddario-tension.txt`).
@@ -133,16 +134,41 @@ Inne decyzje dotyczące danych D'Addario:
 
 Masy gładkich strun w kalkulatorze Stringjoy są **dokładnie o 10,0% wyższe** niż masy D'Addario tej samej grubości. Są też o ok. 9,5% wyższe niż masa pełnego pręta stalowego tej średnicy, co jest fizycznie mało prawdopodobne. Masy strun owijanych są wyższe o 5–10%, a N018 aż o 31%. Zgodnie z zasadą „dane producenta mają pierwszeństwo” aplikacja pokazuje je jako dane producenta, ale naciągi kompletów Stringjoy mogą być przez to zawyżone o kilka procent. Informacja jest widoczna w interfejsie przy każdym komplecie Stringjoy i w sekcji „Dane”.
 
+### Ernie Ball
+
+Oba pliki pochodzą prosto od producenta, z jego serwera plików `static.ernieball.com` (Amazon S3), który w odróżnieniu od ernieball.com był dostępny ze środowiska:
+
+- **Masy jednostkowe:** [`EB25_StringTensionGuide.pdf`](https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf) (wersja z 10.03.2026, pobrana 13.12.2026). Importer czyta tabele strun elektrycznych: Plain Steel, Nickel Wound, Cobalt, Pure Nickel Wound, M-Steel i Stainless Steel (130 strun do .090).
+- **Skład kompletów:** [`EB-2021-Catalog-10.27.21.pdf`](https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB-2021-Catalog-10.27.21.pdf). W tekście katalogu jest tylko zakres („10-46 | P02221”), a pełne grubości są wydrukowane na zdjęciach opakowań. Strony wyrenderowano w 400 dpi i przepisano grubości z każdego opakowania. Odpis z numerem strony jest w `scripts/sources/ernieball-catalog-2021.json`, w polu `printed` dokładnie tak, jak na nadruku.
+- Obie sumy SHA-256 są przypięte w `scripts/import-ernieball.mjs`. Gdy producent podmieni plik, import się zatrzyma. Import wymaga programu `pdftotext` (pakiet poppler-utils).
+
+Decyzje:
+- **Gładka czy owijana.** Opakowania oznaczają niejednoznaczne struny dopiskiem „p” lub „w” (np. `18p`, `24w`). Bez dopisku: do .018 struna jest gładka, od .026 owijana, a .020–.024 jest owijana tylko od 4. pozycji. Na pozycjach 1–3 taki zapis byłby niejednoznaczny i import go odrzuca. W linii Custom Gauge struna G jest owijana z definicji (katalog: „feature wound G strings”).
+- **Rodziny mas.** Slinky Nickel Wound i Custom Gauge to Plain Steel + Nickel Wound (katalog opisuje oba materiały). Stainless Steel to Plain Steel + Stainless Steel (katalog: „plain strings are made from tin plated high carbon steel”). Classic Rock'n'Roll ma owijkę z tabeli Pure Nickel Wound (nadruk „Pure Nickel Wrap”).
+- **Szacunki.** Przewodnik nie podaje osobnych mas dla strun gładkich linii Cobalt i Classic Rock'n'Roll ani dla owijanych RPS. Mają oznaczenie „szacunek”, a ich masę wzięto z tabeli Plain Steel lub Nickel Wound **tego samego producenta**, a nie z D'Addario: to bliższy odpowiednik, bo gładka .010 Ernie Ball jest o 8% cięższa niż D'Addario PL010.
+- **Pominięte:** Paradigm i M-Steel, bo na opakowaniach w katalogu jest tylko zakres grubości. Coated Titanium RPS, bo przewodnik nie podaje mas strun powlekanych. Do tego 3-paki, komplety 9- i 12-strunowe oraz basowe. Lista jest w odpisie, w polu `skipped`.
+- **Błąd w PDF.** W tabeli Stainless Steel jest wiersz P01256 (.056, 0,000658). To kod i masa z tabeli Pure Nickel Wound, więc import go pomija i zgłasza w `docs/import-report.json`.
+
+Uwagi o dokładności:
+- Ernie Ball podaje masy z dokładnością do 0,000001 lb/cal. Dla najcieńszych strun gładkich to zaokrąglenie wynosi kilka procent masy (np. .007 = 0,000012).
+- Struny Nickel Wound są o 0–9% cięższe niż D'Addario NW tej samej grubości. To dane producenta, więc naciągi kompletów Ernie Ball wychodzą wyższe niż D'Addario o podobnych grubościach.
+- Katalog jest z 2021 r. Nowszego (2023) nie było pod znanym adresem na dostępnym serwerze, więc skład niektórych kompletów mógł się od tego czasu zmienić.
+
 ### Szacunki
 
-W obecnej bazie wszystkie struny kompletów mają dane producenta. Szacunki pojawiają się:
+Szacunki pojawiają się:
+- przy strunach Ernie Ball bez osobnej tabeli mas (opis wyżej);
 - przy grubościach, których producent nie ma w tabeli mas (interpolacja; oznaczenie „szacunek”);
-- przy kompletach producentów, którzy nie publikują mas (np. gdy dopiszesz Ernie Ball): masa jest brana ze struny D'Addario o tej samej budowie i grubości;
+- przy kompletach producentów, którzy nie publikują mas: masa jest brana ze struny D'Addario o tej samej budowie i grubości;
 - w kalkulatorze, gdy wpiszesz grubość spoza katalogu.
 
 ### Czego brakuje
 
-**Ernie Ball, Elixir, DR i Dunlop**: ich strony były niedostępne, a nie znaleziono kopii z udokumentowanym źródłem. Zgodnie z zasadami nie wpisano składu kompletów z pamięci. Próby pobrania są zapisane w `data/manufacturers.json`, a w aplikacji ci producenci mają oznaczenie „brak danych”. Stringjoy: brak kompletów 7- i 8-strunowych.
+- **Elixir:** publikuje naciągi strun (w lbs) na stronach produktów i na stronie „String Tension for Tuning”, ale domena elixirstrings.com jest zablokowana w środowisku. Kopii tych tabel nie znaleziono na dostępnych serwerach. Po dopuszczeniu domeny naciągi można zaimportować i przeliczyć na masy jednostkowe (T·386,4/(2Lf)²).
+- **DR Strings:** nie znaleziono opublikowanych mas ani naciągów, a drstrings.com jest zablokowana. Po dopuszczeniu domeny można dodać skład kompletów z masami szacowanymi ze strun D'Addario.
+- **Dunlop:** strona zablokowana, brak kopii.
+
+Zgodnie z zasadami nie wpisano składu kompletów z pamięci. Próby pobrania są zapisane w `data/manufacturers.json`, a w aplikacji ci producenci mają oznaczenie „brak danych”. Dodatkowo: Stringjoy nie ma kompletów 7- i 8-strunowych, a Ernie Ball linii Paradigm, M-Steel i Coated (powód wyżej).
 
 ### Niezależna weryfikacja próbki
 
@@ -162,18 +188,18 @@ Pliki danych są wczytywane automatycznie z `data/strings/*.json` i `data/sets/*
 
 **Nowy komplet istniejącego producenta:** dopisz obiekt do tablicy `sets` w `data/sets/<producent>.json`.
 
-**Nowy producent** (przykład dla Ernie Ball):
+**Nowy producent** (przykład dla DR Strings):
 
-1. W `data/manufacturers.json` zmień jego `status` na `"ok"` i dopisz `"files": ["sets/ernie-ball.json"]`.
-2. Utwórz `data/sets/ernie-ball.json`:
+1. W `data/manufacturers.json` zmień jego `status` na `"ok"` i dopisz `"files": ["sets/dr.json"]`.
+2. Utwórz `data/sets/dr.json`:
 
 ```json
 {
   "$schema": "../schema/sets.schema.json",
-  "manufacturer": "Ernie Ball",
+  "manufacturer": "DR Strings",
   "sets": [
     {
-      "id": "ernie-ball-przyklad-10-46",
+      "id": "dr-przyklad-10-46",
       "sku": "NUMER-KATALOGOWY",
       "name": "Nazwa kompletu 10–46",
       "strings": 6,
@@ -206,7 +232,9 @@ data/                 dane (JSON) + schematy
   strings/            pojedyncze struny z masami jednostkowymi
   sets/               gotowe komplety
   manufacturers.json  producenci, stan danych, próby pobrania
-scripts/import-sources.mjs   import danych z przypiętych źródeł
+scripts/import-sources.mjs   import danych z przypiętych źródeł (D'Addario, Stringjoy) + wywołanie importu Ernie Ball
+scripts/import-ernieball.mjs import Ernie Ball z PDF producenta (wymaga pdftotext)
+scripts/sources/             ręczne odpisy ze źródeł (komplety Ernie Ball z katalogu 2021)
 src/core/             obliczenia, katalog, silnik, model, zapis
 src/ui/               interfejs (Preact)
 tests/unit/           Vitest

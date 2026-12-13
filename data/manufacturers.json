@@ -7,11 +7,26 @@
       "status": "ok",
       "summary": "Masy jednostkowe i skład kompletów z danych oficjalnego kalkulatora String Tension Pro. Pobrane z kopii (stan z 2026-08-08), bo strony D'Addario były zablokowane w środowisku pracy. Naciągi 70 kompletów zgadzają się z tabelą naciągów D'Addario.",
       "unitWeights": "manufacturer",
-      "files": ["strings/daddario.json", "sets/daddario.json"],
+      "files": [
+        "strings/daddario.json",
+        "sets/daddario.json"
+      ],
       "attempts": [
-        { "url": "https://www.daddario.com/globalassets/pdfs/accessories/tension_chart_13934.pdf", "date": "2026-12-12", "result": "zablokowane przez politykę sieci środowiska (HTTP 403 z proxy)" },
-        { "url": "http://www.kevinkastning.com/D'Addario_tension_chart.pdf", "date": "2026-12-12", "result": "nie udało się rozwiązać nazwy hosta" },
-        { "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json", "date": "2026-12-12", "result": "zablokowane przez politykę sieci; użyto kopii z github.com/rmolloy/toolsandcalcs (commit 928beef)" }
+        {
+          "url": "https://www.daddario.com/globalassets/pdfs/accessories/tension_chart_13934.pdf",
+          "date": "2026-12-12",
+          "result": "zablokowane przez politykę sieci środowiska (HTTP 403 z proxy)"
+        },
+        {
+          "url": "http://www.kevinkastning.com/D'Addario_tension_chart.pdf",
+          "date": "2026-12-12",
+          "result": "nie udało się rozwiązać nazwy hosta"
+        },
+        {
+          "url": "https://embed.cartfulsolutions.com/daddario-string-tension-finder/data/strings_dataset.json",
+          "date": "2026-12-12",
+          "result": "zablokowane przez politykę sieci; użyto kopii z github.com/rmolloy/toolsandcalcs (commit 928beef)"
+        }
       ]
     },
     {
@@ -20,41 +35,112 @@
       "status": "ok",
       "summary": "Masy jednostkowe z kalkulatora naciągu Stringjoy (dwie niezależne kopie tego samego pliku, zgodne). Skład 25 kompletów Signatures 6-strunowych ze stron produktów w odczycie z 2026-11-19 (kopia). Komplety 7- i 8-strunowe nie zostały pobrane.",
       "unitWeights": "manufacturer",
-      "files": ["strings/stringjoy.json", "sets/stringjoy.json"],
+      "files": [
+        "strings/stringjoy.json",
+        "sets/stringjoy.json"
+      ],
       "attempts": [
-        { "url": "https://www.stringjoy.com/", "date": "2026-12-12", "result": "zablokowane przez politykę sieci środowiska (HTTP 403 z proxy)" },
-        { "url": "https://tension.stringjoy.com/", "date": "2026-12-12", "result": "zablokowane przez politykę sieci; użyto kopii z github.com/zmoon/stringcalc (commit e5b992e) i github.com/rmolloy/toolsandcalcs (commit 928beef)" }
+        {
+          "url": "https://www.stringjoy.com/",
+          "date": "2026-12-12",
+          "result": "zablokowane przez politykę sieci środowiska (HTTP 403 z proxy)"
+        },
+        {
+          "url": "https://tension.stringjoy.com/",
+          "date": "2026-12-12",
+          "result": "zablokowane przez politykę sieci; użyto kopii z github.com/zmoon/stringcalc (commit e5b992e) i github.com/rmolloy/toolsandcalcs (commit 928beef)"
+        }
       ]
     },
     {
       "id": "ernie-ball",
       "name": "Ernie Ball",
-      "status": "unavailable",
-      "summary": "Brak danych: strona producenta była niedostępna, a nie znaleziono kopii z udokumentowanym źródłem. Zgodnie z zasadami projektu nie wpisano składu kompletów z pamięci.",
-      "unitWeights": "none",
+      "status": "ok",
+      "summary": "Masy jednostkowe 130 strun elektrycznych z oficjalnego Ernie Ball String Tension Guide (PDF z serwera producenta, wersja z 2026-03-10). Skład 54 kompletów (Slinky 6-, 7- i 8-strunowe, Cobalt, RPS, Stainless Steel, Classic Rock'n'Roll, Custom Gauge) przepisany z nadruków na opakowaniach w katalogu Ernie Ball 2021. Struny gładkie Cobalt i Classic Rock'n'Roll oraz owijane RPS nie mają osobnych mas w przewodniku i są szacowane z tabel Plain Steel i Nickel Wound tego producenta. Pominięte: Paradigm i M-Steel (katalog pokazuje tylko zakres grubości), Coated Titanium RPS (brak mas strun powlekanych).",
+      "unitWeights": "manufacturer",
       "attempts": [
-        { "url": "https://www.ernieball.com", "date": "2026-12-12", "result": "zablokowane przez politykę sieci środowiska (HTTP 403 z proxy)" },
-        { "url": "https://web.archive.org/", "date": "2026-12-12", "result": "zablokowane przez politykę sieci środowiska (HTTP 403 z proxy)" }
+        {
+          "url": "https://www.ernieball.com",
+          "date": "2026-12-12",
+          "result": "zablokowane przez politykę sieci środowiska (HTTP 403 z proxy)"
+        },
+        {
+          "url": "https://web.archive.org/",
+          "date": "2026-12-12",
+          "result": "zablokowane przez politykę sieci środowiska (HTTP 403 z proxy)"
+        },
+        {
+          "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB25_StringTensionGuide.pdf",
+          "date": "2026-12-13",
+          "result": "pobrano (8 stron, SHA-256 3c118080…); użyto tabel strun elektrycznych"
+        },
+        {
+          "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB-2021-Catalog-10.27.21.pdf",
+          "date": "2026-12-13",
+          "result": "pobrano (46 stron, SHA-256 79a19b94…); skład kompletów odczytany z nadruków na opakowaniach"
+        },
+        {
+          "url": "https://s3.us-west-2.amazonaws.com/static.ernieball.com/website/files/EB%202018%20Catalog-DIGITAL-2.19.18.pdf",
+          "date": "2026-12-13",
+          "result": "pobrano; nie użyto (starszy niż katalog 2021)"
+        },
+        {
+          "url": "https://ernieball.co.uk/catalog",
+          "date": "2026-12-13",
+          "result": "nie sprawdzano: domena producenta zablokowana w środowisku; katalog 2023 nie ma znanego adresu na dostępnym serwerze"
+        }
+      ],
+      "files": [
+        "strings/ernie-ball.json",
+        "sets/ernie-ball.json"
       ]
     },
     {
       "id": "elixir",
       "name": "Elixir",
       "status": "unavailable",
-      "summary": "Brak danych: strona producenta była niedostępna, a nie znaleziono kopii z udokumentowanym źródłem.",
+      "summary": "Brak danych. Elixir publikuje naciągi strun (w lbs) na stronach produktów i na stronie „String Tension for Tuning”, ale domena elixirstrings.com jest zablokowana w środowisku, w którym zbierano dane, a nie znaleziono kopii tych tabel na dostępnych serwerach. Po dopuszczeniu domeny można je zaimportować i przeliczyć na masy jednostkowe.",
       "unitWeights": "none",
       "attempts": [
-        { "url": "https://www.elixirstrings.com/guitar-strings/electric", "date": "2026-12-12", "result": "zablokowane przez politykę sieci środowiska (HTTP 403 z proxy)" }
+        {
+          "url": "https://www.elixirstrings.com/guitar-strings/electric",
+          "date": "2026-12-12",
+          "result": "zablokowane przez politykę sieci środowiska (HTTP 403 z proxy)"
+        },
+        {
+          "url": "https://elixirstrings.com/guitar-strings/electric-nickel-plated-steel-nanoweb-coating",
+          "date": "2026-12-13",
+          "result": "niedostępne (nazwa hosta nierozwiązywalna w środowisku – domena spoza listy dozwolonych)"
+        },
+        {
+          "url": "https://global.elixirstrings.com/guitar-strings/electric-nickel-plated-steel-nanoweb-coating",
+          "date": "2026-12-13",
+          "result": "niedostępne (jak wyżej)"
+        },
+        {
+          "url": "https://elixirstrings.com/support/string-tension-for-tuning-guitar",
+          "date": "2026-12-13",
+          "result": "nie pobierano: ta sama zablokowana domena; adres znaleziony w wyszukiwarce"
+        }
       ]
     },
     {
       "id": "dr",
       "name": "DR Strings",
       "status": "unavailable",
-      "summary": "Brak danych: strona producenta była niedostępna, a nie znaleziono kopii z udokumentowanym źródłem.",
+      "summary": "Brak danych. Nie znaleziono opublikowanych przez DR mas jednostkowych ani naciągów (wyszukiwanie z 2026-12-13), a strona drstrings.com jest zablokowana w środowisku. Po dopuszczeniu domeny można dodać skład kompletów DR z masami szacowanymi ze strun D'Addario (z oznaczeniem „szacunek”).",
       "unitWeights": "none",
       "attempts": [
-        { "url": "https://www.drstrings.com/", "date": "2026-12-12", "result": "zablokowane przez politykę sieci środowiska (HTTP 403 z proxy)" }
+        {
+          "url": "https://www.drstrings.com/",
+          "date": "2026-12-12",
+          "result": "zablokowane przez politykę sieci środowiska (HTTP 403 z proxy)"
+        },
+        {
+          "url": "https://www.drstrings.com/electric",
+          "date": "2026-12-13",
+          "result": "nie pobierano: domena zablokowana; wyszukiwanie nie wskazało plików DR z masami lub naciągami na dostępnych serwerach"
+        }
       ]
     },
     {
@@ -64,7 +150,11 @@
       "summary": "Brak danych: strona producenta była niedostępna, a nie znaleziono kopii z udokumentowanym źródłem.",
       "unitWeights": "none",
       "attempts": [
-        { "url": "https://www.jimdunlop.com/", "date": "2026-12-12", "result": "zablokowane przez politykę sieci środowiska (HTTP 403 z proxy)" }
+        {
+          "url": "https://www.jimdunlop.com/",
+          "date": "2026-12-12",
+          "result": "zablokowane przez politykę sieci środowiska (HTTP 403 z proxy)"
+        }
       ]
     }
   ]
