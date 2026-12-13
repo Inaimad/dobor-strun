@@ -182,6 +182,15 @@ Osobny agent, uruchomiony bez kontekstu tej pracy, wylosował 28 rekordów (ziar
   - Kody strun Stringjoy (np. PL070) nadała aplikacja, a nie producent.
   - Obie kopie danych Stringjoy pochodzą z tego samego kalkulatora, więc nie są od siebie niezależne.
 
+### Niezależna weryfikacja danych Ernie Ball
+
+Osobny agent bez kontekstu tej pracy sprawdził oba pliki PDF (sumy SHA-256 zgodne) i porównał je z danymi. Pełny raport jest w `docs/weryfikacja-ernie-ball.md`.
+
+- **Składy kompletów, odczyt „na ślepo”:** weryfikator sam odczytał 63 opakowania z katalogu, zanim zajrzał do odpisu. Wszystkie 54 komplety z bazy zgadzają się co do grubości, kolejności i oznaczeń „p”/„w”. Jedyna różnica to wielkość litery dopisku „p” w 5 kompletach, bez wpływu na dane; zapis jest już ujednolicony.
+- **Masy jednostkowe:** próba 30 rekordów (ziarno `1797184022`) i pełny przegląd: 130 z 130 strun zgodnych z tabelami przewodnika. Jedyny pominięty wiersz to P01256 w tabeli Stainless Steel, czyli błąd w PDF opisany wyżej.
+- **Komplety:** w 54 kompletach (336 strun) każda masa zgadza się z tabelą właściwej rodziny. Struny bez masy to wyłącznie szacunki opisane wyżej.
+- **Uwaga weryfikatora:** masa Cobalt .032 (P10432, 0,000180) jest w przewodniku o ok. 5% niższa, niż wynikałoby z sąsiednich grubości .030 i .034. Baza wiernie ją kopiuje, ale naciąg tej struny może wyjść o kilka procent za niski.
+
 ## Dodawanie kompletu lub producenta
 
 Pliki danych są wczytywane automatycznie z `data/strings/*.json` i `data/sets/*.json`. Schematy: `data/schema/*.schema.json`.
