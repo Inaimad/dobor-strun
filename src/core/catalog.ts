@@ -82,6 +82,8 @@ export interface Family {
   family: string;
   construction: Construction;
   label: string;
+  /** krótka nazwa do list wyboru */
+  short: string;
   /** Rodzina D'Addario o tej samej budowie, z której szacujemy brakujące masy. */
   estimateFrom: string;
 }
@@ -89,16 +91,16 @@ export interface Family {
 // Rodziny strun. estimateFrom wskazuje rodzinę D'Addario tej samej budowy,
 // z której szacujemy masę, gdy producent jej nie publikuje.
 export const FAMILIES: Family[] = [
-  { key: 'daddario:plain-steel', brand: 'daddario', family: 'plain-steel', construction: 'plain', label: "D'Addario PL – stal gładka", estimateFrom: 'daddario:plain-steel' },
-  { key: 'daddario:nps-round', brand: 'daddario', family: 'nps-round', construction: 'wound', label: "D'Addario NW – owijka niklowana stal (Nickel Plated Steel)", estimateFrom: 'daddario:nps-round' },
-  { key: 'daddario:ny-plain-steel', brand: 'daddario', family: 'ny-plain-steel', construction: 'plain', label: "D'Addario NYS – stal gładka NY", estimateFrom: 'daddario:ny-plain-steel' },
-  { key: 'daddario:nyxl-round', brand: 'daddario', family: 'nyxl-round', construction: 'wound', label: "D'Addario NYNW – owijka NYXL", estimateFrom: 'daddario:nyxl-round' },
-  { key: 'daddario:pure-nickel-round', brand: 'daddario', family: 'pure-nickel-round', construction: 'wound', label: "D'Addario PNG – owijka czysty nikiel (Pure Nickel)", estimateFrom: 'daddario:pure-nickel-round' },
-  { key: 'daddario:stainless-flat', brand: 'daddario', family: 'stainless-flat', construction: 'wound', label: "D'Addario CG – owijka płaska, stal nierdzewna (Flat Wound)", estimateFrom: 'daddario:stainless-flat' },
-  { key: 'daddario:stainless-half-round', brand: 'daddario', family: 'stainless-half-round', construction: 'wound', label: "D'Addario – owijka półokrągła, stal nierdzewna (Half Round)", estimateFrom: 'daddario:nps-round' },
-  { key: 'stringjoy:plain-steel', brand: 'stringjoy', family: 'plain-steel', construction: 'plain', label: 'Stringjoy – stal gładka', estimateFrom: 'daddario:plain-steel' },
-  { key: 'stringjoy:nickel-round', brand: 'stringjoy', family: 'nickel-round', construction: 'wound', label: 'Stringjoy – owijka niklowa (Nickel Wound)', estimateFrom: 'daddario:nps-round' },
-  { key: 'stringjoy:pure-nickel-round', brand: 'stringjoy', family: 'pure-nickel-round', construction: 'wound', label: 'Stringjoy – owijka czysty nikiel (Pure Nickel)', estimateFrom: 'daddario:pure-nickel-round' },
+  { key: 'daddario:plain-steel', short: "D'Addario PL", brand: 'daddario', family: 'plain-steel', construction: 'plain', label: "D'Addario PL – stal gładka", estimateFrom: 'daddario:plain-steel' },
+  { key: 'daddario:nps-round', short: "D'Addario NW (nikl. stal)", brand: 'daddario', family: 'nps-round', construction: 'wound', label: "D'Addario NW – owijka niklowana stal (Nickel Plated Steel)", estimateFrom: 'daddario:nps-round' },
+  { key: 'daddario:ny-plain-steel', short: "D'Addario NYS", brand: 'daddario', family: 'ny-plain-steel', construction: 'plain', label: "D'Addario NYS – stal gładka NY", estimateFrom: 'daddario:ny-plain-steel' },
+  { key: 'daddario:nyxl-round', short: "D'Addario NYXL", brand: 'daddario', family: 'nyxl-round', construction: 'wound', label: "D'Addario NYNW – owijka NYXL", estimateFrom: 'daddario:nyxl-round' },
+  { key: 'daddario:pure-nickel-round', short: "D'Addario Pure Nickel", brand: 'daddario', family: 'pure-nickel-round', construction: 'wound', label: "D'Addario PNG – owijka czysty nikiel (Pure Nickel)", estimateFrom: 'daddario:pure-nickel-round' },
+  { key: 'daddario:stainless-flat', short: "D'Addario Flat (stal nierdz.)", brand: 'daddario', family: 'stainless-flat', construction: 'wound', label: "D'Addario CG – owijka płaska, stal nierdzewna (Flat Wound)", estimateFrom: 'daddario:stainless-flat' },
+  { key: 'daddario:stainless-half-round', short: "D'Addario Half Round", brand: 'daddario', family: 'stainless-half-round', construction: 'wound', label: "D'Addario – owijka półokrągła, stal nierdzewna (Half Round)", estimateFrom: 'daddario:nps-round' },
+  { key: 'stringjoy:plain-steel', short: "Stringjoy", brand: 'stringjoy', family: 'plain-steel', construction: 'plain', label: 'Stringjoy – stal gładka', estimateFrom: 'daddario:plain-steel' },
+  { key: 'stringjoy:nickel-round', short: "Stringjoy Nickel", brand: 'stringjoy', family: 'nickel-round', construction: 'wound', label: 'Stringjoy – owijka niklowa (Nickel Wound)', estimateFrom: 'daddario:nps-round' },
+  { key: 'stringjoy:pure-nickel-round', short: "Stringjoy Pure Nickel", brand: 'stringjoy', family: 'pure-nickel-round', construction: 'wound', label: 'Stringjoy – owijka czysty nikiel (Pure Nickel)', estimateFrom: 'daddario:pure-nickel-round' },
 ];
 
 export const DEFAULT_FAMILY: Record<Construction, string> = {
